@@ -1,0 +1,22 @@
+==============================================================================
+STEP 1: is fam[v][t] complete?  Compare vs brute-force paths
+==============================================================================
+  (v,t) pairs checked : 532
+  families differing  : 489
+
+  v=0 t=2
+    brute-force family (2): [['derive'], ['derive', 'net']]
+py : Traceback (most recent call last):
+At D:\Temp\ps-script-15b7729b-f05a-4064-a1dd-5c052ebfb7da.ps1:118 char:46
++ ... SEARCH_2027\_tools; py -3 -u diag_target.py > dt_out.txt 2>&1; echo " ...
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\diag_target.py", line 110, in <module>
+    main()
+    ~~~~^^
+  File "D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\diag_target.py", line 63, in main
+    f"{[sorted(x) for x in list(b)[:6]]}")
+        ~~~~~~^^^
+TypeError: '<' not supported between instances of 'frozenset' and 'str'

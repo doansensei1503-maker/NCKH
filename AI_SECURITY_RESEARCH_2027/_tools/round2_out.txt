@@ -1,0 +1,77 @@
+### S1_ifc_prompt_injection :: information flow control prompt injection LLM agent taint :: n=80
+### S2_agent_memory_poisoning :: agent memory poisoning provenance trust RAG :: n=80
+### S3_certified_robustness_lm :: certified robustness large language model randomized smoothing :: n=80
+### S4_nn_verification_dynamic :: neural network verification incremental dynamic abstract interpretation :: n=80
+### S5_abstraction_based_verif :: abstraction based neural network verification soundness completeness :: n=80
+### S6_graph_security_reach :: graph based security analysis attack graph reachability auditing :: n=80
+### S7_budget_aware_security :: budget aware security analysis cost constrained coverage attack surface :: n=80
+### S8_interdiction_network :: network interdiction critical assets budgeted max coverage robustness :: n=80
+### S9_taint_tracking_llm :: taint tracking information flow LLM prompt data provenance :: n=80
+### S10_runtime_monitor_policy :: runtime monitoring policy enforcement agent tool call authorization :: n=80
+### S11_certificate_robustness_dnn :: certified robustness certificate verification bound tightness neural network :: n=80
+### S12_submodular_security :: submodular maximization budget coverage influence maximization attack :: n=80
+### S13_agent_plan_verification :: formal verification LLM agent planning trace constraint checking :: n=80
+### S14_constraint_solving_security :: SMT solving security policy constraints counterexample generation agent :: n=80
+### S15_provenance_ai :: provenance data lineage AI training data integrity attestation :: n=80
+{
+ "S1_ifc_prompt_injection": {
+  "query": "information flow control prompt injection LLM agent taint",
+  "n": 80
+ },
+ "S2_agent_memory_poisoning": {
+  "query": "agent memory poisoning provenance trust RAG",
+  "n": 80
+ },
+ "S3_certified_robustness_lm": {
+  "query": "certified robustness large language model randomized smoothing",
+  "n": 80
+ },
+ "S4_nn_verification_dynamic": {
+  "query": "neural network verification incremental dynamic abstract interpretation",
+  "n": 80
+ },
+ "S5_abstraction_based_verif": {
+  "query": "abstraction based neural network verification soundness completeness",
+  "n": 80
+ },
+ "S6_graph_security_reach": {
+  "query": "graph based security analysis attack graph reachability auditing",
+  "n": 80
+ },
+ "S7_budget_aware_security": {
+  "query": "budget aware security analysis cost constrained coverage attack surface",
+  "n": 80
+ },
+ "S8_interdiction_network": {
+  "query": "network interdiction critical assets budgeted max coverage robustness",
+  "n": 80
+ },
+ "S9_taint_tracking_llm": {
+  "query": "taint tracking information flow LLM prompt data provenance",
+  "n": 80
+ },
+ "S10_runtime_monitor_policy": {
+  "query": "runtime monitoring policy enforcement agent tool call authorization",
+  "n": 80
+ },
+ "S11_certificate_robustness_dnn": {
+  "query": "certified robustness certificate verification bound tightness neural network",
+  "n": 80
+ },
+ "S12_submodular_security": {
+  "query": "submodular maximization budget coverage influence maximization attack",
+  "n": 80
+ },
+ "S13_agent_plan_verification": {
+  "query": "formal verification LLM agent planning trace constraint checking",
+  "n": 80
+ },
+ "S14_constraint_solving_security": {
+  "query": "SMT solving security policy constraints counterexample generation agent",
+  "n": 80
+ },
+ "S15_provenance_ai": {
+  "query": "provenance data lineage AI training data integrity attestation",
+  "n": 80
+ }
+}

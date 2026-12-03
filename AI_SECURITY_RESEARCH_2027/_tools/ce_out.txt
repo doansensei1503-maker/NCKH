@@ -1,0 +1,32 @@
+==============================================================================
+MINIMAL COUNTEREXAMPLE HUNT
+==============================================================================
+
+*** COUNTEREXAMPLE FOUND (seed=0) ***
+  s = 3, t = 3, Psi = ['a']
+  U(s) = []
+  Psi & U(s) = []  (empty => test says FALSE)
+  brute_reach(s,t,Psi) = True  (TRUE!)
+  edges:
+    0 --c--> 1
+    1 --a--> 2
+    0 --b--> 2
+    1 --c--> 3  <-- on a path
+    2 --b--> 3  <-- on a path
+    1 --a--> 4
+    2 --a--> 4
+    0 --c--> 5
+    2 --b--> 5
+    5 --c--> 6
+    4 --a--> 6
+  path from s to t with labels in Psi:
+
+  ANALYSIS:
+    The label-closure U(s) was computed as the union of labels
+    on ALL paths from s. But 'a in U(s)' means SOME path from s
+    uses label 'a' -- possibly a path that leaves s via a
+    label NOT in Psi. Therefore Psi & U(s) = {} does NOT imply
+    that no Psi-path leaves s.
+    The correct object is: for each label l, whether there is a
+    path from s ALL of whose labels lie in Psi AND which
+    starts with l -- i.e. a Psi-restricted closure.

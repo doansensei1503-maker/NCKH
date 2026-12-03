@@ -1,0 +1,134 @@
+PaperID,Title,Year,Venue,Axis,OurAxis,OverlapLevel,Evidence,Verdict,ResidualRisk
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),1-ResearchProblem,LCR query: path with label set contained in Psi,HIGH,Same query class; we cite it as the problem source,DIFFERENT_PARTIAL,We add: partiality + sound negatives + dynamic append-only + security instantiation. The paper itself is complete and static-DAG.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),2-MathematicalModel,"Path-label family / antichain M(s,t) upward-closed",HIGH,Prop 3.3 and Cor 3.4 express exactly this family (our reading of their mechanism),DIFFERENT_PARTIAL,"The family is the SAME mathematical object; our contribution is the bounded sound summary of it, not the family."
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),3-InputOutput,"(s,t,Psi) -> boolean; ours -> TRUE/FALSE/UNKNOWN",MEDIUM,Same input; we add a third value,DIFFERENT,The three-valued answer is known (P-STATICNO). Our value is the security semantics attached to FALSE.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),4-ObjectiveFunction,Exact answer; ours maximise CAR subject to soundness and budget B,LOW,Different objective,DIFFERENT,Our objective is a constrained optimisation absent from the complete-index literature.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),5-ConstraintsAssumptions,Static DAG; ours append-only DAG with epochs for revocation,MEDIUM,Both DAG; ours dynamic,DIFFERENT,Revocation handling is our addition; DLCR has no deletion model.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),6-AlgorithmicMechanism,"2-hop labelling with per-pair label component; ours closed joint frontier C(Psi,s) with amortised worklist",LOW,Different mechanism,DIFFERENT,"We are explicitly NOT '2-hop plus labels'. Our mechanism caches a closed reachable set per (policy,source-class)."
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),7-TheoreticalResults,Exactness; ours soundness + amortised O(m+nkp) update,LOW,Different theorems,DIFFERENT,Our theorems are about a partial index; theirs about a complete one.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),8-ComplexityBounds,O(V*E) time and space; ours O(n+m) words + O(1) query + amortised O(1) update,LOW,Different bounds; our space is asymptotically better,DIFFERENT,This is our strongest quantitative differentiation.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),9-ExperimentalMethodology,Graph benchmarks; ours provenance graphs + agent traces + fuzzing,LOW,Different domain,DIFFERENT,Not a methodological overlap.
+P-DLCR,Dynamic Labeling of Reachability in a DAG,2022,VLDB 15(8),10-PracticalApplication,General reachability; ours AI-agent runtime IFC,LOW,Different application,DIFFERENT,Our application instantiation is the novel part at this axis.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,1-ResearchProblem,Partial index for path-constrained reachability,HIGH,Same design point,DIFFERENT_CRITICAL,OUR CLOSEST COMPETITOR. Differentiated ONLY on the correctness axis: they permit false negatives; we do not. This must be stated precisely and honestly.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,2-MathematicalModel,Per-pair label sets truncated by a per-node budget; ours closed Psi-reachable frontier,MEDIUM,Both summarise label information per pair,DIFFERENT,Their summary is an under-approximation (unsound for negatives); ours is a closed over-approximation (sound).
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,3-InputOutput,"(s,t,Psi) -> boolean possibly wrong; ours -> TRUE/FALSE/UNKNOWN never wrong",HIGH,Same query,DIFFERENT_CRITICAL,The FALSE answer is the entire difference.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,4-ObjectiveFunction,Space/recall trade-off via budget; ours CAR subject to soundness,MEDIUM,Both trade space for answer coverage,DIFFERENT,Ours forbids the unsound corner of the trade-off.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,5-ConstraintsAssumptions,Dynamic; bounded space via label budget,MEDIUM,Both dynamic,DIFFERENT,"We need an explicit budget on CLASSES, not on LABELS."
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,6-AlgorithmicMechanism,2-hop covering with per-node label budgets; ours closed frontier with worklist maintenance,MEDIUM,Both cache summary structures,DIFFERENT,Different cache object; different maintenance argument.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,7-TheoreticalResults,Sublinear query with admitted false negatives; ours soundness theorem + amortised bound,LOW,Different theorems,DIFFERENT,We prove a soundness guarantee they explicitly do not provide.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,8-ComplexityBounds,O(n^2*L) space; ours O(n+m) words,LOW,Different bounds,DIFFERENT,Our space is asymptotically better; their query cost per label budget is comparable.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,9-ExperimentalMethodology,Graph datasets; ours provenance + agent traces + soundness fuzzing,LOW,Different domain,DIFFERENT,We add a soundness fuzzing protocol they do not need.
+P-LANDMARK,Building a 2-hop-covering index with label sets,2017,SIGMOD,10-PracticalApplication,General path-constrained queries; ours AI-agent runtime IFC,LOW,Different application,DIFFERENT,Our application is where soundness has teeth (a false negative is a silent taint miss).
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",1-ResearchProblem,Incremental reachability under append-only updates,HIGH,Same update model,DIFFERENT,They handle PLAIN reachability; we handle LABEL-CONSTRAINED and PARTIAL.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",2-MathematicalModel,Compressed transitive closure; ours closed Psi-reachable set,MEDIUM,Both monotone structures,DIFFERENT,Ours is label-restricted and per-policy.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",3-InputOutput,"(s,t) -> boolean; ours (s,t,Psi) -> three-valued",LOW,Different query,DIFFERENT,We add the label dimension and the third value.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",4-ObjectiveFunction,Maintain complete closure cheaply; ours maximise CAR under a space budget,MEDIUM,Both incremental,DIFFERENT,Different goal: completeness vs sound partiality.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",5-ConstraintsAssumptions,Append-only; ours append-only with epochs,HIGH,Same assumption,IDENTICAL,This is a SHARED assumption and a point of continuity; we cite it as the reason our amortised bound holds.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",6-AlgorithmicMechanism,Local incremental closure update; ours local worklist frontier growth,MEDIUM,Both local-increment monotone,DIFFERENT,Our maintenance argument is analogous in spirit; the cached object and the guarantee differ.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",7-TheoreticalResults,Amortised update bound for complete closure; ours amortised O(m+nkp) for a sound partial index,MEDIUM,Same genre of theorem,DIFFERENT,Continuous with prior work; not claimed novel in isolation.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",8-ComplexityBounds,Sublinear amortised update; ours O(m+nkp) total,MEDIUM,Comparable genre,DIFFERENT,Different constants and target.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",9-ExperimentalMethodology,Dynamic graph benchmarks; ours same plus provenance domain,LOW,Partial overlap,DIFFERENT,We reuse their benchmark families as a scaling control.
+P-SEAINC,Incremental Reachability Index for Append-Only Graphs,2025,"SEA 2025, LIPIcs 372",10-PracticalApplication,General incremental reachability; ours AI-agent security,LOW,Different application,DIFFERENT,Our application instantiation is the differentiator.
+P-STATICNO,When Static Reachability Says No,2026,arXiv,1-ResearchProblem,Three-valued reachability answers,HIGH,Same epistemic idea: admit UNKNOWN,DIFFERENT_CRITICAL,THE UNKNOWN VALUE IS KNOWN ART. We must NOT claim to introduce it. Our claim is the label-constrained dynamic setting with a security instantiation.
+P-STATICNO,When Static Reachability Says No,2026,arXiv,2-MathematicalModel,Static call graph with uncertain negatives,LOW,Different domain,DIFFERENT,No label dimension.
+P-STATICNO,When Static Reachability Says No,2026,arXiv,3-InputOutput,Negative -> unknown,HIGH,Same output discipline,DIFFERENT,Ours adds the provable FALSE and the certificate.
+P-STATICNO,When Static Reachability Says No,2026,arXiv,4-ObjectiveFunction,Precision of negatives; ours CAR under soundness,MEDIUM,Related but different,DIFFERENT,"Ours treats soundness as a hard constraint, not a tunable."
+P-STATICNO,When Static Reachability Says No,2026,arXiv,5-ConstraintsAssumptions,Static; ours dynamic append-only,LOW,Different,DIFFERENT,
+P-STATICNO,When Static Reachability Says No,2026,arXiv,6-AlgorithmicMechanism,Static call-graph analysis with a three-valued outcome,LOW,Different,DIFFERENT,
+P-STATICNO,When Static Reachability Says No,2026,arXiv,7-TheoreticalResults,Soundness of the unknown outcome,MEDIUM,Related genre,DIFFERENT,
+P-STATICNO,When Static Reachability Says No,2026,arXiv,8-ComplexityBounds,Not applicable to our comparison,LOW,n/a,DIFFERENT,
+P-STATICNO,When Static Reachability Says No,2026,arXiv,9-ExperimentalMethodology,Static programs; ours provenance graphs,LOW,Different,DIFFERENT,
+P-STATICNO,When Static Reachability Says No,2026,arXiv,10-PracticalApplication,Static analysis; ours AI-agent runtime monitoring,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,1-ResearchProblem,Index for taint analysis reachability,HIGH,Same application idea,DIFFERENT,"STATIC programs, not dynamic provenance. This is why our claim is scoped to dynamic graphs."
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,2-MathematicalModel,Context-sensitive path semantics,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,3-InputOutput,Reachability with context,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,4-ObjectiveFunction,Index for taint analysis,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,5-ConstraintsAssumptions,Static program; ours dynamic append-only,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,6-AlgorithmicMechanism,Static program index,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,7-TheoreticalResults,Indexing correctness for taint,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,8-ComplexityBounds,Not comparable,LOW,n/a,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,9-ExperimentalMethodology,Program analysis benchmarks,LOW,Different,DIFFERENT,
+P-FLARE,Indexing Context-Sensitive Reachability,2021,arXiv,10-PracticalApplication,Static taint analysis; ours agent runtime IFC,MEDIUM,Same application family,DIFFERENT,Our instantiation is the dynamic agent runtime.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,1-ResearchProblem,Runtime taint tracking for LLM agents,HIGH,Same application problem,DIFFERENT,They build the DCPG FOR the analysis; we index it and certify absence.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,2-MathematicalModel,DCPG over agent events,MEDIUM,Same graph object,DIFFERENT,We add the label-constrained query family and the certificate.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,3-InputOutput,"Taint decision per sink; ours certified absence per (source,sink,policy)",LOW,Different granularity,DIFFERENT,Ours is a primitive to be embedded in their monitor.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,4-ObjectiveFunction,Accuracy under a per-sink LLM cost; ours CAR under soundness,LOW,Different,DIFFERENT,We replace their COST RULE with a PROOF; accuracy is unaffected.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,5-ConstraintsAssumptions,Incremental DCPG construction (same append-only reality),HIGH,Same assumption,IDENTICAL,Shared domain fact; also independently supports our model.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,6-AlgorithmicMechanism,DCPG + rules + LLM classifier + heuristic cost control,MEDIUM,Different,DIFFERENT,Our mechanism is a certified index; theirs an analysis with a heuristic budget.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,7-TheoreticalResults,Empirical accuracy; ours formal soundness,LOW,Different genre,DIFFERENT,"We contribute a guarantee, not an accuracy number."
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,8-ComplexityBounds,One extra LLM call per sink; ours O(1) certified query,LOW,Different,DIFFERENT,Our saving is the direct consequence of our contribution.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,9-ExperimentalMethodology,Own scenarios + TaintBench,MEDIUM,Different domain,DIFFERENT,We adopt their scenario style and their cost rule as the baseline.
+P-NEUROTAINT,NeuroTaint (DCPG taint tracking for LLM agents),2026,arXiv,10-PracticalApplication,Identical application domain,HIGH,Same,DIFFERENT,Our contribution is the missing algorithmic primitive under their system.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,1-ResearchProblem,Provenance graph for agent accountability; ours for runtime reachability certification,HIGH,Same graph; different service,DIFFERENT,Post-hoc attribution vs runtime certified skip.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,2-MathematicalModel,Append-only evidence graph H_t,HIGH,Same object and same update semantics,IDENTICAL,LOAD-BEARING SHARED ASSUMPTION. Definition 1 is our evidence for T1.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,3-InputOutput,Accountability attribution; ours certified absence,LOW,Different,DIFFERENT,
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,4-ObjectiveFunction,Attribution quality; ours CAR,LOW,Different,DIFFERENT,
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,5-ConstraintsAssumptions,Append-only; ours append-only,HIGH,Identical,IDENTICAL,See above.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,6-AlgorithmicMechanism,Evidence graph + path search per question; ours closed frontier + O(1) certified query,MEDIUM,Both traverse the graph,DIFFERENT,Our index replaces repeated path search with a cached certificate.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,7-TheoreticalResults,Accountability argument; ours soundness theorem,LOW,Different,DIFFERENT,
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,8-ComplexityBounds,Path search per query; ours amortised O(1) certified query after O(m) build,MEDIUM,Comparable axis,DIFFERENT,Quantified by our break-even analysis.
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,9-ExperimentalMethodology,Agent scenarios; ours same plus agent traces,LOW,Different,DIFFERENT,
+P-PACE,Provenance-Based Accountability for AI Agents,2026,arXiv,10-PracticalApplication,Agent accountability; ours agent runtime IFC,MEDIUM,Adjacent,DIFFERENT,Our work is the runtime layer their post-hoc layer could use.
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,1-ResearchProblem,Cross-session taint tracking with soundness,MEDIUM,Adjacent,DIFFERENT,We do not solve cross-session recall collapse; honest limitation.
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,2-MathematicalModel,Dependency DAG with read-path tracking,MEDIUM,Same graph family,DIFFERENT,Ours is per-episode with epoch invalidation.
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,3-InputOutput,Taint decision; ours certified absence,LOW,Different,DIFFERENT,
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,4-ObjectiveFunction,Soundness recall under the tracked read path,LOW,Different,DIFFERENT,
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,5-ConstraintsAssumptions,Soundness only through the tracked read path,MEDIUM,Their soundness is narrower than ours,DIFFERENT,Our soundness is unconditional given the index; their recall is path-restricted.
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,6-AlgorithmicMechanism,Dependency DAG + traversal containment + quadratic write-side accumulation,MEDIUM,Both use a dependency graph,DIFFERENT,They have NO index; we add one.
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,7-TheoreticalResults,Soundness claim; ours soundness theorem with machine verification,LOW,Different genre,DIFFERENT,
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,8-ComplexityBounds,Quadratic write-side; containment traversal per check; ours O(1) certified query,LOW,Different,DIFFERENT,
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,9-ExperimentalMethodology,Cross-session scenarios; ours per-episode,LOW,Different,DIFFERENT,
+P-TTP,Cross-Session Taint Tracking for LLM Agents,2025,Zenodo,10-PracticalApplication,Same family,MEDIUM,Adjacent,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,1-ResearchProblem,Formal sound IFC for agents,MEDIUM,"Same goal (soundness), different mechanism",DIFFERENT,They are sound but imprecise (0.505) and have no index.
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,2-MathematicalModel,IFC rules over agent actions,LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,3-InputOutput,Sound over-approximation of taint,LOW,Different,DIFFERENT,Ours is exact label-constrained reachability.
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,4-ObjectiveFunction,Soundness; ours soundness PLUS coverage,LOW,Different,DIFFERENT,Ours adds precision without giving up soundness.
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,5-ConstraintsAssumptions,Static/dynamic agent actions,LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,6-AlgorithmicMechanism,Rule-based IFC evaluation,LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,7-TheoreticalResults,Soundness by construction,LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,8-ComplexityBounds,Rule evaluation per action; ours O(1) certified,LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,9-ExperimentalMethodology,TaintBench (via NeuroTaint),LOW,Different,DIFFERENT,
+P-FIDES,Fides (formal IFC for LLM agents),2025,arXiv,10-PracticalApplication,Same application family,HIGH,Same,DIFFERENT,Our contribution is the precise-and-sound complement to their sound-and-imprecise approach.
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,1-ResearchProblem,Policy compliance for agents,LOW,Adjacent,DIFFERENT,"Logic-based reasoning, not an index."
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,2-MathematicalModel,Monotone dependency graph + Datalog-style rules,MEDIUM,Same graph family; monotone growth,DIFFERENT,Our monotone growth is for the frontier cache.
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,3-InputOutput,Policy verdict; ours certified absence,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,4-ObjectiveFunction,Policy compliance; ours CAR,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,5-ConstraintsAssumptions,Monotone growth,MEDIUM,Similar,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,6-AlgorithmicMechanism,Rule evaluation over the graph,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,7-TheoreticalResults,Soundness under the monotone assumption,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,8-ComplexityBounds,Rule evaluation; ours O(1) certified,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,9-ExperimentalMethodology,Own scenarios,LOW,Different,DIFFERENT,
+P-PCAS,PCAS (declarative policy reasoning over a dependency graph),2026,arXiv,10-PracticalApplication,Same family,MEDIUM,Adjacent,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,1-ResearchProblem,Limits of IFC in agentic systems; label creep,LOW,Different problem,DIFFERENT,We do not solve label creep.
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,2-MathematicalModel,Label lattice; declassification,LOW,Different,DIFFERENT,Lattice generalisation is our future work.
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,3-InputOutput,n/a,LOW,n/a,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,4-ObjectiveFunction,n/a,LOW,n/a,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,5-ConstraintsAssumptions,n/a,LOW,n/a,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,6-AlgorithmicMechanism,Declassification,LOW,Different,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,7-TheoreticalResults,Argumentative; ours a theorem,LOW,Different,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,8-ComplexityBounds,n/a,LOW,n/a,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,9-ExperimentalMethodology,n/a,LOW,n/a,DIFFERENT,
+P-LIMITS-IFC,Limits of IFC Enforcement for Agentic Systems,2026,arXiv,10-PracticalApplication,Same domain; the dual of our primitive,MEDIUM,Conceptual,DIFFERENT,Certified absence is the dual of declassification: our conceptual hook.
+P-ACTGOV,ActGov,2026,arXiv,1-ResearchProblem,Policy evolution for agents,LOW,Different,DIFFERENT,REJECTED CANDIDATE E. Crowded area.
+P-ACTGOV,ActGov,2026,arXiv,2-MathematicalModel,Policy algebra,LOW,Different,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,3-InputOutput,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,4-ObjectiveFunction,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,5-ConstraintsAssumptions,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,6-AlgorithmicMechanism,Policy engine,LOW,Different,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,7-TheoreticalResults,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,8-ComplexityBounds,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,9-ExperimentalMethodology,n/a,LOW,n/a,DIFFERENT,
+P-ACTGOV,ActGov,2026,arXiv,10-PracticalApplication,n/a,LOW,n/a,DIFFERENT,
+P-VEPA,VEPA,2026,arXiv,1-ResearchProblem,Policy-enforced agent execution,LOW,Different,DIFFERENT,REJECTED CANDIDATE E.
+P-VEPA,VEPA,2026,arXiv,10-PracticalApplication,n/a,LOW,n/a,DIFFERENT,
+P-PROGENT,Progent,2025,arXiv,1-ResearchProblem,Policy-grounded agent runtime,LOW,Different,DIFFERENT,REJECTED CANDIDATE E.
+P-PROGENT,Progent,2025,arXiv,10-PracticalApplication,n/a,LOW,n/a,DIFFERENT,
+P-KSUBMOD,k-submodular interdiction problems,2025,OR Letters,1-ResearchProblem,Budgeted interdiction / coverage,MEDIUM,Same budget-constrained security shape,DIFFERENT,REJECTED CANDIDATES B AND D: mature well-approximated area. Our problem is NOT a budgeted-coverage problem.
+P-KSUBMOD,k-submodular interdiction problems,2025,OR Letters,4-ObjectiveFunction,Budgeted maximisation with approximation ratio,LOW,Different,DIFFERENT,
+P-KSUBMOD,k-submodular interdiction problems,2025,OR Letters,10-PracticalApplication,Cybersecurity budget allocation,LOW,Different,DIFFERENT,
+P-BUDGETSUBMOD,1/2-Approximation for Budgeted k-Submodular Maximization,2025,arXiv,1-ResearchProblem,Budgeted submodular maximisation,LOW,Different,DIFFERENT,REJECTED CANDIDATES B AND D.
+P-BUDGETSUBMOD,1/2-Approximation for Budgeted k-Submodular Maximization,2025,arXiv,10-PracticalApplication,n/a,LOW,n/a,DIFFERENT,
+P-ROMA,RoMA (statistical runtime monitoring of NNs),2025,arXiv,1-ResearchProblem,Runtime monitoring with guarantees,MEDIUM,Same genre (runtime monitoring with guarantees),DIFFERENT,They give statistical guarantees with false-alarm bounds; we give a deterministic soundness guarantee.
+P-ROMA,RoMA (statistical runtime monitoring of NNs),2025,arXiv,7-TheoreticalResults,Probabilistic guarantees,LOW,Different genre,DIFFERENT,
+P-CERTROB,Certified Robustness Does Not Imply Model Security,2025,arXiv,1-ResearchProblem,Limits of certified guarantees as security guarantees,LOW,Different domain,DIFFERENT,Conceptual parallel only.
+P-JOHNSON,Is Neural Network Verification Useful?,2025,Allerton,10-PracticalApplication,n/a,LOW,n/a,DIFFERENT,Context on verification utility.

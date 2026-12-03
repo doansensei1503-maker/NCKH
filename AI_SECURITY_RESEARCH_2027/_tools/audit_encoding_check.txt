@@ -1,0 +1,24 @@
+AUDIT DELIVERABLE ENCODING VALIDATION
+==============================================================================
+
+01_TECHNICAL_AUDIT.md                        600 lines  utf-8 OK
+02_MATHEMATICAL_VERIFICATION.md              522 lines  utf-8 OK
+03_COUNTEREXAMPLES.md                        594 lines  utf-8 OK
+04_FORMAL_SOUNDNESS_PROOF.md                 493 lines  utf-8 OK
+05_CORRECTED_APEX_ALGORITHM.md               573 lines  utf-8 OK
+06_COMPLEXITY_ANALYSIS.md                    495 lines  utf-8 OK
+07_NOVELTY_AND_LITERATURE_AUDIT.md           472 lines  utf-8 OK
+08_EXPERIMENTAL_PROTOCOL.md                  412 lines  utf-8 OK
+09_BASELINE_COMPARISON.md                    256 lines  utf-8 OK
+10_REPRODUCIBILITY_GUIDE.md                  396 lines  utf-8 OK
+11_RESEARCH_DECISION.md                      431 lines  utf-8 OK
+12_CHANGELOG.md                              262 lines  utf-8 OK
+WORKING_NOTES_stale_closure.md                81 lines  utf-8 OK
+WORKING_NOTES_trace_analysis.md              188 lines  utf-8 OK
+_CSUR_open_challenge_verbatim.md             104 lines  utf-8 OK
+
+files with issues : 0
+total lines       : 5879
+
+ALL FILES ARE UTF-8 WITHOUT BOM AND WITHOUT LOSSY REPLACEMENT
+CHARACTERS.

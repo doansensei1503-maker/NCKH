@@ -1,0 +1,122 @@
+---
+description: After completing any coding or authoring task, check changed files, scan for secrets, commit the task-relevant files with a clear message, and push to GitHub main.
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# Automatic Git → GitHub sync
+
+This project is mirrored to a **public** GitHub repository:
+`https://github.com/doansensei1503-maker/NCKH.git` (branch `main`).
+
+After **every completed task** in this workspace, perform the sync sequence below.
+The sequence is deliberately conservative: it prefers *not* pushing over pushing something
+wrong, and it prefers *asking the user* over guessing.
+
+## 0. Preconditions
+
+- Work from the repository root (`D:\NCKH`).
+- The remote is `origin`; the branch is `main`.
+- The repository is **public**. Anything committed is permanently visible to the world.
+
+## 1. Inspect what changed
+
+```powershell
+git status --porcelain
+git diff --stat
+```
+
+If nothing changed, **stop** — there is nothing to sync.
+
+## 2. Check for errors before committing
+
+- For Python: confirm the touched files parse (`python -m py_compile <file>`).
+- For Markdown/CSV: confirm there is no truncated content or broken table.
+- If a check fails, **fix it first**. Do not commit known-broken work.
+
+## 3. Scan for sensitive information — mandatory, before every push
+
+Run the read-only scanner:
+
+```powershell
+cd D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools
+py.exe secret_scan.py
+```
+
+Then verify each hit manually. The scanner is pattern-based and will self-match on its own
+regex literals — confirm any hit is a false positive before proceeding.
+
+**If a genuine secret is found:**
+
+1. **Stop the sync immediately.** Do not stage, do not commit, do not push.
+2. **Report it to the user** with the file path, line number, and the kind of secret.
+3. **Do not delete or rewrite the file** without instruction — it may be legitimate project
+   content (e.g. a documented example of a bad pattern).
+4. Add the offending path to `.gitignore` only if the user asks.
+
+Never commit: `.env` files, API keys, access tokens, passwords, private keys, `*.pem`,
+`*.p12`, `*.pfx`, `node_modules/`, build output, `__pycache__/`, or `*.log` files.
+
+## 4. Stage only task-relevant files
+
+Stage **only** the files that belong to the task just completed. Do not `git add -A` and do
+not stage unrelated work-in-progress.
+
+```powershell
+git add <specific path> [<specific path> ...]
+git status            # confirm the staged set is exactly what you intend
+```
+
+Leave untracked files alone if they are unrelated to the task.
+
+## 5. Commit with a clear message
+
+Use a message that states **what** changed and **why**, in the imperative mood, with a
+short body when the change is not self-evident.
+
+```
+<type>(<scope>): <imperative summary>
+
+<optional body: rationale, file list, notable decisions>
+```
+
+Allowed types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `audit`.
+
+Example:
+
+```
+audit(bibliography): correct fabricated titles for actgov/vepa/progent
+
+The three papers are archived in full text under their real titles, but
+REFERENCES.bib records invented system-name glosses. Substitute the
+titles and author lists taken verbatim from _tools/papers/.
+```
+
+## 6. Push to `main`
+
+```powershell
+git push origin main
+```
+
+## 7. Conflict and error handling
+
+| Situation | Action |
+|---|---|
+| **Push rejected — non-fast-forward / conflict** | **Never** `git push --force` and **never** `git push --force-with-lease`. Fetch, inspect the divergence (`git log --oneline origin/main`, `git log --oneline HEAD`), then either rebase/merge and resolve, or **stop and report the conflict to the user**. Overwriting remote history is forbidden. |
+| **Authentication failure** (403/401, "could not read Username", expired token) | **Stop and report to the user.** Do not attempt to create, store, or extract tokens programmatically, and do not read credentials out of the credential store. The user handles re-authentication. |
+| **Remote already has a commit we do not have** | Fetch and merge/rebase — never force. |
+| **Nothing to commit** | Report "no changes" and stop. |
+
+## 8. Report the result
+
+State plainly: which files were committed, the commit subject, whether the push succeeded,
+and anything that was deliberately left out (secrets found, unrelated files, conflicts).
+
+## 9. What not to do
+
+- Do not force-push, ever.
+- Do not commit unrelated files or unverified changes.
+- Do not push without running the secret scan.
+- Do not rewrite the user's working tree to make a push succeed.
+- Do not create or modify files outside the scope of the task.
+- Do not disable the scanner or add broad ignore rules to hide a finding.

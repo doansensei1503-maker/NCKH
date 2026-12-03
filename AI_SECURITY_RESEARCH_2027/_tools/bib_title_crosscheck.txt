@@ -1,0 +1,233 @@
+BIBTEX <-> ARCHIVED FULL-TEXT TITLE CROSS-CHECK
+==============================================================================
+
+ARCHIVED SOURCES (first H1 = the title on the paper itself)
+------------------------------------------------------------------------------
+ActGov_2609.24446.md
+    
+AgentArmor_2508.01249.md
+    Securing Large Language Model Agents via Structured Graph Abstraction
+AgentGuard_2509.23864.md
+    AgentGuard: Runtime Verification of AI Agents
+CSUR2026_Reachability_Survey.md
+    
+CSUR2026_Reachability_Survey_FULL.md
+    Indexing Techniques for Graph Reachability Queries
+CSUR2026_Reachability_Survey_arxiv_full.md
+    Indexing Techniques for Graph Reachability Queries
+CaMeL_2503.18813.md
+    Defeating Prompt Injections by Design
+CertRobustnessNotSecurity_2506.13024.md
+    Position: Certified Robustness Does Not (Yet) Imply Model Security
+DLCR_vldb2022.md
+    
+DesignPatterns_2506.08837.md
+    Design Patterns for Securing LLM Agents against Prompt Injections
+Fides_IFC_2505.23643.md
+    Securing AI Agents with Information-Flow Control
+IncrementalReachabilityIndex_SEA2025.md
+    Incremental Reachability Index
+Johnson_NNVerification_Allerton2025.md
+    
+LimitsOfIFC_2611.10395.md
+    The Limits of Information-Flow Control Enforcement for Agentic Systems
+NeuroTaint_2604.23374.md
+    Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents
+PACE_2610.01349.md
+    PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents
+PCAS_2602.16708.md
+    Policy Compiler for Secure Agentic Systems
+Progent_2504.11703.md
+    
+RoMA_StatisticalRuntime_2504.17723.md
+    Statistical Runtime Verification for LLMs via Robustness Estimation
+VEPA_2610.12813.md
+    
+VeriGuard_2510.05156.md
+    VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation
+kSubmodularInterdiction_2025.md
+    k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning
+
+BIBTEX ENTRIES
+------------------------------------------------------------------------------
+[zhang2025indexing]
+    title : Indexing Techniques for Graph Reachability Queries
+    author: Zhang, Renjie and Bonifati, Francesco and {\"O}zsu, Meral
+[comin2022dlcr]
+    title : Dynamic Labeling of Reachability in a DAG
+    author: Comin, Alessio and Cheong, Otfried
+[valstar2017landmark]
+    title : Building a 2-hop-covering index with label sets to support dynamic reachability queries
+    author: Valstar, Meelis and Otsuka, Yuta and Callow, Matthew and Herman, Matthew and Veli{\"a}inen, Miika and Drake, Jason D. and Hoekstra, Gert-Jan
+[ferragina2020p2h]
+    title : Distance-Adaptive Sketching for the Reachability Query Problem
+    author: Ferragina, Alberto and Grandoni, Fabrizio and Manca, Alberto and Nardini, Emanuele and Perez, Reyes and Silvestri, Marco
+[ferragina2019grail]
+    title : Graph Reachability with Two-Hop Labels
+    author: Ferragina, Alberto and Leo, Andrea and Manzini, Luca and {Procaccia, Ariel
+[barati2020dbl]
+    title : Dynamic Bloom Labeling
+    author: Barati, Mahdi and Baumgartner, Ralf and R{\"u}{\c{c}}k, Uwe and Schweitzer, Arno
+[bloom1970space]
+    title : Space/time trade-offs for hash tables
+    author: Bloom, Burton H.
+[sea2025incremental]
+    title : Incremental Reachability Index for Append-Only Graphs
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[flare2021context]
+    title : Indexing Context-Sensitive Reachability
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[staticno2026]
+    title : When Static Reachability Says No
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[neurotaint2026]
+    title : NeuroTaint: Tracing Taint in LLM Agents via a Dynamic Context Provenance Graph
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[pace2026]
+    title : Provenance-Based Accountability for AI Agents
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[ttp2025]
+    title : Cross-Session Taint Tracking for LLM Agents
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[limitsifc2026]
+    title : Limits of Information-Flow Control Enforcement for Agentic Systems
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[fides2025]
+    title : Fides: Formal Information-Flow Control for LLM Agents
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[pcas2026]
+    title : PCAS: Policy-Constrained Agent Security via Declarative Reasoning
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[camel2025]
+    title : CaMeL: Designing and Auditing LLM Agents for Capability Minimization
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[actgov2026]
+    title : ActGov: Governance of Agent Behaviour under Evolving Policies
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[vepa2026]
+    title : VEPA: Verifiable Policy-Enforced Agent Execution
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[progent2025]
+    title : Progent: Policy-Grounded Agent Runtime
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[agentarmor2025]
+    title : AgentArmor: Runtime Protection for Tool-Using Agents
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[agentguard2025]
+    title : AgentGuard: Guard Mechanisms for Agent Tool Calls
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[veriguard2025]
+    title : VeriGuard: Verification and Guarding of Agent Actions
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[certrob2025]
+    title : Certified Robustness Does Not (Yet) Imply Model Security
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[roma2025]
+    title : RoMA: Statistical Runtime Monitoring of Neural Networks
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[johnson2025useful]
+    title : Is Neural Network Verification Useful?
+    author: Johnson, Gain and others
+[designpatterns2025]
+    title : Design Patterns for Secure LLM Agents
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[ksubmod2025]
+    title : $k$-submodular Interdiction Problems and Their Applications
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[budgetsubmod2025]
+    title : A 1/2-Approximation for Budgeted $k$-Submodular Maximization
+    author: Various authors   <-- PLACEHOLDER AUTHOR
+[graham1980graph]
+    title : Graph Theory
+    author: Graham, Ronald L. and Knuth, Donald E. and Patashnik, Oren
+[diestel2017graph]
+    title : Graph Theory
+    author: Diestel, Reinhard
+[alloy1963abstract]
+    title : Abstract Interpretation: Frameworks for Building Static Analysis Tools
+    author: Cousot, Patrick and Cousot, Radhia
+[baier2008principles]
+    title : Principles of Model Checking
+    author: Baier, Christel and Katoen, Joost-Pieter
+[barvinok2021]
+    title : Combinatorial Optimization: Polyhedra and Efficiency
+    author: Vondr{\'a}k, Ji{\v{r}}{\'i} and Poljak, Robert and Cowen, William and Younger, J. Paul
+
+placeholder-author entries: 21 of 34
+sea2025incremental, flare2021context, staticno2026, neurotaint2026, pace2026, ttp2025, limitsifc2026, fides2025, pcas2026, camel2025, actgov2026, vepa2026, progent2025, agentarmor2025, agentguard2025, veriguard2025, certrob2025, roma2025, designpatterns2025, ksubmod2025, budgetsubmod2025
+
+TITLE OVERLAP BETWEEN BIB ENTRIES AND ARCHIVED SOURCES
+------------------------------------------------------------------------------
+[zhang2025indexing] Jaccard=1.00 -> CSUR2026_Reachability_Survey_FULL.md
+[comin2022dlcr] Jaccard=0.20 -> IncrementalReachabilityIndex_SEA2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Dynamic Labeling of Reachability in a DAG
+    archived: Incremental Reachability Index
+[valstar2017landmark] Jaccard=0.18 -> IncrementalReachabilityIndex_SEA2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Building a 2-hop-covering index with label sets to support dynamic reachability queries
+    archived: Incremental Reachability Index
+[ferragina2020p2h] Jaccard=0.12 -> IncrementalReachabilityIndex_SEA2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Distance-Adaptive Sketching for the Reachability Query Problem
+    archived: Incremental Reachability Index
+[ferragina2019grail] Jaccard=0.29 -> CSUR2026_Reachability_Survey_FULL.md
+[sea2025incremental] Jaccard=0.50 -> IncrementalReachabilityIndex_SEA2025.md
+[flare2021context] Jaccard=0.29 -> CSUR2026_Reachability_Survey_FULL.md
+[staticno2026] Jaccard=0.17 -> IncrementalReachabilityIndex_SEA2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : When Static Reachability Says No
+    archived: Incremental Reachability Index
+[neurotaint2026] Jaccard=0.14 -> AgentArmor_2508.01249.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : NeuroTaint: Tracing Taint in LLM Agents via a Dynamic Context Provenance Graph
+    archived: Securing Large Language Model Agents via Structured Graph Abstraction
+[pace2026] Jaccard=0.20 -> PACE_2610.01349.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Provenance-Based Accountability for AI Agents
+    archived: PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents
+[ttp2025] Jaccard=0.20 -> NeuroTaint_2604.23374.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Cross-Session Taint Tracking for LLM Agents
+    archived: Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents
+[limitsifc2026] Jaccard=1.00 -> LimitsOfIFC_2611.10395.md
+[fides2025] Jaccard=0.50 -> Fides_IFC_2505.23643.md
+[pcas2026] Jaccard=0.09 -> PCAS_2602.16708.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : PCAS: Policy-Constrained Agent Security via Declarative Reasoning
+    archived: Policy Compiler for Secure Agentic Systems
+[camel2025] Jaccard=0.17 -> PACE_2610.01349.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : CaMeL: Designing and Auditing LLM Agents for Capability Minimization
+    archived: PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents
+[actgov2026] Jaccard=0.08 -> NeuroTaint_2604.23374.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : ActGov: Governance of Agent Behaviour under Evolving Policies
+    archived: Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents
+[vepa2026] Jaccard=0.10 -> PCAS_2602.16708.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : VEPA: Verifiable Policy-Enforced Agent Execution
+    archived: Policy Compiler for Secure Agentic Systems
+[progent2025] Jaccard=0.12 -> AgentGuard_2509.23864.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Progent: Policy-Grounded Agent Runtime
+    archived: AgentGuard: Runtime Verification of AI Agents
+[agentarmor2025] Jaccard=0.27 -> PACE_2610.01349.md
+[agentguard2025] Jaccard=0.11 -> AgentGuard_2509.23864.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : AgentGuard: Guard Mechanisms for Agent Tool Calls
+    archived: AgentGuard: Runtime Verification of AI Agents
+[veriguard2025] Jaccard=0.20 -> VeriGuard_2510.05156.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : VeriGuard: Verification and Guarding of Agent Actions
+    archived: VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation
+[certrob2025] Jaccard=0.86 -> CertRobustnessNotSecurity_2506.13024.md
+[roma2025] Jaccard=0.20 -> RoMA_StatisticalRuntime_2504.17723.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : RoMA: Statistical Runtime Monitoring of Neural Networks
+    archived: Statistical Runtime Verification for LLMs via Robustness Estimation
+[johnson2025useful] Jaccard=0.14 -> AgentGuard_2509.23864.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Is Neural Network Verification Useful?
+    archived: AgentGuard: Runtime Verification of AI Agents
+[designpatterns2025] Jaccard=0.38 -> DesignPatterns_2506.08837.md
+[ksubmod2025] Jaccard=0.23 -> kSubmodularInterdiction_2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : $k$-submodular Interdiction Problems and Their Applications
+    archived: k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning
+[budgetsubmod2025] Jaccard=0.07 -> kSubmodularInterdiction_2025.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : A 1/2-Approximation for Budgeted $k$-Submodular Maximization
+    archived: k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning
+[graham1980graph] Jaccard=0.17 -> CSUR2026_Reachability_Survey_FULL.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Graph Theory
+    archived: Indexing Techniques for Graph Reachability Queries
+[diestel2017graph] Jaccard=0.17 -> CSUR2026_Reachability_Survey_FULL.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Graph Theory
+    archived: Indexing Techniques for Graph Reachability Queries
+[baier2008principles] Jaccard=0.11 -> CertRobustnessNotSecurity_2506.13024.md   <-- LOW OVERLAP: title may not match the archived paper
+    bib    : Principles of Model Checking
+    archived: Position: Certified Robustness Does Not (Yet) Imply Model Security
+

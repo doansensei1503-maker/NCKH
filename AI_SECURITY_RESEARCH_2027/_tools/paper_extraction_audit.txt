@@ -1,0 +1,44 @@
+ARCHIVED-PAPER EXTRACTION AUDIT
+======================================================================
+
+A U+FFFD marks a glyph that the PDF-to-text extraction dropped.
+Prose is unaffected; inline mathematics is affected.
+
+file                                                  glyphs  lines
+----------------------------------------------------------------------
+ActGov_2609.24446.md                                       0      0
+AgentArmor_2508.01249.md                                   0      0
+AgentGuard_2509.23864.md                                   0      0
+CSUR2026_Reachability_Survey.md                            0      0
+CSUR2026_Reachability_Survey_FULL.md                       0      0
+CSUR2026_Reachability_Survey_arxiv_full.md                 0      0
+CaMeL_2503.18813.md                                        0      0
+CertRobustnessNotSecurity_2506.13024.md                    0      0
+DLCR_vldb2022.md                                           0      0
+DesignPatterns_2506.08837.md                               0      0
+Fides_IFC_2505.23643.md                                    0      0
+IncrementalReachabilityIndex_SEA2025.md                    0      0
+Johnson_NNVerification_Allerton2025.md                     0      0
+LimitsOfIFC_2611.10395.md                                  0      0
+NeuroTaint_2604.23374.md                                   0      0
+PACE_2610.01349.md                                         0      0
+PCAS_2602.16708.md                                         0      0
+Progent_2504.11703.md                                      0      0
+RoMA_StatisticalRuntime_2504.17723.md                      0      0
+VEPA_2610.12813.md                                         0      0
+VeriGuard_2510.05156.md                                    0      0
+kSubmodularInterdiction_2025.md                           95     14  <-- LOSSY
+----------------------------------------------------------------------
+22 archived sources; 21 clean; 1 lossy (mathematics only)
+
+CONSEQUENCE FOR THE PAPER
+----------------------------------------------------------------------
+The lossy source is kSubmodularInterdiction_2025.md. It is used ONLY
+as a comparison point for the 'is our problem submodular?' question
+(MATHEMATICAL_EQUIVALENCE.md). No claim in the paper depends on
+reading its mathematics from this archive; the submodularity verdict
+is argued directly from our own definitions.
+
+If a reader needs the exact statements of that paper, retrieve the
+publisher version (DOI recorded in REFERENCES.bib) rather than this
+extraction.

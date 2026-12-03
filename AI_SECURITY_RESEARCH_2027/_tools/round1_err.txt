@@ -1,0 +1,109 @@
+py : [A1_andor_evidence_graph] arxiv: AND-OR graph evidence dependency inference
+At D:\Temp\ps-script-421d35dd-3205-4971-9b9e-1f8292bddb57.ps1:173 char:1
++ py -3 -u round1.py > round1_out.txt 2> round1_err.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([A1_andor_evide...dency inference:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    -> 40 records
+[A1_andor_evidence_graph] crossref: AND-OR graph evidence dependency inference
+    -> 40 records
+[A1_andor_evidence_graph] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\A1_andor_evidence_graph.json
+[A2_both_evidence_reasoning] arxiv: both-cause AND cause OR inference probabilistic logic
+    -> 40 records
+[A2_both_evidence_reasoning] crossref: both-cause AND cause OR inference probabilistic logic
+    -> 40 records
+[A2_both_evidence_reasoning] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\A2_both_evidence_reasoning.json
+[A3_truth_maintenance_belief_revision] arxiv: belief revision truth maintenance system retraction
+    -> 40 records
+[A3_truth_maintenance_belief_revision] crossref: belief revision truth maintenance system retraction
+    -> 40 records
+[A3_truth_maintenance_belief_revision] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\A3_truth_maintenance_belief_revision.json
+[C1_readonce_boolean] arxiv: read-once Boolean function evaluation exact algorithm
+    -> 40 records
+[C1_readonce_boolean] crossref: read-once Boolean function evaluation exact algorithm
+    -> 40 records
+[C1_readonce_boolean] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\C1_readonce_boolean.json
+[C2_stochastic_boolean_eval] arxiv: stochastic Boolean function evaluation bounded error read-once
+    -> 40 records
+[C2_stochastic_boolean_eval] crossref: stochastic Boolean function evaluation bounded error read-once
+    -> 40 records
+[C2_stochastic_boolean_eval] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\C2_stochastic_boolean_eval.json
+[C3_dnf_size_approx] arxiv: approximation of DNF size stochastic read-once DNF
+    -> 40 records
+[C3_dnf_size_approx] crossref: approximation of DNF size stochastic read-once DNF
+    -> 40 records
+[C3_dnf_size_approx] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\C3_dnf_size_approx.json
+[C4_dnf_hitting_set] arxiv: hitting set DNF evaluation approximation ratio streaming
+    -> 40 records
+[C4_dnf_hitting_set] crossref: hitting set DNF evaluation approximation ratio streaming
+    -> 40 records
+[C4_dnf_hitting_set] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\C4_dnf_hitting_set.json
+[D1_st_connectivity_cost] arxiv: st-connectivity queries graph edge failures inspection cost
+    -> 40 records
+[D1_st_connectivity_cost] crossref: st-connectivity queries graph edge failures inspection cost
+    -> 40 records
+[D1_st_connectivity_cost] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\D1_st_connectivity_cost.json
+[D2_budgeted_connectivity] arxiv: budgeted reliability network interdiction s-t connectivity
+    -> 40 records
+[D2_budgeted_connectivity] crossref: budgeted reliability network interdiction s-t connectivity
+    retry 1/6 in 6.0s (HTTP Error 429: Too Many Requests)
+    -> 40 records
+[D2_budgeted_connectivity] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\D2_budgeted_connectivity.json
+[D3_stochastic_connectivity_cost] arxiv: stochastic s-t connectivity sequence dependent cost
+    -> 40 records
+[D3_stochastic_connectivity_cost] crossref: stochastic s-t connectivity sequence dependent cost
+    -> 40 records
+[D3_stochastic_connectivity_cost] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\D3_stochastic_connectivity_cost.json
+[E1_incremental_verification_policy] arxiv: incremental verification policy change model checking
+    -> 40 records
+[E1_incremental_verification_policy] crossref: incremental verification policy change model checking
+    -> 40 records
+[E1_incremental_verification_policy] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\E1_incremental_verification_policy.json
+[E2_incremental_smt_context] arxiv: incremental SAT solving assumption change context
+    -> 40 records
+[E2_incremental_smt_context] crossref: incremental SAT solving assumption change context
+    -> 40 records
+[E2_incremental_smt_context] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\E2_incremental_smt_context.json
+[E3_incremental_model_checking] arxiv: incremental model checking reuse proof obligations
+    -> 40 records
+[E3_incremental_model_checking] crossref: incremental model checking reuse proof obligations
+    -> 40 records
+[E3_incremental_model_checking] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\E3_incremental_model_checking.json
+[F1_dynamic_reachability_partial] arxiv: dynamic reachability partial indexing no false negatives
+    -> 40 records
+[F1_dynamic_reachability_partial] crossref: dynamic reachability partial indexing no false negatives
+    -> 40 records
+[F1_dynamic_reachability_partial] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\F1_dynamic_reachability_partial.json
+[F2_dynamic_label_reachability] arxiv: fully dynamic label constrained reachability queries
+    -> 40 records
+[F2_dynamic_label_reachability] crossref: fully dynamic label constrained reachability queries
+    -> 40 records
+[F2_dynamic_label_reachability] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\F2_dynamic_label_reachability.json
+[F3_regular_path_query] arxiv: regular path queries reachability automata labels
+    -> 40 records
+[F3_regular_path_query] crossref: regular path queries reachability automata labels
+    -> 40 records
+[F3_regular_path_query] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\F3_regular_path_query.json
+[F4_incremental_transitive_closure] arxiv: incremental transitive closure maintenance dynamic graph
+    -> 40 records
+[F4_incremental_transitive_closure] crossref: incremental transitive closure maintenance dynamic graph
+    -> 40 records
+[F4_incremental_transitive_closure] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\F4_incremental_transitive_closure.json
+[G1_partial_indexing_sound] arxiv: partial indexing sound negative filtering dynamic graph
+    -> 40 records
+[G1_partial_indexing_sound] crossref: partial indexing sound negative filtering dynamic graph
+    -> 40 records
+[G1_partial_indexing_sound] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\G1_partial_indexing_sound.json
+[G2_conditional_reachability] arxiv: conditional reachability query subgraph constraints
+    -> 40 records
+[G2_conditional_reachability] crossref: conditional reachability query subgraph constraints
+    -> 40 records
+[G2_conditional_reachability] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\G2_conditional_reachability.json

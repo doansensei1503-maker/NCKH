@@ -1,0 +1,24 @@
+ENCODING NORMALISATION REPORT
+root: D:\NCKH\AI_SECURITY_RESEARCH_2027
+mode : APPLY
+files scanned: 137; files needing a change: 19
+
+_tools\ce_out.txt: utf8-bom -- strips the UTF-8 BOM
+_tools\diag_out.txt: utf8-bom -- strips the UTF-8 BOM
+_tools\dt_out.txt: utf8-bom -- strips the UTF-8 BOM
+_tools\jaca_out.txt: utf8-bom -- strips the UTF-8 BOM
+_tools\papers\DLCR_vldb2022.md: latin-1 -- stray high bytes -> re-encoded via latin-1
+_tools\papers\Progent_2504.11703.md: latin-1 -- stray high bytes -> re-encoded via latin-1
+_tools\papers\VEPA_2610.12813.md: latin-1 -- stray high bytes -> re-encoded via latin-1
+_tools\probe_err.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\probe_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\proto_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\proto_run.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\round1.py: utf8-bom -- strips the UTF-8 BOM
+_tools\round1_err.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\round1_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\round2.py: utf8-bom -- strips the UTF-8 BOM
+_tools\round2_err.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\round2_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\ta_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8
+_tools\vt_out.txt: utf-16-le -- UTF-16 redirection output -> UTF-8

@@ -1,0 +1,17 @@
+py :     retry 1/6 in 6.0s (HTTP Error 429: )
+At D:\Temp\ps-script-11c5661c-c7ac-4f1d-8f0e-7f3808630229.ps1:119 char:1
++ py -3 -u _probe.py > probe_out.txt 2> probe_err.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    retry 1/6 in 6.0s (HTTP Error 429: ):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    retry 2/6 in 12.0s (HTTP Error 429: )
+    retry 3/6 in 24.0s (HTTP Error 429: )
+    retry 4/6 in 48.0s (HTTP Error 429: )
+    retry 5/6 in 96.0s (HTTP Error 429: )
+    retry 6/6 in 192.0s (HTTP Error 429: )
+    retry 1/6 in 6.0s (HTTP Error 429: Too Many Requests)
+    retry 2/6 in 12.0s (HTTP Error 429: Too Many Requests)
+    retry 3/6 in 24.0s (HTTP Error 429: Too Many Requests)
+    retry 4/6 in 48.0s (HTTP Error 429: Too Many Requests)
+    retry 5/6 in 96.0s (HTTP Error 429: Too Many Requests)

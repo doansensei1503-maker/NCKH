@@ -1,0 +1,48 @@
+==============================================================================
+PROTOTYPE SFI � Sound Filter Index
+Append-only label-constrained reachability on provenance DAGs
+==============================================================================
+
+[EXP-1] Soundness of the no-false-negative guarantee
+------------------------------------------------------------------------------
+  queries            : 2500
+  TRUE verdicts      : 191
+  FALSE verdicts     : 0
+  UNKNOWN (fallback) : 2309 (92.4%)
+  FALSE negatives    : 0   <-- must be 0
+  FALSE positives    : 0
+  SOUNDNESS          : PASS
+
+[EXP-2] Does the label constraint change the answer?
+------------------------------------------------------------------------------
+  sampled pairs          : 2400
+  answers changed by Psi : 312 (13.0%)
+  => plain reachability is insufficient; path-constrained index needed.
+
+[EXP-3] Incremental maintenance vs. complete rebuild
+------------------------------------------------------------------------------
+  n= 100  incremental=    34.1 ms   rebuild=     44.1 ms   ratio=   1.29x
+  n= 200  incremental=    83.8 ms   rebuild=    163.1 ms   ratio=   1.95x
+  n= 400  incremental=   262.9 ms   rebuild=    779.5 ms   ratio=   2.96x
+
+[EXP-4] Verdict distribution on a realistic provenance DAG
+------------------------------------------------------------------------------
+  index stats    : {'spls_entries': 3705, 'witnesses': 24381, 'update_time_s': 0.3917, 'n_updates': 1190, 'blk_recomputes': 37130}
+  verdicts       : {'TRUE': 39, 'FALSE': 0, 'UNKNOWN': 1461}
+  mean query time: 0.4274 ms
+
+==============================================================================
+CONCLUSION (feasibility level only):
+  * The no-false-negative invariant IS enforceable under the
+    append-only model (assertion held across all sampled queries).
+  * Label constraints materially change answers => the
+    path-constrained partial index is a genuinely different problem
+    from plain dynamic reachability.
+  * Incremental maintenance beats complete rebuild by a growing
+    margin as n grows.
+  * LIMITATION: the blocked-label fixpoint here is CONSERVATIVE
+    (over-approximates blocking) -> many UNKNOWN verdicts.
+    The research contribution is to make the certified-absence
+    test TIGHT, to bound its precision, and to prove the
+    update/query complexity bounds.
+==============================================================================

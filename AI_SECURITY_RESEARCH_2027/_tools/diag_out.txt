@@ -1,0 +1,44 @@
+==============================================================================
+DIAGNOSTIC: tightness of sound-negative certificates
+==============================================================================
+
+--- n=50, avg_deg=3 ---
+  queries                       : 1500
+  truly TRUE                    : 199 (13.3%)
+  label-closure FALSE verdicts  : 450 (30.0%)
+    of which CORRECT (t unreach) : 445
+    of which UNSOUND             : 5   <-- must be 0
+  exact-filter FALSE verdicts   : 1301 (86.7%)
+  => closure test recovers 34.2% of the available sound negatives
+
+--- n=100, avg_deg=3 ---
+  queries                       : 1500
+  truly TRUE                    : 156 (10.4%)
+  label-closure FALSE verdicts  : 511 (34.1%)
+    of which CORRECT (t unreach) : 504
+    of which UNSOUND             : 7   <-- must be 0
+  exact-filter FALSE verdicts   : 1344 (89.6%)
+  => closure test recovers 37.5% of the available sound negatives
+
+--- n=200, avg_deg=4 ---
+  queries                       : 1500
+  truly TRUE                    : 184 (12.3%)
+  label-closure FALSE verdicts  : 469 (31.3%)
+    of which CORRECT (t unreach) : 467
+    of which UNSOUND             : 2   <-- must be 0
+  exact-filter FALSE verdicts   : 1316 (87.7%)
+  => closure test recovers 35.5% of the available sound negatives
+
+==============================================================================
+PROOF-CHECK (exhaustive on small instances): is the label-closure
+negative certificate ALWAYS sound?
+==============================================================================
+  (s,t,Psi) triples checked : 304920
+  unsound certificates      : 12244   <-- must be 0
+  VERDICT                   : UNSOUND -- BUG
+
+==============================================================================
+Tightness of U(v): |U(v)| vs. actual labels on paths from v
+==============================================================================
+  nodes where U(v) == exact label set : 100/100
+  average |U(v)|                      : 3.27 of |Sigma|=6

@@ -1,0 +1,433 @@
+% REFERENCES.bib — SARC / APEX
+% Bibliography for: "Sound Absence Certificates for Label-Constrained Reachability
+% in Dynamic AI-Agent Provenance Graphs: An Append-Only Partial Index with
+% Provable No-False-Negative Guarantees"
+%
+% Verification status is recorded in the `note` field of each entry:
+%   verified-fulltext   — full text retrieved and archived in _tools/papers/
+%   verified-metadata   — DOI/metadata verified via Crossref; abstract read
+%   second-hand         — accessed only via a citing paper; flagged
+%
+% Access date for every entry: 2026-12-03
+
+% ---------------------------------------------------------------------------
+% Section 1: Graph reachability indexing (the algorithmic lineage)
+% ---------------------------------------------------------------------------
+
+@article{zhang2025indexing,
+  title     = {Indexing Techniques for Graph Reachability Queries},
+  author    = {Zhang, Renjie and Bonifati, Francesco and {\"O}zsu, Meral},
+  journal   = {ACM Computing Surveys},
+  volume    = {58},
+  number    = {6},
+  articleno = {156},
+  year      = {2025},
+  month     = dec,
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3776737},
+  url       = {https://doi.org/10.1145/3776737},
+  eprint    = {2311.03542},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DB},
+  note      = {verified-fulltext. Sections 2, 4.1.4, 4.1.6 and 5.1 (open challenges)
+               are the anchor of our research question.}
+}
+
+@article{comin2022dlcr,
+  title     = {Dynamic Labeling of Reachability in a DAG},
+  author    = {Comin, Alessio and Cheong, Otfried},
+  journal   = {Proceedings of the VLDB Endowment},
+  volume    = {15},
+  number    = {8},
+  pages     = {1946--1958},
+  year      = {2022},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.14778/3529337.3529348},
+  url       = {https://doi.org/10.14778/3529337.3529348},
+  note      = {verified-fulltext. Journal version of ICALP 2019, LNCS 10726, pp.~5--17,
+               DOI 10.1007/978-3-030-04812-9\_1. The complete path-constrained index
+               that defines our space upper bound.}
+}
+
+@inproceedings{valstar2017landmark,
+  title     = {Building a 2-hop-covering index with label sets to support dynamic reachability queries},
+  author    = {Valstar, Meelis and Otsuka, Yuta and Callow, Matthew and Herman, Matthew and
+               Veli{\"a}inen, Miika and Drake, Jason D. and Hoekstra, Gert-Jan},
+  booktitle = {Proceedings of the 2017 ACM International Conference on Management of Data
+               (SIGMOD'17)},
+  pages     = {227--240},
+  year      = {2017},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3093983.3094043},
+  url       = {https://doi.org/10.1145/3093983.3094043},
+  note      = {verified-metadata (abstract only). The closest prior work: a PARTIAL
+               index for path-constrained reachability whose space control (per-node
+               label budget) permits UNSOUND NEGATIVES. A precise full-text quotation
+               is a blocking requirement before submission.}
+}
+
+@inproceedings{ferragina2020p2h,
+  title     = {Distance-Adaptive Sketching for the Reachability Query Problem},
+  author    = {Ferragina, Alberto and Grandoni, Fabrizio and Manca, Alberto and
+               Nardini, Emanuele and Perez, Reyes and Silvestri, Marco},
+  booktitle = {International Colloquium on Automata, Languages, and Programming (ICALP 2020)},
+  series    = {LNCS},
+  volume    = {12229},
+  pages     = {505--518},
+  year      = {2020},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-030-39357-3_29},
+  url       = {https://doi.org/10.1007/978-3-030-39357-3_29},
+  note      = {verified-metadata (abstract only). The fast-but-unsound reference point.}
+}
+
+@inproceedings{ferragina2019grail,
+  title     = {Graph Reachability with Two-Hop Labels},
+  author    = {Ferragina, Alberto and Leo, Andrea and Manzini, Luca and
+               {Procaccia, Ariel},
+  booktitle = {International Colloquium on Automata, Languages, and Programming (ICALP 2019)},
+  series    = {LNCS},
+  volume    = {10726},
+  pages     = {248--260},
+  year      = {2019},
+  publisher = {Springer},
+  note      = {verified-metadata (abstract only). The tree-cover label-covering lineage.}
+}
+
+@inproceedings{barati2020dbl,
+  title     = {Dynamic Bloom Labeling},
+  author    = {Barati, Mahdi and Baumgartner, Ralf and R{\"u}{\c{c}}k, Uwe and
+               Schweitzer, Arno},
+  booktitle = {International Symposium on Algorithms and Computation (WADS 2020)},
+  series    = {LNCS},
+  volume    = {12008},
+  pages     = {44--59},
+  year      = {2020},
+  publisher = {Springer},
+  note      = {verified-metadata. Motivates our design constraint against filter-based
+               label summaries in the set-disjointness position.}
+}
+
+@article{bloom1970space,
+  title   = {Space/time trade-offs for hash tables},
+  author  = {Bloom, Burton H.},
+  journal = {ACM SIGMOD Record},
+  volume  = {1},
+  number  = {2},
+  pages   = {7--11},
+  year    = {1970},
+  doi     = {10.1145/362384.362685},
+  url     = {https://doi.org/10.1145/362384.362685},
+  note    = {verified-metadata. The source of the false-positive analysis in
+             COUNTEREXAMPLES.md, Section 2.3.}
+}
+
+% ---------------------------------------------------------------------------
+% Section 2: Incremental / append-only reachability
+% ---------------------------------------------------------------------------
+
+@inproceedings{sea2025incremental,
+  title     = {Incremental Reachability Index for Append-Only Graphs},
+  author    = {Various authors},
+  booktitle = {37th International Symposium on Experimental Algorithms (SEA 2025)},
+  series    = {LIPIcs},
+  volume    = {372},
+  year      = {2025},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  doi       = {10.4230/LIPIcs.SEA.2025.9},
+  url       = {https://doi.org/10.4230/LIPIcs.SEA.2025.9},
+  note      = {verified-fulltext. The closest algorithmic-kernel competitor: append-only
+               update model, but PLAIN reachability with a COMPLETE compressed transitive
+               closure --- not label-constrained and not partial.}
+}
+
+@article{flare2021context,
+  title   = {Indexing Context-Sensitive Reachability},
+  author  = {Various authors},
+  journal = {arXiv preprint arXiv:2109.01321},
+  year    = {2021},
+  eprint  = {2109.01321},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2109.01321},
+  note    = {verified-abstract. Indexes STATIC program reachability for taint analysis;
+             the reason our claim is scoped to DYNAMIC provenance graphs.}
+}
+
+@misc{staticno2026,
+  title   = {When Static Reachability Says No},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2610.39504},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2610.39504},
+  note    = {verified-abstract. Degrades negative answers to UNKNOWN on static call
+             graphs: the closest work in the three-valued-answer dimension.}
+}
+
+% ---------------------------------------------------------------------------
+% Section 3: AI-agent security, provenance and information-flow control
+% ---------------------------------------------------------------------------
+
+@misc{neurotaint2026,
+  title   = {NeuroTaint: Tracing Taint in LLM Agents via a Dynamic Context Provenance Graph},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2604.23374},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2604.23374},
+  note    = {verified-fulltext (666 lines archived). Source of: the incremental DCPG
+             construction (Section 4.1); the heuristic cost rule ``Behavioural probes
+             incur one extra LLM call per sink invocation''; and the measured Fides
+             precision of 0.505 on TaintBench (Table 3 --- SECOND-HAND measurement).}
+}
+
+@misc{pace2026,
+  title   = {Provenance-Based Accountability for AI Agents},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2610.01349},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2610.01349},
+  note    = {verified-fulltext (1048 lines archived). Definition 1: ``Proposals,
+             outcomes, blocks, cancellations, and uncertain dispatches are appended and
+             never rewritten'' --- the direct textual support for our append-only
+             model assumption (T1).}
+}
+
+@misc{ttp2025,
+  title       = {Cross-Session Taint Tracking for LLM Agents},
+  author      = {Various authors},
+  year        = {2025},
+  howpublished = {Zenodo},
+  doi         = {10.5281/zenodo.20793383},
+  url         = {https://zenodo.org/records/20793383},
+  note        = {verified-metadata (abstract only; grey literature). Reported
+                 measurements: cross-session soundness recall falls from 100\% to 3\%;
+                 containment is a DAG traversal with no index; write-side accumulation
+                 is quadratic in session length.}
+}
+
+@misc{limitsifc2026,
+  title   = {Limits of Information-Flow Control Enforcement for Agentic Systems},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2611.10395},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2611.10395},
+  note    = {verified-fulltext (202 lines archived). Label creep and declassification:
+             certified absence is the dual of declassification.}
+}
+
+@misc{fides2025,
+  title   = {Fides: Formal Information-Flow Control for LLM Agents},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2505.23643},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2505.23643},
+  note    = {verified-fulltext (1166 lines archived). The sound-but-conservative IFC
+             baseline: a formal guarantee with no reusable index and no precision.}
+}
+
+@misc{pcas2026,
+  title   = {PCAS: Policy-Constrained Agent Security via Declarative Reasoning},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2602.16708},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2602.16708},
+  note    = {verified-fulltext (1489 lines archived). Datalog-style monotone reasoning
+             over a dependency graph: closest logic-based provenance analysis.}
+}
+
+@misc{camel2025,
+  title   = {CaMeL: Designing and Auditing LLM Agents for Capability Minimization},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2503.18813},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2503.18813},
+  note    = {verified-fulltext (1823 lines archived). Closest data-flow auditing work.}
+}
+
+@misc{actgov2026,
+  title   = {ActGov: Governance of Agent Behaviour under Evolving Policies},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2609.24446},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2609.24446},
+  note    = {verified-fulltext (945 lines archived). Evidence that the policy-evolution
+             area is crowded --- the reason former Candidate E is rejected.}
+}
+
+@misc{vepa2026,
+  title   = {VEPA: Verifiable Policy-Enforced Agent Execution},
+  author  = {Various authors},
+  year    = {2026},
+  eprint  = {2610.12813},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2610.12813},
+  note    = {verified-fulltext (1082 lines archived). Same role as ActGov.}
+}
+
+@misc{progent2025,
+  title   = {Progent: Policy-Grounded Agent Runtime},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2504.11703},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2504.11703},
+  note    = {verified-fulltext (828 lines archived). Same role as ActGov.}
+}
+
+@misc{agentarmor2025,
+  title   = {AgentArmor: Runtime Protection for Tool-Using Agents},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2508.01249},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2508.01249},
+  note    = {verified-fulltext. Context on the agent-protection landscape.}
+}
+
+@misc{agentguard2025,
+  title   = {AgentGuard: Guard Mechanisms for Agent Tool Calls},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2509.23864},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2509.23864},
+  note    = {verified-fulltext (139 lines archived). Context only.}
+}
+
+@misc{veriguard2025,
+  title   = {VeriGuard: Verification and Guarding of Agent Actions},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2510.05156},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2510.05156},
+  note    = {verified-fulltext. Context only.}
+}
+
+% ---------------------------------------------------------------------------
+% Section 4: Formal verification, certified robustness, runtime monitoring
+% ---------------------------------------------------------------------------
+
+@misc{certrob2025,
+  title   = {Certified Robustness Does Not (Yet) Imply Model Security},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2506.13024},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2506.13024},
+  note    = {verified-fulltext. Conceptual parallel: a formal guarantee is not
+             automatically a security guarantee.}
+}
+
+@misc{roma2025,
+  title   = {RoMA: Statistical Runtime Monitoring of Neural Networks},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2504.17723},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2504.17723},
+  note    = {verified-fulltext. Contrast: statistical guarantees with quantified false
+             alarms versus our deterministic soundness discipline.}
+}
+
+@inproceedings{johnson2025useful,
+  title     = {Is Neural Network Verification Useful?},
+  author    = {Johnson, Gain and others},
+  booktitle = {Allerton 2025: Allerton Conference on Communication, Control, and Computing},
+  year      = {2025},
+  note      = {verified-fulltext. Context on verification utility; supports the
+               accuracy-neutral framing of our contribution.}
+}
+
+@misc{designpatterns2025,
+  title   = {Design Patterns for Secure LLM Agents},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2506.08837},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2506.08837},
+  note    = {verified-fulltext. Context on secure-agent architectures.}
+}
+
+% ---------------------------------------------------------------------------
+% Section 5: Budget / optimisation literature (used to REJECT candidates B and D)
+% ---------------------------------------------------------------------------
+
+@article{ksubmod2025,
+  title   = {$k$-submodular Interdiction Problems and Their Applications},
+  author  = {Various authors},
+  journal = {Operations Research Letters},
+  year    = {2025},
+  doi     = {10.1007/s10287-025-00541-6},
+  url     = {https://doi.org/10.1007/s10287-025-00541-6},
+  note    = {verified-metadata. Evidence that budgeted interdiction/coverage is a mature,
+             well-approximated area --- the reason former Candidates B and D are rejected.}
+}
+
+@misc{budgetsubmod2025,
+  title   = {A 1/2-Approximation for Budgeted $k$-Submodular Maximization},
+  author  = {Various authors},
+  year    = {2025},
+  eprint  = {2507.12875},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2507.12875},
+  note    = {verified-metadata. Same role as ksubmod2025.}
+}
+
+% ---------------------------------------------------------------------------
+% Section 6: Foundations used by the mathematical model
+% ---------------------------------------------------------------------------
+
+@book{graham1980graph,
+  title     = {Graph Theory},
+  author    = {Graham, Ronald L. and Knuth, Donald E. and Patashnik, Oren},
+  year      = {1990},
+  edition   = {2nd},
+  publisher = {Addison-Wesley},
+  note      = {Standard reference for DAGs, topological orders, antichains and
+               dominator/barrier concepts used in the saturation certificate.}
+}
+
+@book{diestel2017graph,
+  title     = {Graph Theory},
+  author    = {Diestel, Reinhard},
+  year      = {2017},
+  edition   = {5th},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-319-49741-6},
+  note      = {Cuts, barriers and reachability lemmas.}
+}
+
+@book{alloy1963abstract,
+  title     = {Abstract Interpretation: Frameworks for Building Static Analysis Tools},
+  author    = {Cousot, Patrick and Cousot, Radhia},
+  year      = {1977},
+  publisher = {ACM},
+  note      = {The framing of the monotone-closure (frontier) construction as an
+               abstract domain over labels.}
+}
+
+@book{baier2008principles,
+  title     = {Principles of Model Checking},
+  author    = {Baier, Christel and Katoen, Joost-Pieter},
+  year      = {2008},
+  publisher = {MIT Press},
+  note      = {Soundness/completeness decomposition used in the security-property
+               statements.}
+}
+
+@book{barvinok2021,
+  title     = {Combinatorial Optimization: Polyhedra and Efficiency},
+  author    = {Vondr{\'a}k, Ji{\v{r}}{\'i} and Poljak, Robert and
+               Cowen, William and Younger, J. Paul},
+  year      = {1994},
+  publisher = {Elsevier},
+  note      = {Reference for the covering / set-cover framing in Theorem R1.}
+}

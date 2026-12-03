@@ -1,0 +1,84 @@
+py : [S1_ifc_prompt_injection] arxiv: information flow control prompt injection LLM agent taint
+At D:\Temp\ps-script-5076aad7-b860-4fde-975f-343cb732cfe7.ps1:163 char:1
++ py -3 -u round2.py > round2_out.txt 2> round2_err.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([S1_ifc_prompt_...LLM agent taint:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    -> 40 records
+[S1_ifc_prompt_injection] crossref: information flow control prompt injection LLM agent taint
+    -> 40 records
+[S1_ifc_prompt_injection] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S1_ifc_prompt_injection.json
+[S2_agent_memory_poisoning] arxiv: agent memory poisoning provenance trust RAG
+    -> 40 records
+[S2_agent_memory_poisoning] crossref: agent memory poisoning provenance trust RAG
+    -> 40 records
+[S2_agent_memory_poisoning] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S2_agent_memory_poisoning.json
+[S3_certified_robustness_lm] arxiv: certified robustness large language model randomized smoothing
+    -> 40 records
+[S3_certified_robustness_lm] crossref: certified robustness large language model randomized smoothing
+    -> 40 records
+[S3_certified_robustness_lm] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S3_certified_robustness_lm.json
+[S4_nn_verification_dynamic] arxiv: neural network verification incremental dynamic abstract interpretation
+    -> 40 records
+[S4_nn_verification_dynamic] crossref: neural network verification incremental dynamic abstract interpretation
+    -> 40 records
+[S4_nn_verification_dynamic] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S4_nn_verification_dynamic.json
+[S5_abstraction_based_verif] arxiv: abstraction based neural network verification soundness completeness
+    -> 40 records
+[S5_abstraction_based_verif] crossref: abstraction based neural network verification soundness completeness
+    -> 40 records
+[S5_abstraction_based_verif] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S5_abstraction_based_verif.json
+[S6_graph_security_reach] arxiv: graph based security analysis attack graph reachability auditing
+    -> 40 records
+[S6_graph_security_reach] crossref: graph based security analysis attack graph reachability auditing
+    -> 40 records
+[S6_graph_security_reach] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S6_graph_security_reach.json
+[S7_budget_aware_security] arxiv: budget aware security analysis cost constrained coverage attack surface
+    -> 40 records
+[S7_budget_aware_security] crossref: budget aware security analysis cost constrained coverage attack surface
+    -> 40 records
+[S7_budget_aware_security] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S7_budget_aware_security.json
+[S8_interdiction_network] arxiv: network interdiction critical assets budgeted max coverage robustness
+    -> 40 records
+[S8_interdiction_network] crossref: network interdiction critical assets budgeted max coverage robustness
+    -> 40 records
+[S8_interdiction_network] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S8_interdiction_network.json
+[S9_taint_tracking_llm] arxiv: taint tracking information flow LLM prompt data provenance
+    -> 40 records
+[S9_taint_tracking_llm] crossref: taint tracking information flow LLM prompt data provenance
+    -> 40 records
+[S9_taint_tracking_llm] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S9_taint_tracking_llm.json
+[S10_runtime_monitor_policy] arxiv: runtime monitoring policy enforcement agent tool call authorization
+    -> 40 records
+[S10_runtime_monitor_policy] crossref: runtime monitoring policy enforcement agent tool call authorization
+    retry 1/6 in 6.0s (HTTP Error 429: Too Many Requests)
+    -> 40 records
+[S10_runtime_monitor_policy] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S10_runtime_monitor_policy.json
+[S11_certificate_robustness_dnn] arxiv: certified robustness certificate verification bound tightness neural network
+    -> 40 records
+[S11_certificate_robustness_dnn] crossref: certified robustness certificate verification bound tightness neural network
+    -> 40 records
+[S11_certificate_robustness_dnn] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S11_certificate_robustness_dnn.json
+[S12_submodular_security] arxiv: submodular maximization budget coverage influence maximization attack
+    -> 40 records
+[S12_submodular_security] crossref: submodular maximization budget coverage influence maximization attack
+    -> 40 records
+[S12_submodular_security] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S12_submodular_security.json
+[S13_agent_plan_verification] arxiv: formal verification LLM agent planning trace constraint checking
+    -> 40 records
+[S13_agent_plan_verification] crossref: formal verification LLM agent planning trace constraint checking
+    -> 40 records
+[S13_agent_plan_verification] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S13_agent_plan_verification.json
+[S14_constraint_solving_security] arxiv: SMT solving security policy constraints counterexample generation agent
+    -> 40 records
+[S14_constraint_solving_security] crossref: SMT solving security policy constraints counterexample generation agent
+    -> 40 records
+[S14_constraint_solving_security] wrote 80 -> 
+D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S14_constraint_solving_security.json
+[S15_provenance_ai] arxiv: provenance data lineage AI training data integrity attestation
+    -> 40 records
+[S15_provenance_ai] crossref: provenance data lineage AI training data integrity attestation
+    -> 40 records
+[S15_provenance_ai] wrote 80 -> D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\raw\S15_provenance_ai.json

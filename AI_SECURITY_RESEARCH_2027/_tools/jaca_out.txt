@@ -1,0 +1,67 @@
+==============================================================================
+PROTOTYPE v2 -- Joint-Aware Certified Absence (JACA)
+==============================================================================
+
+--- n=60, deg=3 ---
+  queries                        : 1475
+  sound negatives available      : 1291 (87.5%)
+  U-closure FALSE verdicts       : 474 (32.1%)
+  JACA FALSE verdicts            : 474 (32.1%)
+  JACA unsound                   : 0  <-- must be 0
+  JACA recovery of negatives     : 36.7%
+  closure recovery of negatives  : 36.7%
+  JACA stats                     : {'G_entries': 273, 'nodes': 45}
+
+--- n=120, deg=3 ---
+  queries                        : 1493
+  sound negatives available      : 1352 (90.6%)
+  U-closure FALSE verdicts       : 541 (36.2%)
+  JACA FALSE verdicts            : 541 (36.2%)
+  JACA unsound                   : 0  <-- must be 0
+  JACA recovery of negatives     : 40.0%
+  closure recovery of negatives  : 40.0%
+  JACA stats                     : {'G_entries': 519, 'nodes': 87}
+
+--- n=240, deg=4 ---
+  queries                        : 1490
+  sound negatives available      : 1288 (86.4%)
+  U-closure FALSE verdicts       : 353 (23.7%)
+  JACA FALSE verdicts            : 353 (23.7%)
+  JACA unsound                   : 0  <-- must be 0
+  JACA recovery of negatives     : 27.4%
+  closure recovery of negatives  : 27.4%
+  JACA stats                     : {'G_entries': 1333, 'nodes': 195}
+
+--- n=400, deg=4 ---
+  queries                        : 1497
+  sound negatives available      : 1370 (91.5%)
+  U-closure FALSE verdicts       : 386 (25.8%)
+  JACA FALSE verdicts            : 386 (25.8%)
+  JACA unsound                   : 0  <-- must be 0
+  JACA recovery of negatives     : 28.2%
+  closure recovery of negatives  : 28.2%
+  JACA stats                     : {'G_entries': 2097, 'nodes': 320}
+
+==============================================================================
+INCREMENTAL MAINTENANCE OF JACA
+==============================================================================
+
+  In the incremental setting we CANNOT enumerate all path label-sets
+  (that is exponential).  We witness only:
+     (a) the direct edge label {l} at the source of each new edge,
+     (b) label-sets obtained by extending already-witnessed sets at
+         predecessors (bounded reverse propagation).
+  The over-approximation property must then be maintained under
+  truncation: dropping S is safe iff some kept S' subset S.
+
+  The open technical questions -- and the research contribution -- are:
+     Q1. What is the tight relationship between the budget B, the
+         number of updates, and the fraction of sound negatives
+         recovered?  (A concrete trade-off theorem.)
+     Q2. What is the worst-case update cost of maintaining the
+         downward-closed family under insertions?
+     Q3. Can the certification be strengthened from "no Psi-path leaves
+         s" (node-local) to "no Psi-path from s reaches any node in a
+         given sink set" (target-aware), which is what the security
+         application actually needs?
+

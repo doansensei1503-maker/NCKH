@@ -1,0 +1,4 @@
+OK   arxiv   : 5 recs
+        - Grammar-Constrained (CFL) Reachability: Subcubic Preprocessing, Indexing Trade-offs, and | 2026 | 2602.23401v1
+        - The reachability problem for vector addition systems with a stack is not elementary | 2013 | 1310.1767v1
+FAIL s2      : GET failed: https://api.semanticscholar.org/graph/v1/paper/search?query=incremental%20reachability%20label%20constrained&limit=5&fields=title,authors,year,venue,publicationVenue,externalIds,abstract,c

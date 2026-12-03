@@ -1,0 +1,135 @@
+### A1_andor_evidence_graph :: AND-OR graph evidence dependency inference :: {'query': 'AND-OR graph evidence dependency inference', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### A2_both_evidence_reasoning :: both-cause AND cause OR inference probabilistic logic :: {'query': 'both-cause AND cause OR inference probabilistic logic', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### A3_truth_maintenance_belief_revision :: belief revision truth maintenance system retraction :: {'query': 'belief revision truth maintenance system retraction', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### C1_readonce_boolean :: read-once Boolean function evaluation exact algorithm :: {'query': 'read-once Boolean function evaluation exact algorithm', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### C2_stochastic_boolean_eval :: stochastic Boolean function evaluation bounded error read-once :: {'query': 'stochastic Boolean function evaluation bounded error read-once', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### C3_dnf_size_approx :: approximation of DNF size stochastic read-once DNF :: {'query': 'approximation of DNF size stochastic read-once DNF', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### C4_dnf_hitting_set :: hitting set DNF evaluation approximation ratio streaming :: {'query': 'hitting set DNF evaluation approximation ratio streaming', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### D1_st_connectivity_cost :: st-connectivity queries graph edge failures inspection cost :: {'query': 'st-connectivity queries graph edge failures inspection cost', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### D2_budgeted_connectivity :: budgeted reliability network interdiction s-t connectivity :: {'query': 'budgeted reliability network interdiction s-t connectivity', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### D3_stochastic_connectivity_cost :: stochastic s-t connectivity sequence dependent cost :: {'query': 'stochastic s-t connectivity sequence dependent cost', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### E1_incremental_verification_policy :: incremental verification policy change model checking :: {'query': 'incremental verification policy change model checking', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### E2_incremental_smt_context :: incremental SAT solving assumption change context :: {'query': 'incremental SAT solving assumption change context', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### E3_incremental_model_checking :: incremental model checking reuse proof obligations :: {'query': 'incremental model checking reuse proof obligations', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### F1_dynamic_reachability_partial :: dynamic reachability partial indexing no false negatives :: {'query': 'dynamic reachability partial indexing no false negatives', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### F2_dynamic_label_reachability :: fully dynamic label constrained reachability queries :: {'query': 'fully dynamic label constrained reachability queries', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### F3_regular_path_query :: regular path queries reachability automata labels :: {'query': 'regular path queries reachability automata labels', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### F4_incremental_transitive_closure :: incremental transitive closure maintenance dynamic graph :: {'query': 'incremental transitive closure maintenance dynamic graph', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### G1_partial_indexing_sound :: partial indexing sound negative filtering dynamic graph :: {'query': 'partial indexing sound negative filtering dynamic graph', 'n': 80, 'arxiv': 40, 'crossref': 40}
+### G2_conditional_reachability :: conditional reachability query subgraph constraints :: {'query': 'conditional reachability query subgraph constraints', 'n': 80, 'arxiv': 40, 'crossref': 40}
+{
+ "A1_andor_evidence_graph": {
+  "query": "AND-OR graph evidence dependency inference",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "A2_both_evidence_reasoning": {
+  "query": "both-cause AND cause OR inference probabilistic logic",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "A3_truth_maintenance_belief_revision": {
+  "query": "belief revision truth maintenance system retraction",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "C1_readonce_boolean": {
+  "query": "read-once Boolean function evaluation exact algorithm",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "C2_stochastic_boolean_eval": {
+  "query": "stochastic Boolean function evaluation bounded error read-once",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "C3_dnf_size_approx": {
+  "query": "approximation of DNF size stochastic read-once DNF",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "C4_dnf_hitting_set": {
+  "query": "hitting set DNF evaluation approximation ratio streaming",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "D1_st_connectivity_cost": {
+  "query": "st-connectivity queries graph edge failures inspection cost",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "D2_budgeted_connectivity": {
+  "query": "budgeted reliability network interdiction s-t connectivity",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "D3_stochastic_connectivity_cost": {
+  "query": "stochastic s-t connectivity sequence dependent cost",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "E1_incremental_verification_policy": {
+  "query": "incremental verification policy change model checking",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "E2_incremental_smt_context": {
+  "query": "incremental SAT solving assumption change context",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "E3_incremental_model_checking": {
+  "query": "incremental model checking reuse proof obligations",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "F1_dynamic_reachability_partial": {
+  "query": "dynamic reachability partial indexing no false negatives",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "F2_dynamic_label_reachability": {
+  "query": "fully dynamic label constrained reachability queries",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "F3_regular_path_query": {
+  "query": "regular path queries reachability automata labels",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "F4_incremental_transitive_closure": {
+  "query": "incremental transitive closure maintenance dynamic graph",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "G1_partial_indexing_sound": {
+  "query": "partial indexing sound negative filtering dynamic graph",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ },
+ "G2_conditional_reachability": {
+  "query": "conditional reachability query subgraph constraints",
+  "n": 80,
+  "arxiv": 40,
+  "crossref": 40
+ }
+}

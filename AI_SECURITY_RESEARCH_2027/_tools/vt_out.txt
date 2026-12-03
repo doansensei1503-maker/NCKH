@@ -1,0 +1,69 @@
+==============================================================================
+SCOPE OF THE LABEL-CLOSURE COUNTEREXAMPLE
+==============================================================================
+  degenerate (s == t) cases checked : 2889
+    unsound                        : 2889
+  non-degenerate (s != t) checked   : 23112
+    unsound                        : 0   <-- must be 0
+
+  VERDICT: the label-closure certificate is SOUND for s != t; the only
+  failure mode is the degenerate zero-length path s == t.
+
+==============================================================================
+TIGHTNESS: recovery rate of sound negatives
+==============================================================================
+
+  n=60, deg=3
+    queries                     : 1178
+    sound negatives available  : 1050 (89.1%)
+    recovered by closure test  : 382 (36.4% of available)
+    STILL REQUIRING TRAVERSAL   : 668 (56.7% of all queries)
+
+  n=120, deg=3
+    queries                     : 1188
+    sound negatives available  : 1068 (89.9%)
+    recovered by closure test  : 417 (39.0% of available)
+    STILL REQUIRING TRAVERSAL   : 651 (54.8% of all queries)
+
+  n=240, deg=4
+    queries                     : 1193
+    sound negatives available  : 1049 (87.9%)
+    recovered by closure test  : 278 (26.5% of available)
+    STILL REQUIRING TRAVERSAL   : 771 (64.6% of all queries)
+
+==============================================================================
+WHY THE CLOSURE TEST IS WEAK (the research motivation)
+==============================================================================
+
+  The closure test U(s) discards the JOINT structure of labels:
+  it says 'label a occurs on SOME path from s' but not 'a occurs on a
+  path whose other labels are also in Psi'.
+
+  Concretely, a node s may have out-edges
+      s --a--> x        (then a-only paths continue)
+      s --b--> y        (then b-only paths continue)
+  and the paths from x and y never mix.  Then Psi={a,b} is rejected by
+  the naive test only if U(s) is computed as the UNION (so a,b in U(s),
+  test passes -> no certificate), yet in fact NO path from s uses both
+  a and b.  A joint-aware certificate would certify FALSE for Psi={a,b}.
+
+  The research contribution is therefore:
+
+    Maintain, for each node v, a summary of the JOINT label structure of
+    paths from v, in a form that supports per-query certification of
+    ABSENCE for arbitrary label sets Psi, under insertions, with:
+      (i)  soundness (never a false negative),
+      (ii) bounded size,
+      (iii) provable update and query complexity.
+
+  Natural mathematical objects:
+      - a monotone Boolean function f_v : 2^Sigma -> {0,1} with
+        f_v(Psi) = 1  iff  some path from v has all labels in Psi;
+      - equivalently the family of minimal label-sets (an antichain);
+      - equivalently a hypergraph of minimal path label-sets.
+
+  Because Psi ranges over 2^|Sigma| and the antichain can be
+  exponentially large, the contribution must be a BOUNDED summary whose
+  soundness loss is quantified -- that is the technical heart of the
+  paper, and it is exactly what the CSUR survey names as open.
+
