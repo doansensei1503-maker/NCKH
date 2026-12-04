@@ -1,0 +1,1621 @@
+{
+  "ttp2025crosssession": {
+    "query": "Cross-Session Taint Tracking for LLM Agents",
+    "hits": {
+      "crossref": [
+        {
+          "title": "Taint-Exchange: A Generic System for Cross-Process and Cross-Host Taint Tracking",
+          "authors": [
+            "Angeliki Zavou",
+            "Georgios Portokalidis",
+            "Angelos D. Keromytis"
+          ],
+          "year": 2011,
+          "doi": "10.1007/978-3-642-25141-2_8",
+          "venue": "Lecture Notes in Computer Science",
+          "publisher": "Springer Berlin Heidelberg",
+          "type": "book-chapter",
+          "citations": 12
+        },
+        {
+          "title": "S-VEAM: A Shared Spectral Memory for Cross-Session Retrieval in Long-Horizon LLM Agents",
+          "authors": [
+            "Jungbae Yi",
+            "James Geraci"
+          ],
+          "year": 2026,
+          "doi": "10.1145/3799682.3840582",
+          "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+          "publisher": "ACM",
+          "type": "proceedings-article",
+          "citations": 0
+        },
+        {
+          "title": "Dynamic Taint-tracking: Directions for Future Research",
+          "authors": [
+            "Fabian Berner",
+            "Johannes Sametinger"
+          ],
+          "year": 2019,
+          "doi": "10.5220/0008118502940305",
+          "venue": "Proceedings of the 16th International Joint Conference on e-Business and Telecommunications",
+          "publisher": "SCITEPRESS - Science and Technology Publications",
+          "type": "proceedings-article",
+          "citations": 4
+        },
+        {
+          "title": "MEMTIER: Tiered Retrieval, Session-Level Injection, and Typed Consolidation for Long-Running LLM Agents",
+          "authors": [
+            "Bronislav Sidik",
+            "Lior Rokach"
+          ],
+          "year": 2026,
+          "doi": "10.3390/a19070607",
+          "venue": "Algorithms",
+          "publisher": "MDPI AG",
+          "type": "journal-article",
+          "citations": 0
+        },
+        {
+          "title": "When Do Language Models Reach Nash? Heterogeneous Cross-Family LLM Agents in Classic Economic Games.",
+          "authors": [
+            "Alexandra Bernadotte",
+            "Ivan Menshikov"
+          ],
+          "year": 2026,
+          "doi": "10.2139/ssrn.7637178",
+          "venue": null,
+          "publisher": "Elsevier BV",
+          "type": "posted-content",
+          "citations": 0
+        },
+        {
+          "title": "Mechanism-Centric Cross-Domain Retrieval for Scientific Discovery: LLM Agents for Structural Isomorphism Beyond Semantic Similarity",
+          "authors": [
+            "Huajun Zhou",
+            "Guozhu Jia"
+          ],
+          "year": 2026,
+          "doi": "10.2139/ssrn.6329666",
+          "venue": null,
+          "publisher": "Elsevier BV",
+          "type": "posted-content",
+          "citations": 0
+        },
+        {
+          "title": "Enhancing memory retrieval in generative agents through LLM-trained cross attention networks",
+          "authors": [
+            "Chuanyang Hong",
+            "Qingyun He"
+          ],
+          "year": 2025,
+          "doi": "10.3389/fpsyg.2025.1591618",
+          "venue": "Frontiers in Psychology",
+          "publisher": "Frontiers Media SA",
+          "type": "journal-article",
+          "citations": 9
+        },
+        {
+          "title": "Evaluating the Multilingual Capabilities of LLM-based Web UI Agents",
+          "authors": [
+            "Sreejon Biswas Antor"
+          ],
+          "year": 2025,
+          "doi": "10.62891/2d7c8429",
+          "venue": null,
+          "publisher": "DeSci Labs AG",
+          "type": "posted-content",
+          "citations": 0
+        }
+      ],
+      "openalex": [
+        {
+          "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+          "authors": [
+            "Yuandao Cai",
+            "Wensheng Tang",
+            "Cheng Wen",
+            "Shengchao Qin"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2604.23374",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 29
+        },
+        {
+          "title": "Policy-Invisible Violations in LLM-Based Agents",
+          "authors": [
+            "Jie Wu",
+            "Ming Gong"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2604.12177",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 3
+        },
+        {
+          "title": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+          "authors": [
+            "Yiqi Wang",
+            "Jiaqi Zhang",
+            "Zhangkai Wu",
+            "Taotao Cai",
+            "Zirui Liu",
+            "Zequn Sun",
+            "Mingkai Zheng",
+            "Manqing Dong",
+            "Yu-Xuan Qiu",
+            "Xuefei Yin",
+            "Yanming Zhu"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2606.04990",
+          "venue": "Transactions on machine learning research",
+          "type": "article",
+          "citations": 90
+        },
+        {
+          "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+          "authors": [
+            "A.G. Kravchenko",
+            "Vadim Liventsev",
+            "Innokentii Konstantinov",
+            "Ildar Iskhakov",
+            "Matvey Kukuy"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2607.24625",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 14
+        },
+        {
+          "title": "Agent-Warden: eBPF-Based Kernel-Native Process-File Provenance Tracking for LLM Agents",
+          "authors": [
+            "Dongxu Cui",
+            "Zhichao Gu",
+            "Ping Zheng",
+            "Simeng Han",
+            "Yong Liao"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2609.38245",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 1
+        },
+        {
+          "title": "RTBAS: Defending LLM Agents Against Prompt Injection and Privacy Leakage",
+          "authors": [
+            "Peter Zhong",
+            "Siyuan Chen",
+            "Ruiqi Wang",
+            "McKenna McCall",
+            "Ben L. Titzer",
+            "Miller, Heather",
+            "Phillip B. Gibbons"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.48550/arxiv.2502.08966",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 123
+        },
+        {
+          "title": "Runtime Policy Enforcement for MCP-Based LLM Agents",
+          "authors": [
+            "Shanshan Wang",
+            "Si Zhu",
+            "R K Li"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.3390/electronics15132829",
+          "venue": "Electronics",
+          "type": "article",
+          "citations": 18
+        },
+        {
+          "title": "Co-RedTeam: Orchestrated Security Discovery and Exploitation with LLM Agents",
+          "authors": [
+            "Peng He",
+            "Ash Fox",
+            "Lesly Miculicich",
+            "Stefan Friedli",
+            "Daniel Fabian",
+            "Salih Burak Gokturk",
+            "Jiliang Tang",
+            "Chen-Yu Lee",
+            "Tomas Pfister",
+            "Long T. Le"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2602.02164",
+          "venue": "International Conference on Machine Learning",
+          "type": "conference-paper",
+          "citations": 21
+        }
+      ],
+      "dblp": [],
+      "arxiv": [
+        {
+          "title": "RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility",
+          "authors": [
+            "Imad Aouali",
+            "Flavian Vasile",
+            "Clijo Jose",
+            "Otmane Sakhi",
+            "Alexandre Gilotte",
+            "Benjamin Heymann"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2605.18805",
+          "url": "http://arxiv.org/abs/2605.18805v2"
+        },
+        {
+          "title": "DeFA: Dependency-Guided Failure Attribution for LLM Agents",
+          "authors": [
+            "Bo Deng",
+            "Xinlei Zheng",
+            "Yi Wei",
+            "Kang Zhou",
+            "Chongyang Tao",
+            "Renzhao Liang",
+            "Xuanren Chen",
+            "Lifan Guo",
+            "Chi Zhang"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2610.01256",
+          "url": "http://arxiv.org/abs/2610.01256v1"
+        },
+        {
+          "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+          "authors": [
+            "Yuandao Cai",
+            "Wensheng Tang",
+            "Cheng Wen",
+            "Shengchao Qin"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2604.23374",
+          "url": "http://arxiv.org/abs/2604.23374v1"
+        },
+        {
+          "title": "Uncertainty Decomposition for Clarification Seeking in LLM Agents",
+          "authors": [
+            "Gregory Matsnev"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2606.19559",
+          "url": "http://arxiv.org/abs/2606.19559v1"
+        },
+        {
+          "title": "Drawing on Memory: Dual-Trace Encoding Improves Cross-Session Recall in LLM Agents",
+          "authors": [
+            "Benjamin Stern",
+            "Peter Nadel"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2604.12948",
+          "url": "http://arxiv.org/abs/2604.12948v1"
+        },
+        {
+          "title": "Cross-Agent Campaign Attribution: Linking Asynchronous Attacks Across LLM Agents",
+          "authors": [
+            "SangJin Park",
+            "Myungsub Choi",
+            "Jineok Kim",
+            "Minseung Kang"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2607.18826",
+          "url": "http://arxiv.org/abs/2607.18826v1"
+        },
+        {
+          "title": "Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering",
+          "authors": [
+            "Chenyu Zhou",
+            "Huacan Chai",
+            "Wenteng Chen",
+            "Zihan Guo",
+            "Rong Shan",
+            "Yuanyi Song",
+            "Tianyi Xu",
+            "Yingxuan Yang",
+            "Aofan Yu",
+            "Weiming Zhang",
+            "Congming Zheng",
+            "Jiachen Zhu"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2604.08224",
+          "url": "http://arxiv.org/abs/2604.08224v1"
+        },
+        {
+          "title": "YouZhi: Towards High-Concurrency Financial LLMs via Adaptive GQA-to-MLA Transition",
+          "authors": [
+            "PSBC LLM Team",
+            "Huawei LLM Team",
+            "Ruihan Long",
+            "Junjie Wu",
+            "Tianan Zhang",
+            "Duo Zhang",
+            "Yaozong Wu",
+            "Jinbin Fu",
+            "Chang Liu",
+            "Zhentao Tang",
+            "Wenshuang Yang",
+            "Xin Wang"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2606.05868",
+          "url": "http://arxiv.org/abs/2606.05868v1"
+        }
+      ]
+    }
+  },
+  "ksubmod2025": {
+    "query": "k-submodular interdiction problems under distributional risk-receptiveness and robustness",
+    "hits": {
+      "crossref": [
+        {
+          "title": "k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning",
+          "authors": [
+            "Seonghun Park",
+            "Manish Bansal"
+          ],
+          "year": 2025,
+          "doi": "10.1007/s10287-025-00541-6",
+          "venue": "Computational Management Science",
+          "publisher": "Springer Science and Business Media LLC",
+          "type": "journal-article",
+          "citations": 0
+        },
+        {
+          "title": "Localized Distributional Robustness in Submodular Multi-Task Subset Selection",
+          "authors": [
+            "Ege C. Kaya",
+            "Abolfazl Hashemi"
+          ],
+          "year": 2024,
+          "doi": "10.1109/tsp.2024.3492165",
+          "venue": "IEEE Transactions on Signal Processing",
+          "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "type": "journal-article",
+          "citations": 0
+        },
+        {
+          "title": "Generalizing to Unseen Domains With Wasserstein Distributional Robustness Under Limited Source Knowledge_supp1-3434498.pdf",
+          "authors": [
+            "Yang Li"
+          ],
+          "year": null,
+          "doi": "10.1109/jstsp.2024.3434498/mm1",
+          "venue": null,
+          "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "type": "component",
+          "citations": 0
+        },
+        {
+          "title": null,
+          "authors": [],
+          "year": 2019,
+          "doi": "10.46540/8049-00021b",
+          "venue": null,
+          "publisher": "Danmarks Frie Forskningsfond",
+          "type": "grant",
+          "citations": null
+        },
+        {
+          "title": "Stochastic maximum flow interdiction problems under heterogeneous risk preferences",
+          "authors": [
+            "Xiao Lei",
+            "Siqian Shen",
+            "Yongjia Song"
+          ],
+          "year": 2018,
+          "doi": "10.1016/j.cor.2017.09.004",
+          "venue": "Computers &amp; Operations Research",
+          "publisher": "Elsevier BV",
+          "type": "journal-article",
+          "citations": 38
+        },
+        {
+          "title": "Testing JSON Schema Instruction Artifacts: Distributional Robustness under Validation-Equivalent Serialization and JSON Mode",
+          "authors": [
+            "Shengyao Sun"
+          ],
+          "year": 2026,
+          "doi": "10.21203/rs.3.rs-10610100/v1",
+          "venue": null,
+          "publisher": "Springer Science and Business Media LLC",
+          "type": "posted-content",
+          "citations": 0
+        },
+        {
+          "title": "Randomization of spectral risk measures and distributional robustness",
+          "authors": [
+            "Manlan Li",
+            "Xiaojiao Tong",
+            "Huifu Xu"
+          ],
+          "year": 2025,
+          "doi": "10.21314/jor.2025.001",
+          "venue": "The Journal of Risk",
+          "publisher": "Infopro Digital Services Limited",
+          "type": "journal-article",
+          "citations": 0
+        },
+        {
+          "title": "Evaluating Pipeline Robustness Under Distributional Shifts",
+          "authors": [
+            "Jahid Hasan",
+            "Jingya Wang",
+            "Romila Pradhan"
+          ],
+          "year": 2026,
+          "doi": "10.1109/icde65706.2026.00338",
+          "venue": "2026 IEEE 42nd International Conference on Data Engineering (ICDE)",
+          "publisher": "IEEE",
+          "type": "proceedings-article",
+          "citations": 0
+        }
+      ],
+      "openalex": [
+        {
+          "title": "k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning",
+          "authors": [
+            "Seonghun Park",
+            "Manish Bansal"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.1007/s10287-025-00541-6",
+          "venue": "Computational Management Science",
+          "type": "article",
+          "citations": 2
+        },
+        {
+          "title": "Distributionally Risk-Receptive and Robust Multistage Stochastic Integer Programs and Interdiction Models",
+          "authors": [
+            "Sumin Kang",
+            "Manish Bansal"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.1007/s10107-024-02192-y",
+          "venue": "Mathematical Programming",
+          "type": "article",
+          "citations": 7
+        },
+        {
+          "title": "Distributionally Ambiguous Stackelberg Combinatorial Games for Submodular Optimization and Camera View-Frame Placement",
+          "authors": [
+            "Seonghun Park"
+          ],
+          "year": 2026,
+          "doi": null,
+          "venue": "VTechWorks (Virginia Tech)",
+          "type": "dissertation",
+          "citations": 0
+        },
+        {
+          "title": "Introduction to the collection “stochastic optimization: methodological advancements and modern applications”",
+          "authors": [
+            "Trine Krogh Boomsma",
+            "Francesca Maggioni",
+            "Giovanni Pantuso"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.1007/s10287-026-00573-6",
+          "venue": "Computational Management Science",
+          "type": "editorial",
+          "citations": 0
+        }
+      ],
+      "dblp": [],
+      "arxiv": [
+        {
+          "title": "$k$-Submodular Interdiction Problems under Distributional Risk-Receptiveness and Robustness: Application to Machine Learning",
+          "authors": [
+            "Seonghun Park",
+            "Manish Bansal"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.13023",
+          "url": "http://arxiv.org/abs/2406.13023v4"
+        },
+        {
+          "title": "A unified continuous greedy algorithm for $k$-submodular maximization under a down-monotone constraint",
+          "authors": [
+            "Hongyang Zhang",
+            "Wenchang Luo"
+          ],
+          "year": 2023,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2311.18239",
+          "url": "http://arxiv.org/abs/2311.18239v2"
+        },
+        {
+          "title": "Distributionally Risk-Receptive and Robust Multistage Stochastic Integer Programs and Interdiction Models",
+          "authors": [
+            "Sumin Kang",
+            "Manish Bansal"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.05256",
+          "url": "http://arxiv.org/abs/2406.05256v2"
+        },
+        {
+          "title": "On the completeness of several fortification-interdiction games in the Polynomial Hierarchy",
+          "authors": [
+            "Alberto Boggio Tomasaz",
+            "Margarida Carvalho",
+            "Roberto Cordone",
+            "Pierre Hosteins"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.01756",
+          "url": "http://arxiv.org/abs/2406.01756v3"
+        },
+        {
+          "title": "Robust Network Flow Interdiction Problems with Applications to Counter-Narcotics",
+          "authors": [
+            "Diksha Gupta",
+            "Madhav Marathe",
+            "Anil Vullikanti"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2606.14611",
+          "url": "http://arxiv.org/abs/2606.14611v2"
+        },
+        {
+          "title": "k-Submodular Cover Problem with a Matroid Constraint",
+          "authors": [
+            "Xinru Li",
+            "Donglei Du",
+            "Qian Liu",
+            "Yang Zhou",
+            "Min Li"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2610.26989",
+          "url": "http://arxiv.org/abs/2610.26989v2"
+        },
+        {
+          "title": "Parameterized Complexity of Edge Interdiction Problems",
+          "authors": [
+            "Jiong Guo",
+            "Yash Raj Shrestha"
+          ],
+          "year": 2014,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1401.2532",
+          "url": "http://arxiv.org/abs/1401.2532v1"
+        },
+        {
+          "title": "Interdicting Structured Combinatorial Optimization Problems with {0,1}-Objectives",
+          "authors": [
+            "Stephen R. Chestnut",
+            "Rico Zenklusen"
+          ],
+          "year": 2015,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1511.02484",
+          "url": "http://arxiv.org/abs/1511.02484v1"
+        }
+      ]
+    }
+  },
+  "budgetsubmod2025": {
+    "query": "budgeted k-submodular interdiction",
+    "hits": {
+      "crossref": [
+        {
+          "title": "Data-dependent evaluations for budgeted submodular maximization",
+          "authors": [
+            "Lejian Zhang"
+          ],
+          "year": null,
+          "doi": "10.32657/10356/204663",
+          "venue": null,
+          "publisher": "Nanyang Technological University",
+          "type": "dissertation",
+          "citations": 0
+        },
+        {
+          "title": "Budgeted Adaptive Submodular Maximization",
+          "authors": [
+            "Jing Yuan",
+            "Qi Cai",
+            "Xin Gao",
+            "Twumasi Mensah-Boateng",
+            "Shaojie Tang"
+          ],
+          "year": 2026,
+          "doi": "10.2139/ssrn.7598138",
+          "venue": null,
+          "publisher": "Elsevier BV",
+          "type": "posted-content",
+          "citations": 0
+        },
+        {
+          "title": "Practical Budgeted Submodular Maximization",
+          "authors": [
+            "Moran Feldman",
+            "Zeev Nutov",
+            "Elad Shoham"
+          ],
+          "year": 2022,
+          "doi": "10.1007/s00453-022-01071-2",
+          "venue": "Algorithmica",
+          "publisher": "Springer Science and Business Media LLC",
+          "type": "journal-article",
+          "citations": 15
+        },
+        {
+          "title": "Robust combinatorial optimization problems under budgeted interdiction uncertainty",
+          "authors": [
+            "Marc Goerigk",
+            "Mohammad Khosravi"
+          ],
+          "year": 2024,
+          "doi": "10.1007/s00291-024-00772-0",
+          "venue": "OR Spectrum",
+          "publisher": "Springer Science and Business Media LLC",
+          "type": "journal-article",
+          "citations": 3
+        },
+        {
+          "title": "Generalized budgeted submodular set function maximization",
+          "authors": [
+            "Francesco Cellinese",
+            "Gianlorenzo D'Angelo",
+            "Gianpiero Monaco",
+            "Yllka Velaj"
+          ],
+          "year": 2021,
+          "doi": "10.1016/j.ic.2021.104741",
+          "venue": "Information and Computation",
+          "publisher": "Elsevier BV",
+          "type": "journal-article",
+          "citations": 1
+        },
+        {
+          "title": "Budgeted Sequence Submodular Maximization",
+          "authors": [
+            "Xuefeng Chen",
+            "Liang Feng",
+            "Xin Cao",
+            "Yifeng Zeng",
+            "Yaqing Hou"
+          ],
+          "year": 2022,
+          "doi": "10.24963/ijcai.2022/656",
+          "venue": "Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence",
+          "publisher": "International Joint Conferences on Artificial Intelligence Organization",
+          "type": "proceedings-article",
+          "citations": 1
+        },
+        {
+          "title": "On the Approximability of Budgeted Allocations and Improved Lower Bounds for Submodular Welfare Maximization and GAP",
+          "authors": [
+            "Deeparnab Chakrabarty",
+            "Gagan Goel"
+          ],
+          "year": 2008,
+          "doi": "10.1109/focs.2008.47",
+          "venue": "2008 49th Annual IEEE Symposium on Foundations of Computer Science",
+          "publisher": "IEEE",
+          "type": "proceedings-article",
+          "citations": 28
+        },
+        {
+          "title": "A Branch-and-Cut Algorithm for Submodular Interdiction Games",
+          "authors": [
+            "Kübra Tanınmış",
+            "Markus Sinnl"
+          ],
+          "year": 2022,
+          "doi": "10.1287/ijoc.2022.1196",
+          "venue": "INFORMS Journal on Computing",
+          "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+          "type": "journal-article",
+          "citations": 5
+        }
+      ],
+      "openalex": [
+        {
+          "title": "Supermodularity and Submodularity in Network Interdiction",
+          "authors": [
+            "Bo Zhou",
+            "Ruiwei Jiang",
+            "Siqian Shen"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2606.10345",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 1
+        },
+        {
+          "title": "A Branch-and-Cut Algorithm for Submodular Interdiction Games",
+          "authors": [
+            "Kübra Tanınmış",
+            "Markus Sinnl"
+          ],
+          "year": 2022,
+          "doi": "https://doi.org/10.1287/ijoc.2022.1196",
+          "venue": "INFORMS journal on computing",
+          "type": "article",
+          "citations": 11
+        },
+        {
+          "title": "k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning",
+          "authors": [
+            "Seonghun Park",
+            "Manish Bansal"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.1007/s10287-025-00541-6",
+          "venue": "Computational Management Science",
+          "type": "article",
+          "citations": 2
+        },
+        {
+          "title": "Submodularity in Conic Quadratic Mixed 0–1 Optimization",
+          "authors": [
+            "Alper Atamtürk",
+            "Andrés Gómez"
+          ],
+          "year": 2020,
+          "doi": "https://doi.org/10.1287/opre.2019.1888",
+          "venue": "Operations Research",
+          "type": "article",
+          "citations": 43
+        },
+        {
+          "title": "Optimal Interdiction of Unreactive Markovian Evaders",
+          "authors": [
+            "Alexander Gutfraind",
+            "Aric A. Hagberg",
+            "Feng Pan"
+          ],
+          "year": 2009,
+          "doi": "https://doi.org/10.1007/978-3-642-01929-6_9",
+          "venue": "Lecture notes in computer science",
+          "type": "conference-paper",
+          "citations": 36
+        },
+        {
+          "title": "Randomized Max-Vertex-Coverage Interdiction under Matroid Constraints",
+          "authors": [
+            "Changjun Wang",
+            "Chenhao Wang"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2605.10526",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 0
+        },
+        {
+          "title": "Fast Stochastic Greedy Algorithm for k-Submodular Cover Problem",
+          "authors": [
+            "Hue Thi Nguyen",
+            "Tan D. Tran",
+            "Nguyễn Long Giang",
+            "Canh V. Pham"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.1007/978-981-92-2590-3_15",
+          "venue": "Communications in computer and information science",
+          "type": "conference-paper",
+          "citations": 2
+        },
+        {
+          "title": "Network Interdiction Using Adversarial Traffic Flows",
+          "authors": [
+            "Xinzhe Fu",
+            "Eytan Modiano"
+          ],
+          "year": 2019,
+          "doi": "https://doi.org/10.1109/infocom.2019.8737475",
+          "venue": "IEEE Conference on Computer Communications (INFOCOM)",
+          "type": "conference-paper",
+          "citations": 21
+        }
+      ],
+      "dblp": [],
+      "arxiv": [
+        {
+          "title": "A unified continuous greedy algorithm for $k$-submodular maximization under a down-monotone constraint",
+          "authors": [
+            "Hongyang Zhang",
+            "Wenchang Luo"
+          ],
+          "year": 2023,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2311.18239",
+          "url": "http://arxiv.org/abs/2311.18239v2"
+        },
+        {
+          "title": "On the completeness of several fortification-interdiction games in the Polynomial Hierarchy",
+          "authors": [
+            "Alberto Boggio Tomasaz",
+            "Margarida Carvalho",
+            "Roberto Cordone",
+            "Pierre Hosteins"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.01756",
+          "url": "http://arxiv.org/abs/2406.01756v3"
+        },
+        {
+          "title": "$k$-Submodular Interdiction Problems under Distributional Risk-Receptiveness and Robustness: Application to Machine Learning",
+          "authors": [
+            "Seonghun Park",
+            "Manish Bansal"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.13023",
+          "url": "http://arxiv.org/abs/2406.13023v4"
+        },
+        {
+          "title": "Budget and Profit Approximations for Spanning Tree Interdiction",
+          "authors": [
+            "Rafail Ostrovsky",
+            "Yuval Rabani",
+            "Yoav Siman Tov"
+          ],
+          "year": 2025,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2507.19178",
+          "url": "http://arxiv.org/abs/2507.19178v1"
+        },
+        {
+          "title": "Finite groups and $k$-submodular subgroups",
+          "authors": [
+            "T. I. Vasilyeva"
+          ],
+          "year": 2024,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2406.04704",
+          "url": "http://arxiv.org/abs/2406.04704v2"
+        },
+        {
+          "title": "A 1/2-Approximation for Budgeted $k$-Submodular Maximization",
+          "authors": [
+            "Chenhao Wang"
+          ],
+          "year": 2025,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2507.12875",
+          "url": "http://arxiv.org/abs/2507.12875v1"
+        },
+        {
+          "title": "Budgeted Embedding Table For Recommender Systems",
+          "authors": [
+            "Yunke Qu",
+            "Tong Chen",
+            "Quoc Viet Hung Nguyen",
+            "Hongzhi Yin"
+          ],
+          "year": 2023,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2310.14884",
+          "url": "http://arxiv.org/abs/2310.14884v8"
+        },
+        {
+          "title": "Streaming algorithms for Budgeted $k$-Submodular Maximization problem",
+          "authors": [
+            "Canh V. Pham",
+            "Quang C. Vu",
+            "Dung K. T. Ha",
+            "Tai T. Nguyen"
+          ],
+          "year": 2021,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2109.08863",
+          "url": "http://arxiv.org/abs/2109.08863v3"
+        }
+      ]
+    }
+  },
+  "flare2021context": {
+    "query": "FLARE context-aware reachability index",
+    "hits": {
+      "crossref": [
+        {
+          "title": "Index",
+          "authors": [],
+          "year": 2017,
+          "doi": "10.1515/9783110556674-018",
+          "venue": "Context-Aware Computing",
+          "publisher": "De Gruyter",
+          "type": "book-chapter",
+          "citations": 0
+        },
+        {
+          "title": "No Shot in the Dark: Efficient Context-Free Language Reachability via Context-Aware Tabulation",
+          "authors": [
+            "Chenghang Shi",
+            "Lian Li"
+          ],
+          "year": 2026,
+          "doi": "10.1145/3744916.3773222",
+          "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+          "publisher": "ACM",
+          "type": "proceedings-article",
+          "citations": 0
+        },
+        {
+          "title": "Index",
+          "authors": [],
+          "year": 2017,
+          "doi": "10.1016/b978-0-12-801660-2.00025-2",
+          "venue": "Mobile Sensors and Context-Aware Computing",
+          "publisher": "Elsevier",
+          "type": "book-chapter",
+          "citations": 0
+        },
+        {
+          "title": "Context-Aware Link Embedding with Reachability and Flow Centrality Analysis for Accurate Speed Prediction for Large-Scale Traffic Networks",
+          "authors": [
+            "Chanjae Lee",
+            "Young Yoon"
+          ],
+          "year": 2020,
+          "doi": "10.3390/electronics9111800",
+          "venue": "Electronics",
+          "publisher": "MDPI AG",
+          "type": "journal-article",
+          "citations": 6
+        },
+        {
+          "title": "Index",
+          "authors": [],
+          "year": 2006,
+          "doi": "10.1002/047002867x.index",
+          "venue": "Fast and Efficient Context‐Aware Services",
+          "publisher": "Wiley",
+          "type": "other",
+          "citations": 0
+        },
+        {
+          "title": "IFCA: Index-Free Community-Aware Reachability Processing Over Large Dynamic Graphs",
+          "authors": [
+            "Yue Pang",
+            "Lei Zou",
+            "Yu Liu"
+          ],
+          "year": 2023,
+          "doi": "10.1109/icde55515.2023.00172",
+          "venue": "2023 IEEE 39th International Conference on Data Engineering (ICDE)",
+          "publisher": "IEEE",
+          "type": "proceedings-article",
+          "citations": 5
+        },
+        {
+          "title": "KCFRC: Kinematic Collision-Aware Foothold Reachability Criteria for Legged Locomotion_supp1-3616420.mp4",
+          "authors": [
+            "Peng Xu"
+          ],
+          "year": null,
+          "doi": "10.1109/tie.2025.3616420/mm1",
+          "venue": null,
+          "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "type": "component",
+          "citations": 0
+        },
+        {
+          "title": "Saturation Meets SMT: Locality-Aware Reachability over Logical Predicates",
+          "authors": [
+            "Milán Mondok",
+            "Vince Molnár"
+          ],
+          "year": 2026,
+          "doi": "10.2139/ssrn.7590177",
+          "venue": null,
+          "publisher": "Elsevier BV",
+          "type": "posted-content",
+          "citations": 0
+        }
+      ],
+      "openalex": [
+        {
+          "title": "Indexing Context-Sensitive Reachability",
+          "authors": [
+            "Qingkai Shi",
+            "Yongchao Wang",
+            "Charles Zhang"
+          ],
+          "year": 2021,
+          "doi": "https://doi.org/10.48550/arxiv.2109.01321",
+          "venue": "arXiv",
+          "type": "paratext",
+          "citations": 0
+        },
+        {
+          "title": "Solar Flare Activity, 1937–2024: Introducing the New Hemispheric Solar Flare Index (hSFI) in the Context of 2024's Major Solar Storm Events",
+          "authors": [
+            "Víctor Manuel Velasco Herrera",
+            "Willie Soon",
+            "S. Knoška",
+            "Atila Özgüç",
+            "Graciela Velasco Herrera",
+            "Hülya Yeşilyaprak",
+            "Nelya Babynets",
+            "Michal Švanda",
+            "Judit Muraközy",
+            "Shican Qiu",
+            "David Riveros-Rosas",
+            "Ronan Connolly"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.1029/2025sw004515",
+          "venue": "Space Weather",
+          "type": "article",
+          "citations": 4
+        },
+        {
+          "title": "SLCFormer: Spectral-Local Context Transformer with Physics-Grounded Flare Synthesis for Nighttime Flare Removal",
+          "authors": [
+            "Xiyu Zhu",
+            "Wang, Wei",
+            "Yuan, Xin",
+            "Wang, Xiao"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.48550/arxiv.2512.15221",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 2
+        },
+        {
+          "title": "FLARE: Diffusion for Hybrid Language Model",
+          "authors": [
+            "Yuchen Zhu",
+            "Jing Shi",
+            "Chongjian Ge",
+            "Hao Tan",
+            "Yiran Xu",
+            "Wanrong Zhu",
+            "Jason Kuen",
+            "Koustava Goswami",
+            "Rajiv Jain",
+            "Yongxin Chen",
+            "Molei Tao",
+            "Jiuxiang Gu"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2606.01774",
+          "venue": "arXiv",
+          "type": "preprint",
+          "citations": 9
+        },
+        {
+          "title": "Solar Situation Awareness and Flare Forecasting Dataset for Operational Applications",
+          "authors": [
+            "Ming Li",
+            "Siwei Liu",
+            "Jingjing Wang",
+            "Yanmei Cui",
+            "Tingyu Wang",
+            "Yunshi Zeng",
+            "Zhu Cao",
+            "Bingxian Luo"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.1038/s41597-026-08005-5",
+          "venue": "Scientific Data",
+          "type": "data-paper",
+          "citations": 0
+        },
+        {
+          "title": "Flare: flexible in-network allreduce",
+          "authors": [
+            "Daniele De Sensi",
+            "Salvatore Di Girolamo",
+            "Saleh Ashkboos",
+            "Shigang Li",
+            "Torsten Hoefler"
+          ],
+          "year": 2021,
+          "doi": "https://doi.org/10.1145/3458817.3476178",
+          "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)",
+          "type": "conference-paper",
+          "citations": 71
+        },
+        {
+          "title": "The flare likelihood and region eruption forecasting (FLARECAST) project: flare forecasting in the big data & machine learning era",
+          "authors": [
+            "Manolis K. Georgoulis",
+            "D. Shaun Bloomfield",
+            "Michele Piana",
+            "Anna Maria Massone",
+            "Marco Soldati",
+            "P. T. Gallagher",
+            "É. Pariat",
+            "Nicole Vilmer",
+            "É. Buchlin",
+            "F. Baudin",
+            "Andre Csillaghy",
+            "Hanna Sathiapal"
+          ],
+          "year": 2021,
+          "doi": "https://doi.org/10.1051/swsc/2021023",
+          "venue": "Journal of Space Weather and Space Climate",
+          "type": "article",
+          "citations": 90
+        },
+        {
+          "title": "Indexing the extended Dyck-CFL reachability for context-sensitive program analysis",
+          "authors": [
+            "Qingkai Shi",
+            "Yongchao Wang",
+            "Peisen Yao",
+            "Charles Zhang"
+          ],
+          "year": 2022,
+          "doi": "https://doi.org/10.1145/3563339",
+          "venue": "Proceedings of the ACM on Programming Languages",
+          "type": "paratext",
+          "citations": 16
+        }
+      ],
+      "dblp": [],
+      "arxiv": [
+        {
+          "title": "An Ontology-Based Reasoning Framework for Context-Aware Applications",
+          "authors": [
+            "Christoph Anderson",
+            "Isabel Suarez",
+            "Yaqian Xu",
+            "Klaus David"
+          ],
+          "year": 2018,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1805.09012",
+          "url": "http://arxiv.org/abs/1805.09012v1"
+        },
+        {
+          "title": "Weighted Tensor Decompositions for Context-aware Collaborative Filtering",
+          "authors": [
+            "Joey De Pauw",
+            "Bart Goethals"
+          ],
+          "year": 2025,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2503.08393",
+          "url": "http://arxiv.org/abs/2503.08393v2"
+        },
+        {
+          "title": "Variational Bayesian Context-aware Representation for Grocery Recommendation",
+          "authors": [
+            "Zaiqiao Meng",
+            "Richard McCreadie",
+            "Craig Macdonald",
+            "Iadh Ounis"
+          ],
+          "year": 2019,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1909.07705",
+          "url": "http://arxiv.org/abs/1909.07705v2"
+        },
+        {
+          "title": "Semi-supervised Semantic Segmentation with Directional Context-aware Consistency",
+          "authors": [
+            "Xin Lai",
+            "Zhuotao Tian",
+            "Li Jiang",
+            "Shu Liu",
+            "Hengshuang Zhao",
+            "Liwei Wang",
+            "Jiaya Jia"
+          ],
+          "year": 2021,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2106.14133",
+          "url": "http://arxiv.org/abs/2106.14133v1"
+        },
+        {
+          "title": "Understanding the Role of Data-Centric Social Context in Personalized Mobile Applications",
+          "authors": [
+            "Iqbal H. Sarker"
+          ],
+          "year": 2018,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1811.02615",
+          "url": "http://arxiv.org/abs/1811.02615v1"
+        },
+        {
+          "title": "Context-aware recommendations from implicit data via scalable tensor factorization",
+          "authors": [
+            "Balázs Hidasi",
+            "Domonkos Tikk"
+          ],
+          "year": 2013,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1309.7611",
+          "url": "http://arxiv.org/abs/1309.7611v1"
+        },
+        {
+          "title": "Complete Robust Hybrid Systems Reachability",
+          "authors": [
+            "Noah Abou El Wafa",
+            "André Platzer"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2602.22853",
+          "url": "http://arxiv.org/abs/2602.22853v2"
+        },
+        {
+          "title": "Hamilton-Jacobi Reachability: A Brief Overview and Recent Advances",
+          "authors": [
+            "Somil Bansal",
+            "Mo Chen",
+            "Sylvia Herbert",
+            "Claire J. Tomlin"
+          ],
+          "year": 2017,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1709.07523",
+          "url": "http://arxiv.org/abs/1709.07523v1"
+        }
+      ]
+    }
+  },
+  "staticno2026": {
+    "query": "static reachability index no false negatives",
+    "hits": {
+      "crossref": [
+        {
+          "title": "False Positives/False Negatives",
+          "authors": [],
+          "year": null,
+          "doi": "10.1007/springerreference_35140",
+          "venue": "SpringerReference",
+          "publisher": "Springer-Verlag",
+          "type": "reference-entry",
+          "citations": 4
+        },
+        {
+          "title": "Figure 4: Confusion matrix showing true positives, false positives, false negatives, and true negatives for binary classification.",
+          "authors": [],
+          "year": null,
+          "doi": "10.7717/peerjcs.2592/fig-4",
+          "venue": null,
+          "publisher": "PeerJ",
+          "type": "component",
+          "citations": 1
+        },
+        {
+          "title": "Table 3: 2 × 2 table depicting true positives, false negatives, true negatives, and false positive for perioperative risk factors.",
+          "authors": [],
+          "year": null,
+          "doi": "10.7717/peerj-cs.2822/table-3",
+          "venue": null,
+          "publisher": "PeerJ",
+          "type": "component",
+          "citations": 0
+        },
+        {
+          "title": "True Positives, True Negatives, False Positives, False Negatives",
+          "authors": [
+            "Carsten Schwenke",
+            "AG Schering"
+          ],
+          "year": 2014,
+          "doi": "10.1002/9781118445112.stat06783",
+          "venue": "Wiley StatsRef: Statistics Reference Online",
+          "publisher": "Wiley",
+          "type": "other",
+          "citations": 15
+        },
+        {
+          "title": "True Positives, True Negatives, False Positives, False Negatives",
+          "authors": [
+            "Carsten Schwenke",
+            "AG Schering"
+          ],
+          "year": 2007,
+          "doi": "10.1002/9780471462422.eoct021",
+          "venue": "Wiley Encyclopedia of Clinical Trials",
+          "publisher": "Wiley",
+          "type": "other",
+          "citations": 6
+        },
+        {
+          "title": "Figure 8: Error distribution (false positives &amp; false negatives).",
+          "authors": [],
+          "year": null,
+          "doi": "10.7717/peerj-cs.3796/fig-8",
+          "venue": null,
+          "publisher": "PeerJ",
+          "type": "component",
+          "citations": 0
+        },
+        {
+          "title": "Table 4: 2 × 2 table depicting true positives, false negatives, true negatives, and false positive for preoperative risk factors.",
+          "authors": [],
+          "year": null,
+          "doi": "10.7717/peerj-cs.2822/table-4",
+          "venue": null,
+          "publisher": "PeerJ",
+          "type": "component",
+          "citations": 0
+        },
+        {
+          "title": "Figure 11: False negatives in detection.",
+          "authors": [],
+          "year": null,
+          "doi": "10.7717/peerjcs.1747/fig-11",
+          "venue": null,
+          "publisher": "PeerJ",
+          "type": "component",
+          "citations": 0
+        }
+      ],
+      "openalex": [
+        {
+          "title": "An Empirical Study of False Negatives and Positives of Static Code Analyzers From the Perspective of Historical Issues",
+          "authors": [
+            "Han Cui",
+            "Jingjing Liang",
+            "Menglei Xie",
+            "Jiahao Peng",
+            "Ting Su",
+            "Chengyu Zhang",
+            "Shin Hwei Tan"
+          ],
+          "year": 2026,
+          "doi": "https://doi.org/10.1145/3849701",
+          "venue": "ACM Transactions on Software Engineering and Methodology",
+          "type": "article",
+          "citations": 22
+        },
+        {
+          "title": "Retouched bloom filters: allowing networked applications to trade off selected false positives against false negatives",
+          "authors": [
+            "Benoît Donnet",
+            "Bruno Baynat",
+            "Timur Friedman"
+          ],
+          "year": 2006,
+          "doi": "https://doi.org/10.1145/1368436.1368454",
+          "venue": "ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
+          "type": "conference-paper",
+          "citations": 65
+        },
+        {
+          "title": "Improving retouched Bloom filter for trading off selected false positives against false negatives",
+          "authors": [
+            "Benoît Donnet",
+            "Bruno Baynat",
+            "Timur Friedman"
+          ],
+          "year": 2010,
+          "doi": "https://doi.org/10.1016/j.comnet.2010.07.003",
+          "venue": "Computer Networks",
+          "type": "article",
+          "citations": 5
+        },
+        {
+          "title": "FALCON: False-Negative Aware Learning of Contrastive Negatives in Vision-Language Alignment",
+          "authors": [
+            "Kim, Myunsoo",
+            "Seong-Woong Shim",
+            "Byung-Jun Lee"
+          ],
+          "year": 2025,
+          "doi": "https://doi.org/10.48550/arxiv.2505.11192",
+          "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+          "type": "conference-paper",
+          "citations": 7
+        },
+        {
+          "title": "Software Security Static Analysis False Alerts Handling Approaches",
+          "authors": [
+            "Aymen Akremi"
+          ],
+          "year": 2021,
+          "doi": "https://doi.org/10.14569/ijacsa.2021.0121180",
+          "venue": "International Journal of Advanced Computer Science and Applications",
+          "type": "article",
+          "citations": 7
+        },
+        {
+          "title": "An Overview of Reachability Indexes on Graphs",
+          "authors": [
+            "Chao Zhang",
+            "Angela Bonifati",
+            "M. Tamer Özsu"
+          ],
+          "year": 2023,
+          "doi": "https://doi.org/10.1145/3555041.3589408",
+          "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+          "type": "conference-paper",
+          "citations": 23
+        },
+        {
+          "title": "Reducing False Negatives in Ransomware Detection: A Critical Evaluation of Machine Learning Algorithms",
+          "authors": [
+            "Robert Bold",
+            "Haider Al‐Khateeb",
+            "Nikolaos Th. Ersotelos"
+          ],
+          "year": 2022,
+          "doi": "https://doi.org/10.3390/app122412941",
+          "venue": "Applied Sciences",
+          "type": "article",
+          "citations": 54
+        },
+        {
+          "title": "A False Negative Study of the Steganalysis Tool Stegdetect",
+          "authors": [
+            "Benjamin Aziz",
+            "Jeyong Jung",
+            "Julak Lee",
+            "Yong-Tae Chun"
+          ],
+          "year": 2020,
+          "doi": "https://doi.org/10.3390/app10228188",
+          "venue": "Applied Sciences",
+          "type": "article",
+          "citations": 5
+        }
+      ],
+      "dblp": [],
+      "arxiv": [
+        {
+          "title": "FP-Predictor - False Positive Prediction for Static Analysis Reports",
+          "authors": [
+            "Tom Ohlmer",
+            "Michael Schlichtig",
+            "Eric Bodden"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2603.10558",
+          "url": "http://arxiv.org/abs/2603.10558v1"
+        },
+        {
+          "title": "Complete Robust Hybrid Systems Reachability",
+          "authors": [
+            "Noah Abou El Wafa",
+            "André Platzer"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2602.22853",
+          "url": "http://arxiv.org/abs/2602.22853v2"
+        },
+        {
+          "title": "Hamilton-Jacobi Reachability: A Brief Overview and Recent Advances",
+          "authors": [
+            "Somil Bansal",
+            "Mo Chen",
+            "Sylvia Herbert",
+            "Claire J. Tomlin"
+          ],
+          "year": 2017,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1709.07523",
+          "url": "http://arxiv.org/abs/1709.07523v1"
+        },
+        {
+          "title": "The reachability problem for vector addition systems with a stack is not elementary",
+          "authors": [
+            "Ranko Lazic"
+          ],
+          "year": 2013,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "1310.1767",
+          "url": "http://arxiv.org/abs/1310.1767v1"
+        },
+        {
+          "title": "Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index",
+          "authors": [
+            "Huihui Yang",
+            "Pingpeng Yuan"
+          ],
+          "year": 2025,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2511.01025",
+          "url": "http://arxiv.org/abs/2511.01025v1"
+        },
+        {
+          "title": "Grammar-Constrained (CFL) Reachability: Subcubic Preprocessing, Indexing Trade-offs, and Structured Decoding Semantics",
+          "authors": [
+            "Faruk Alpay",
+            "Levent Sarioglu"
+          ],
+          "year": 2026,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2602.23401",
+          "url": "http://arxiv.org/abs/2602.23401v1"
+        },
+        {
+          "title": "The Complexity of Reachability in Parametric Markov Decision Processes",
+          "authors": [
+            "Sebastian Junges",
+            "Joost-Pieter Katoen",
+            "Guillermo A. Pérez",
+            "Tobias Winkler"
+          ],
+          "year": 2020,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2009.13128",
+          "url": "http://arxiv.org/abs/2009.13128v1"
+        },
+        {
+          "title": "Emphasis on the Minimization of False Negatives or False Positives in Binary Classification",
+          "authors": [
+            "Sanskriti Singh"
+          ],
+          "year": 2022,
+          "doi": "",
+          "venue": "arXiv",
+          "arxiv_id": "2204.02526",
+          "url": "http://arxiv.org/abs/2204.02526v1"
+        }
+      ]
+    }
+  }
+}

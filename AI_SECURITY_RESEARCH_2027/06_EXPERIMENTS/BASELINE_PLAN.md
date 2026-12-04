@@ -21,7 +21,7 @@ fairness conditions that apply.
 | `EXACT` | complete minimal-family antichain | our construction (exact) | exact | the CAR ceiling; the space cost of exactness |
 | `LANDMARK-LITE` | simplified landmark index | Valstar et al., SIGMOD 2017 | **simplified reimplementation** | **only** to measure unsoundness — never a speed comparison |
 | `P2H+` | 2-hop index | Ferragina et al., ICALP 2020 | simplified reimplementation | the "fast but unsound" reference |
-| `DLCR-REF` | complete path-constrained index | Comin & Petri, ICALP 2019 | **not implemented — cited** | the published \(O(nm)\) bound |
+| `DLCR-REF` | complete path-constrained index | Chen, Peng, Wang, Yu, PVLDB 15(8), 2022 | **not implemented — cited** | the published \(O(nm)\) bound |
 | `NEUROTAINT-STYLE` | per-sink expensive analysis | NeuroTaint, arXiv 2604.23374 | **simulated** | the application-level baseline |
 
 ---
@@ -141,7 +141,7 @@ provide the space reference. Same fairness rules as `LANDMARK-LITE`.
 
 ### 2.8 `DLCR-REF` — cited, not implemented
 
-**Reason:** we have **metadata + abstract** access to Comin & Petri (ICALP 2019), not the full
+**Reason:** we have **metadata + abstract** access to Chen, Peng, Wang, Yu (PVLDB 15(8), 2022), not the full
 text, and reimplementing a published system from an abstract would be unsound scholarship.
 **We therefore cite the published bounds** (\(O(nm)\) build and space) and do **not** report
 empirical DLCR numbers. The paper's space comparison against DLCR is therefore an

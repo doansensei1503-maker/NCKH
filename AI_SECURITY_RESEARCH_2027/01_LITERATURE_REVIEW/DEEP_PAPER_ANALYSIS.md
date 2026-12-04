@@ -47,7 +47,7 @@ challenge*, and we cite DLCR/landmark **primarily** for their bounds and mechani
 
 ---
 
-### 2. P-DLCR — Comin & Cheong, *Dynamic Labeling of Reachability in a DAG* (VLDB 15(8), 2022)
+### 2. P-DLCR — Chen, Peng, Wang, Yu, *DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs* (VLDB 15(8), 2022)
 
 **Access:** FULL — 617 lines archived (the VLDB journal version).
 

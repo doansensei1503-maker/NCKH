@@ -1,0 +1,1423 @@
+{
+  "count": 570,
+  "works": [
+    {
+      "source": "crossref",
+      "title": "Safe Model-Based Reinforcement Learning With an Uncertainty-Aware Reachability Certificate",
+      "authors": [
+        "Dongjie Yu",
+        "Wenjun Zou",
+        "Yujie Yang",
+        "Haitong Ma",
+        "Shengbo Eben Li",
+        "Yuming Yin",
+        "Jianyu Chen",
+        "Jingliang Duan"
+      ],
+      "year": 2024,
+      "doi": "10.1109/tase.2023.3292388",
+      "venue": "IEEE Transactions on Automation Science and Engineering",
+      "type": "journal-article",
+      "citations": 31,
+      "url": "10.1109/tase.2023.3292388",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 3,
+      "select_score": 9.4,
+      "archived_label": null
+    },
+    {
+      "source": "arxiv",
+      "title": "Uncertainty Removal in Verification of Nonlinear Systems against Signal Temporal Logic via Incremental Reachability Analysis",
+      "authors": [
+        "Antoine Besset",
+        "Joris Tillet",
+        "Julien Alexandre dit Sandretto"
+      ],
+      "year": 2025,
+      "doi": "",
+      "venue": "arXiv:cs.LO",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/2511.17617v2",
+      "arxiv_id": "2511.17617",
+      "query": "incremental label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 2,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 8.5,
+      "archived_label": null
+    },
+    {
+      "source": "arxiv",
+      "title": "TaintAssembly: Taint-Based Information Flow Control Tracking for WebAssembly",
+      "authors": [
+        "William Fu",
+        "Raymond Lin",
+        "Daniel Inge"
+      ],
+      "year": 2018,
+      "doi": "",
+      "venue": "arXiv:cs.CR",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/1802.01050v1",
+      "arxiv_id": "1802.01050",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 2,
+      "also_found_in": [
+        "arxiv"
+      ],
+      "core_hits": 2,
+      "select_score": 7.8,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Privacy-preserving label-constrained reachability queries for large graphs in cloud environments",
+      "authors": [
+        "Zenglu Li",
+        "Xiaoyu Guo",
+        "Xiaohua Wu",
+        "Zhanghua Xu"
+      ],
+      "year": 2025,
+      "doi": "10.1093/comjnl/bxaf116",
+      "venue": "The Computer Journal",
+      "type": "journal-article",
+      "citations": 0,
+      "url": "10.1093/comjnl/bxaf116",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.5,
+      "archived_label": null
+    },
+    {
+      "source": "arxiv",
+      "title": "Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index",
+      "authors": [
+        "Huihui Yang",
+        "Pingpeng Yuan"
+      ],
+      "year": 2025,
+      "doi": "",
+      "venue": "arXiv:cs.DB",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/2511.01025v1",
+      "arxiv_id": "2511.01025",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "arxiv"
+      ],
+      "core_hits": 2,
+      "select_score": 7.5,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs",
+      "authors": [
+        "Zhean Chen",
+        "Jianye Yang",
+        "Shiyu Yang"
+      ],
+      "year": 2025,
+      "doi": "10.1007/978-981-96-4506-0_11",
+      "venue": "Communications in Computer and Information Science",
+      "type": "book-chapter",
+      "citations": 0,
+      "url": "10.1007/978-981-96-4506-0_11",
+      "query": "incremental label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.5,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Fixed Point Certificates for Reachability and Expected Rewards in MDPs",
+      "authors": [
+        "Krishnendu Chatterjee",
+        "Tim Quatmann",
+        "Maximilian Schäffeler",
+        "Maximilian Weininger",
+        "Tobias Winkler",
+        "Daniel Zilken"
+      ],
+      "year": 2025,
+      "doi": "https://doi.org/10.1007/978-3-031-90653-4_7",
+      "venue": "Lecture notes in computer science",
+      "type": "conference-paper",
+      "citations": 14,
+      "url": "https://doi.org/10.1007/978-3-031-90653-4_7",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.5,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Label Constrained Reachability Queries on Time Dependent Graphs",
+      "authors": [
+        "Yishu Wang",
+        "Jinlong Chu",
+        "Ye Yuan",
+        "Yu Gu",
+        "Hangxu Ji",
+        "Hao Zhang"
+      ],
+      "year": 2024,
+      "doi": "10.1109/icde60146.2024.00251",
+      "venue": "2024 IEEE 40th International Conference on Data Engineering (ICDE)",
+      "type": "proceedings-article",
+      "citations": 3,
+      "url": "10.1109/icde60146.2024.00251",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.4,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "I/O Efficient Label-Constrained Reachability Queries in Large Graphs",
+      "authors": [
+        "Long Yuan",
+        "Xia Li",
+        "Zi Chen",
+        "Xuemin Lin",
+        "Xiang Zhao",
+        "Wenjie Zhang"
+      ],
+      "year": 2024,
+      "doi": "10.14778/3675034.3675049",
+      "venue": "Proceedings of the VLDB Endowment",
+      "type": "journal-article",
+      "citations": 9,
+      "url": "10.14778/3675034.3675049",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.4,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Answering Label-Constrained Reachability Queries via Reduction Techniques",
+      "authors": [
+        "Yuzheng Cai",
+        "Weiguo Zheng"
+      ],
+      "year": 2023,
+      "doi": "10.1007/978-3-031-30637-2_8",
+      "venue": "Lecture Notes in Computer Science",
+      "type": "book-chapter",
+      "citations": 3,
+      "url": "10.1007/978-3-031-30637-2_8",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.3,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "A Reachability Index for Recursive Label-Concatenated Graph Queries",
+      "authors": [
+        "Chao Zhang",
+        "Angela Bonifati",
+        "Hugo Kapp",
+        "Vlad Ioan Haprian",
+        "Jean-Pierre Lozi"
+      ],
+      "year": 2023,
+      "doi": "10.1109/icde55515.2023.00013",
+      "venue": "2023 IEEE 39th International Conference on Data Engineering (ICDE)",
+      "type": "proceedings-article",
+      "citations": 9,
+      "url": "10.1109/icde55515.2023.00013",
+      "query": "label-constrained reachability dynamic graph",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.3,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "DLCR: efficient indexing for label-constrained reachability queries on large dynamic graphs",
+      "authors": [
+        "Xin Chen",
+        "You Xian Peng",
+        "Sibo Wang",
+        "Jeffrey Xu Yu"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.14778/3529337.3529348",
+      "venue": "Proceedings of the VLDB Endowment",
+      "type": "article",
+      "citations": 38,
+      "url": "https://doi.org/10.14778/3529337.3529348",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 2,
+      "select_score": 7.2,
+      "archived_label": "DLCR"
+    },
+    {
+      "source": "crossref",
+      "title": "Distributed Set Label-Constrained Reachability Queries over Billion-Scale Graphs",
+      "authors": [
+        "Yuanyuan Zeng",
+        "Wangdong Yang",
+        "Xu Zhou",
+        "Guoqing Xiao",
+        "Yunjun Gao",
+        "Kenli Li"
+      ],
+      "year": 2022,
+      "doi": "10.1109/icde53745.2022.00193",
+      "venue": "2022 IEEE 38th International Conference on Data Engineering (ICDE)",
+      "type": "proceedings-article",
+      "citations": 6,
+      "url": "10.1109/icde53745.2022.00193",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.2,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Information Flow and Execution Policy for a Model of Detection without False Negatives",
+      "authors": [
+        "Stephane Geller"
+      ],
+      "year": 2011,
+      "doi": "10.1109/sar-ssi.2011.5931385",
+      "venue": "2011 Conference on Network and Information Systems Security",
+      "type": "proceedings-article",
+      "citations": 1,
+      "url": "10.1109/sar-ssi.2011.5931385",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 2,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.1,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "DLQ: A System for Label-Constrained Reachability Queries on Dynamic Graphs",
+      "authors": [
+        "You Xian Peng",
+        "Wenjie Zhao",
+        "Wenjie Zhang",
+        "Xuemin Lin",
+        "Ying Zhang"
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.1145/3459637.3481978",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "type": "conference-paper",
+      "citations": 10,
+      "url": "https://doi.org/10.1145/3459637.3481978",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 2,
+      "select_score": 7.1,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries",
+      "authors": [
+        "Yangjun Chen",
+        "Gagandeep Singh"
+      ],
+      "year": 2021,
+      "doi": "10.1145/3451159",
+      "venue": "ACM Transactions on Database Systems",
+      "type": "journal-article",
+      "citations": 17,
+      "url": "10.1145/3451159",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 7.1,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Improved Graph Indexing Algorithms for Label-Constrained Reachability Queries",
+      "authors": [
+        "Sankardeep Chakraborty",
+        "Mohammad Naja",
+        "Srinivasa Rao Satti"
+      ],
+      "year": 2021,
+      "doi": null,
+      "venue": "Norsk IKT-konferanse for forskning og utdanning",
+      "type": "article",
+      "citations": 0,
+      "url": "https://ojs.bibsys.no/index.php/NIK/article/view/913",
+      "query": "path-constrained reachability index",
+      "group": "regular_path_queries",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.1,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Answering billion-scale label-constrained reachability queries within microsecond",
+      "authors": [
+        "You Xian Peng",
+        "Ying Zhang",
+        "Xuemin Lin",
+        "Lu Qin",
+        "Wenjie Zhang"
+      ],
+      "year": 2020,
+      "doi": "https://doi.org/10.14778/3380750.3380753",
+      "venue": "Proceedings of the VLDB Endowment",
+      "type": "article",
+      "citations": 83,
+      "url": "https://doi.org/10.14778/3380750.3380753",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 2,
+      "select_score": 7.0,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Influence-based provenance for dataflow applications with taint propagation",
+      "authors": [
+        "Jason Teoh",
+        "Muhammad Ali Gulzar",
+        "Miryung Kim"
+      ],
+      "year": 2020,
+      "doi": "https://doi.org/10.1145/3419111.3421292",
+      "venue": "ACM Symposium on Cloud Computing (SoCC)",
+      "type": "conference-paper",
+      "citations": 14,
+      "url": "https://doi.org/10.1145/3419111.3421292",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 7.0,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Approximate Evaluation of Label-Constrained Reachability Queries",
+      "authors": [
+        "Stefania Dumbrava",
+        "Angela Bonifati",
+        "Amaia Nazabal Ruiz Diaz",
+        "Romain Vuillemot"
+      ],
+      "year": 2018,
+      "doi": "https://doi.org/10.48550/arxiv.1811.11561",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 6,
+      "url": "http://arxiv.org/abs/1811.11561",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 2,
+      "select_score": 6.8,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Landmark Indexing for Evaluation of Label-Constrained Reachability Queries",
+      "authors": [
+        "Lucien D.J. Valstar",
+        "George H.L. Fletcher",
+        "Yuichi Yoshida"
+      ],
+      "year": 2017,
+      "doi": "10.1145/3035918.3035955",
+      "venue": "Proceedings of the 2017 ACM International Conference on Management of Data",
+      "type": "proceedings-article",
+      "citations": 66,
+      "url": "10.1145/3035918.3035955",
+      "query": "dynamic label-constrained reachability",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 6.7,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "ProTracer: Towards Practical Provenance Tracing by Alternating Between Logging and Tainting",
+      "authors": [
+        "Shiqing Ma",
+        "Xiangyu Zhang",
+        "Dongyan Xu"
+      ],
+      "year": 2016,
+      "doi": "https://doi.org/10.14722/ndss.2016.23350",
+      "venue": "Network and Distributed System Security Symposium",
+      "type": "conference-paper",
+      "citations": 286,
+      "url": "https://doi.org/10.14722/ndss.2016.23350",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Certificate-Aware Property-Directed Reachability",
+      "authors": [
+        "Arman Ferdowsi",
+        "Laura Kovács"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_46",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 0,
+      "url": "https://arxiv.org/abs/2605.16472",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "On Certificates for Almost Sure Reachability in Stochastic Systems",
+      "authors": [
+        "Arash Bahari Kordabad",
+        "Rupak Majumdar",
+        "Harshit J. Motwani",
+        "Sadegh Soudjani"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1109/tac.2026.3719559",
+      "venue": "IEEE Transactions on Automatic Control",
+      "type": "article",
+      "citations": 10,
+      "url": "https://doi.org/10.1109/tac.2026.3719559",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Certificate-guided neural feedback design for stabilization and practical reachability of switched non-linear systems",
+      "authors": [
+        "Bakht Zada"
+      ],
+      "year": 2026,
+      "doi": "10.1093/imamci/dnag017",
+      "venue": "IMA Journal of Mathematical Control and Information",
+      "type": "journal-article",
+      "citations": 0,
+      "url": "10.1093/imamci/dnag017",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "Lessons Learned through Customer Discovery in a Provenance-based Security Start-Up",
+      "authors": [
+        "Akul Goyal",
+        "Adam Bates"
+      ],
+      "year": 2026,
+      "doi": "10.14722/prism.2026.23011",
+      "venue": "Proceedings 2026 Workshop on Attack Provenance, Reasoning, and Investigation for Security in the Monitored Environment",
+      "type": "proceedings-article",
+      "citations": 0,
+      "url": "10.14722/prism.2026.23011",
+      "query": "provenance reachability security index",
+      "group": "policy_filtered_reachability",
+      "relevance": 0,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Stored Is Not Supported: Typed Provenance and Assertion Guardrails for Persistent AI Agents",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2609.02127",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 2,
+      "url": "https://arxiv.org/abs/2609.02127",
+      "query": "prompt injection provenance graph",
+      "group": "ai_agent_provenance",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Toward LLM-Assisted Policy Enforcement at the Kernel Boundary: A Userspace Latency Study of a Windows AI-Agent Runtime Guardrail",
+      "authors": [
+        "Sterling Morrison"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.5281/zenodo.20048386",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "report",
+      "citations": 1,
+      "url": "https://doi.org/10.5281/zenodo.20048386",
+      "query": "agent guardrail runtime enforcement",
+      "group": "agent_guardrails",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Attacker-Controlled Inference: How Context Poisoning, Speculative Disclosure, Memory Persistence, and Privilege Hierarchy Failures Converge on a Candidate Framework for LLM Agent Runtime Exploitation",
+      "authors": [
+        "Saluca Agentic AI Research Team"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.5281/zenodo.20641803",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "article",
+      "citations": 0,
+      "url": "https://doi.org/10.5281/zenodo.20641803",
+      "query": "privilege control LLM agent",
+      "group": "agent_guardrails",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Incremental Reachability Index",
+      "authors": [
+        "Laurent Bulteau",
+        "Pierre-Yves David",
+        "Florian Horn",
+        "Euxane Tran-Girard"
+      ],
+      "year": 2025,
+      "doi": "https://doi.org/10.4230/lipics.sea.2025.9",
+      "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+      "type": "article",
+      "citations": 1,
+      "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SEA.2025.9",
+      "query": "incremental graph reachability caching",
+      "group": "dynamic_graph_reachability",
+      "relevance": 2,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 1,
+      "select_score": 6.5,
+      "archived_label": "SEA2025-Incremental"
+    },
+    {
+      "source": "arxiv",
+      "title": "High-Performance Reachability Query Processing under Index Size Restrictions",
+      "authors": [
+        "Stephan Seufert",
+        "Avishek Anand",
+        "Srikanta Bedathur",
+        "Gerhard Weikum"
+      ],
+      "year": 2012,
+      "doi": "",
+      "venue": "arXiv:cs.DB",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/1211.3375v5",
+      "arxiv_id": "1211.3375",
+      "query": "partial reachability index",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [
+        "arxiv"
+      ],
+      "core_hits": 2,
+      "select_score": 6.2,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Subcubic certificates for CFL reachability",
+      "authors": [
+        "Dmitry V. Chistikov",
+        "Rupak Majumdar",
+        "Philipp Schepper"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.1145/3498702",
+      "venue": "Proceedings of the ACM on Programming Languages",
+      "type": "article",
+      "citations": 33,
+      "url": "https://doi.org/10.1145/3498702",
+      "query": "sound negative reachability certificate",
+      "group": "partial_reachability_index",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.2,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Answering reachability and K-reach queries on large graphs with label constraints",
+      "authors": [
+        "You Xian Peng",
+        "Xuemin Lin",
+        "Ying Zhang",
+        "Wenjie Zhang",
+        "Lu Qin"
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s00778-021-00695-0",
+      "venue": "The VLDB Journal",
+      "type": "article",
+      "citations": 42,
+      "url": "https://doi.org/10.1007/s00778-021-00695-0",
+      "query": "partial reachability index",
+      "group": "partial_reachability_index",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.1,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Unicorn: Runtime Provenance-Based Detector for Advanced Persistent Threats",
+      "authors": [
+        "Xueyuan Michael Han",
+        "Thomas Pasquier",
+        "Adam Bates",
+        "James W. Mickens",
+        "Margo Seltzer"
+      ],
+      "year": 2020,
+      "doi": "https://doi.org/10.14722/ndss.2020.24046",
+      "venue": "Network and Distributed System Security Symposium",
+      "type": "conference-paper",
+      "citations": 635,
+      "url": "https://doi.org/10.14722/ndss.2020.24046",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 0,
+      "also_found_in": [],
+      "core_hits": 2,
+      "select_score": 6.0,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Efficient Label-Constrained Path Queries on Time-Dependent Graphs via LP-Tree Decomposition",
+      "authors": [
+        "Yishu Wang",
+        "Jinlong Chu",
+        "Ye Yuan",
+        "Yongjiao Sun",
+        "Xiangguo Zhao",
+        "Hangxu Ji"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1007/s41019-026-00345-x",
+      "venue": "Data Science and Engineering",
+      "type": "article",
+      "citations": 0,
+      "url": "https://doi.org/10.1007/s41019-026-00345-x",
+      "query": "label-constrained reachability dynamic graph",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "SAT-based ASP Solving and Optimization via a General Transitive Closure Framework",
+      "authors": [
+        "Masood Feyzbakhsh Rankooh",
+        "Matti Järvisalo"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.24963/kr.2026/71",
+      "venue": "Principles of Knowledge Representation and Reasoning",
+      "type": "conference-paper",
+      "citations": 0,
+      "url": "https://doi.org/10.24963/kr.2026/71",
+      "query": "dynamic transitive closure label constraint",
+      "group": "dynamic_label_constrained",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Observability of False Negatives in Preprint Moderation: A Framework for Auditable Scientific Gatekeeping",
+      "authors": [
+        "Atsushi Otsuka"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.21203/rs.3.rs-10900399/v1",
+      "venue": "Research Square",
+      "type": "preprint",
+      "citations": 0,
+      "url": "https://doi.org/10.21203/rs.3.rs-10900399/v1",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "An Empirical Study of False Negatives and Positives of Static Code Analyzers From the Perspective of Historical Issues",
+      "authors": [
+        "Han Cui",
+        "Jingjing Liang",
+        "Menglei Xie",
+        "Jiahao Peng",
+        "Ting Su",
+        "Chengyu Zhang",
+        "Shin Hwei Tan"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1145/3849701",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "type": "article",
+      "citations": 22,
+      "url": "https://doi.org/10.1145/3849701",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Evaluating AI Text Detection Accuracy: A Structured Review of False Positives, False Negatives, and Implications for Academic Integrity Policy in Gulf Region Universities",
+      "authors": [
+        "Husain Ali Merza Shamlooh"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.21203/rs.3.rs-9581862/v2",
+      "venue": "Research Square",
+      "type": "preprint",
+      "citations": 2,
+      "url": "https://doi.org/10.21203/rs.3.rs-9581862/v2",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "False Positives and False Negatives in Venezuelan Document Verification",
+      "authors": [
+        "Rolnar Armando Sanabria Bernatte"
+      ],
+      "year": 2026,
+      "doi": "10.2139/ssrn.7259938",
+      "venue": null,
+      "type": "posted-content",
+      "citations": 1,
+      "url": "10.2139/ssrn.7259938",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "arxiv",
+      "title": "Ratio of Quantiles Indicates Burstiness with Fewer False Negatives than the Conventional Burstiness Parameter",
+      "authors": [
+        "Joshua Z. Stadlan",
+        "Michelle Birkett",
+        "Jason H. Rife"
+      ],
+      "year": 2026,
+      "doi": "",
+      "venue": "arXiv:physics.soc-ph",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/2604.05188v1",
+      "arxiv_id": "2604.05188",
+      "query": "reachability index without false negatives",
+      "group": "partial_reachability_index",
+      "relevance": 1,
+      "also_found_in": [
+        "arxiv"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "ChronoSentinel: Incremental temporal embedding for Security Knowledge Graph using Dynamic Reachability Centrality and Efficient language model",
+      "authors": [
+        "Chinmaya Mishra",
+        "Himangshu Sarma",
+        "Saravanan M."
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.inffus.2025.103662",
+      "venue": "Information Fusion",
+      "type": "journal-article",
+      "citations": 3,
+      "url": "10.1016/j.inffus.2025.103662",
+      "query": "dynamic graph reachability memory constraint",
+      "group": "dynamic_graph_reachability",
+      "relevance": 1,
+      "also_found_in": [
+        "crossref"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "arxiv",
+      "title": "Composite Adaptive Control Barrier Functions for Safety-Critical Systems with Parametric Uncertainty",
+      "authors": [
+        "Mohammadreza Kamaldar"
+      ],
+      "year": 2026,
+      "doi": "",
+      "venue": "arXiv:eess.SY",
+      "type": "preprint",
+      "citations": null,
+      "url": "http://arxiv.org/abs/2601.17683v3",
+      "arxiv_id": "2601.17683",
+      "query": "access control reachability index",
+      "group": "policy_filtered_reachability",
+      "relevance": 1,
+      "also_found_in": [
+        "arxiv"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Efficient Meta-Path Constrained Reachability Query on Heterogeneous Information Networks",
+      "authors": [
+        "Chao Ni",
+        "Zi Chen",
+        "Long Yuan",
+        "Bolong Zheng",
+        "Lu Qin"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1109/icde65706.2026.00133",
+      "venue": "IEEE International Conference on Data Engineering (ICDE)",
+      "type": "conference-paper",
+      "citations": 0,
+      "url": "https://doi.org/10.1109/icde65706.2026.00133",
+      "query": "path-constrained reachability index",
+      "group": "regular_path_queries",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "FlowGS: Controlling Information Flow for Graph‐Based Interaction in 3D Gaussian Splatting",
+      "authors": [
+        "T. Jia",
+        "R. Sun",
+        "W. Shi"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1111/cgf.70548",
+      "venue": "Computer Graphics Forum",
+      "type": "article",
+      "citations": 0,
+      "url": "https://doi.org/10.1111/cgf.70548",
+      "query": "graph-based information-flow control",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "BPGV: Behavioral provenance graph views to enhance anomaly detection",
+      "authors": [
+        "Michael Zipperle",
+        "Yu Zhang",
+        "Min Wang",
+        "Elizabeth J. Chang",
+        "Tharam Singh Dillon"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1016/j.jjimei.2026.100397",
+      "venue": "International Journal of Information Management Data Insights",
+      "type": "article",
+      "citations": 3,
+      "url": "https://doi.org/10.1016/j.jjimei.2026.100397",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "XTaint: Dynamic-Assisted Taint Tracking across Execution Boundaries in IoT Firmware",
+      "authors": [
+        "Zuozheng Zhou",
+        "Ruimin Wang",
+        "Jian Lin",
+        "Haoran Liu",
+        "Weiyu Dong"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1145/3834680.3834710",
+      "venue": "Asia-Pacific Symposium on Internetware",
+      "type": "conference-paper",
+      "citations": 0,
+      "url": "https://doi.org/10.1145/3834680.3834710",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "GapTracer: Unraveling RPC Obfuscation in Provenance Graphs for Attack Source Tracing",
+      "authors": [
+        "Jing Lu",
+        "Letian Sha",
+        "D. Li",
+        "Yan Lin",
+        "Jiaye Pan",
+        "Fu Xiao"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1109/tdsc.2026.3745860",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "type": "article",
+      "citations": 0,
+      "url": "https://doi.org/10.1109/tdsc.2026.3745860",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "SparseCalib: a reconstruction-free query-oriented storage framework for provenance graphs",
+      "authors": [
+        "Renzhi Tang",
+        "Guowei Shen",
+        "Chun Guo",
+        "Yunhe Cui",
+        "Yi Chen"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1007/s44443-026-01439-2",
+      "venue": "Journal of King Saud University - Computer and Information Sciences",
+      "type": "article",
+      "citations": 0,
+      "url": "https://doi.org/10.1007/s44443-026-01439-2",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "When Containment Becomes the Attack: Denial-of-Service Against Transitive Taint Propagation in Shared Agent State",
+      "authors": [
+        "Andre Byrd"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.5281/zenodo.21849124",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "preprint",
+      "citations": 0,
+      "url": "https://doi.org/10.5281/zenodo.21849124",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "crossref",
+      "title": "From Syntactic Matching to Taint Tracking and Back: A Comparative Study of Web Tracking Detection Techniques",
+      "authors": [
+        "Stefano Calzavara",
+        "Samuele Casarin",
+        "Marco Squarcina",
+        "Matteo Maffei"
+      ],
+      "year": 2026,
+      "doi": "10.56553/popets-2026-0122",
+      "venue": "Proceedings on Privacy Enhancing Technologies",
+      "type": "journal-article",
+      "citations": 0,
+      "url": "10.56553/popets-2026-0122",
+      "query": "taint tracking provenance graph",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "The LLMbda Calculus: AI Agents, Conversations, and Information Flow",
+      "authors": [
+        "Zac Garby",
+        "Andrew D. Gordon",
+        "David Sands"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2602.20064",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 14,
+      "url": "https://arxiv.org/abs/2602.20064",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Confuse the Model, Control the Flow: Understanding and Mitigating Privacy Leakage from LLM Agents with Information Flow Control",
+      "authors": [
+        "Minsun Shim",
+        "Ramisha Raida Karim",
+        "Ruthwik Jakkula",
+        "Kaiwen Zhou",
+        "Xin Liu",
+        "Xin Eric Wang",
+        "Zhou Li"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2609.14003",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 4,
+      "url": "https://arxiv.org/abs/2609.14003",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+      "authors": [
+        "Yuandao Cai",
+        "Wensheng Tang",
+        "Cheng Wen",
+        "Shengchao Qin"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2604.23374",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 29,
+      "url": "https://arxiv.org/abs/2604.23374",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": "NeuroTaint"
+    },
+    {
+      "source": "openalex",
+      "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+      "authors": [
+        "A.G. Kravchenko",
+        "Vadim Liventsev",
+        "Innokentii Konstantinov",
+        "Ildar Iskhakov",
+        "Matvey Kukuy"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2607.24625",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 14,
+      "url": "https://arxiv.org/abs/2607.24625",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [
+        "openalex"
+      ],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "WIRE-DIFC: Zero-Annotation Wire-Level Information Flow Control, Provider-Binding Canonicalization, and Schema-to-Kernel Sandboxing for Multi-Transport AI Agents",
+      "authors": [
+        "Nagarajulu Aerakoni"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.5281/zenodo.24642290",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "preprint",
+      "citations": 0,
+      "url": "https://doi.org/10.5281/zenodo.24642290",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Selection Integrity for LLM Graph Memory: An Accumulability Criterion for Information-Flow-Blind Retrieval",
+      "authors": [
+        "zeming fei",
+        "Hongming Fei",
+        "Xiaoyang Wang",
+        "Yang yang",
+        "Prosanta Gope",
+        "Biplab Sikdar",
+        "Ying Zhang"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2606.12290",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 6,
+      "url": "https://arxiv.org/abs/2606.12290",
+      "query": "information flow control agent provenance",
+      "group": "information_flow_control",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Towards LLM-Enhanced Android Taint Analysis",
+      "authors": [
+        "Nicholas Miazzo",
+        "Marco Alecci",
+        "Jordan Samhi",
+        "Jacques Klein",
+        "Eleonora Losiouk"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2608.24269",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 1,
+      "url": "https://arxiv.org/abs/2608.24269",
+      "query": "LLM agent taint tracking",
+      "group": "ai_agent_provenance",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Multi-Agent Taint Specification Extraction for Vulnerability Detection",
+      "authors": [
+        "Jonah Ghebremichael",
+        "Saastha Vasan",
+        "Saad Ullah",
+        "Greg Tystahl",
+        "David Adei",
+        "Christopher Kruegel",
+        "Giovanni Vigna",
+        "William Enck",
+        "Alexandros Kapravelos"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2601.10865",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 13,
+      "url": "http://arxiv.org/abs/2601.10865",
+      "query": "LLM agent taint tracking",
+      "group": "ai_agent_provenance",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    },
+    {
+      "source": "openalex",
+      "title": "Taint-Style Vulnerability Detection and Confirmation for Node.js Packages Using LLM Agent Reasoning",
+      "authors": [
+        "Ronghao Ni",
+        "Mihai Christodorescu",
+        "Limin Jia"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2604.20179",
+      "venue": "arXiv",
+      "type": "preprint",
+      "citations": 4,
+      "url": "https://arxiv.org/abs/2604.20179",
+      "query": "LLM agent taint tracking",
+      "group": "ai_agent_provenance",
+      "relevance": 1,
+      "also_found_in": [],
+      "core_hits": 1,
+      "select_score": 5.6,
+      "archived_label": null
+    }
+  ]
+}

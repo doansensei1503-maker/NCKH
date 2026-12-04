@@ -73,7 +73,7 @@ Three regimes exist for answering LCR queries:
 | **Partial index** | tunable | **sound negatives only** (no false negatives) |
 
 The complete index is exact but expensive: the path-constrained variant DLCR
-(Comin & Petri, ICALP 2019, LNCS 10726, pp. 5–17) stores \(O(|V|\cdot|E|)\) entries — the
+(Chen, Peng, Wang, Yu, PVLDB 15(8), 2022) stores \(O(|V|\cdot|E|)\) entries — the
 \(\Theta(|V|\cdot|E|)\) bound is exactly the DLCR bound. It is also *the* index the CSUR 2025
 survey (§5.1 open challenge) singles out as the exemplar of the "complete index" cost problem.
 The partial index with sound negatives occupies the useful middle: it may not answer every query

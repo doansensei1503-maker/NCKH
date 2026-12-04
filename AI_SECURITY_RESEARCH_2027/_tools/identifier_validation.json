@@ -1,0 +1,608 @@
+{
+  "report": {
+    "zhang2025indexing": {
+      "doi_check": {
+        "doi": "10.1145/3776737",
+        "exists": true,
+        "title": "Indexing Techniques for Graph Reachability Queries",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      },
+      "arxiv_check": {
+        "arxiv_id": "2311.03542",
+        "exists": true,
+        "title": "Indexing Techniques for Graph Reachability Queries",
+        "authors": [
+          "Chao Zhang",
+          "Angela Bonifati",
+          "M. Tamer Özsu"
+        ],
+        "year": "2023",
+        "ok": true,
+        "error": null
+      }
+    },
+    "chen2022dlcr": {
+      "doi_check": {
+        "doi": "10.14778/3529337.3529348",
+        "exists": true,
+        "title": "DLCR",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "peng2021dlq": {
+      "doi_check": {
+        "doi": "10.1145/3459637.3481978",
+        "exists": true,
+        "title": "DLQ",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "yuan2024iolcr": {
+      "doi_check": {
+        "doi": "10.14778/3675034.3675049",
+        "exists": true,
+        "title": "I/O Efficient Label-Constrained Reachability Queries in Large Graphs",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "chen2021graphindex": {
+      "doi_check": {
+        "doi": "10.1145/3451159",
+        "exists": true,
+        "title": "Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "valstar2017landmark": {
+      "doi_check": {
+        "doi": "10.1145/3035918.3035955",
+        "exists": true,
+        "title": "Landmark Indexing for Evaluation of Label-Constrained Reachability Queries",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "zhang2023rlc": {
+      "doi_check": {
+        "doi": "10.1109/ICDE55515.2023.00013",
+        "exists": true,
+        "title": "A Reachability Index for Recursive Label-Concatenated Graph Queries",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "bulteau2025incremental": {
+      "doi_check": {
+        "doi": "10.4230/LIPIcs.SEA.2025.9",
+        "exists": true,
+        "title": "Incremental Reachability Index",
+        "ok": true,
+        "source": "doi.org",
+        "error": null
+      }
+    },
+    "wang2024tdlcr": {
+      "doi_check": {
+        "doi": "10.1109/ICDE60146.2024.00251",
+        "exists": true,
+        "title": "Label Constrained Reachability Queries on Time Dependent Graphs",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "chen2025hybridlcr": {
+      "doi_check": {
+        "doi": "10.1007/978-981-96-4506-0_11",
+        "exists": true,
+        "title": "Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "chistikov2022cflcert": {
+      "doi_check": {
+        "doi": "10.1145/3498702",
+        "exists": true,
+        "title": "Subcubic certificates for CFL reachability",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "peng2020p2hplus": {
+      "doi_check": {
+        "doi": "10.14778/3380750.3380753",
+        "exists": true,
+        "title": "Answering billion-scale label-constrained reachability queries within microsecond",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "hanauer2022oreach": {
+      "doi_check": {
+        "doi": "10.1145/3556540",
+        "exists": true,
+        "title": "O’Reach: Even Faster Reachability in Large Graphs",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "yildirim2010grail": {
+      "doi_check": {
+        "doi": "10.14778/1920841.1920879",
+        "exists": true,
+        "title": "GRAIL",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "lyu2021dbl": {
+      "doi_check": {
+        "doi": "10.1007/978-3-030-73197-7_52",
+        "exists": true,
+        "title": "DBL: Efficient Reachability Queries on Dynamic Graphs",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "bloom1970space": {
+      "doi_check": {
+        "doi": "10.1145/362686.362692",
+        "exists": true,
+        "title": "Space/time trade-offs in hash coding with allowable errors",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      }
+    },
+    "ttp2025crosssession": {
+      "doi_check": {
+        "doi": "10.5281/zenodo.20793383",
+        "exists": true,
+        "title": "Transitive Taint Propagation for Shared Agent State: An Empirical Evaluation",
+        "ok": true,
+        "source": "doi.org",
+        "error": null
+      }
+    },
+    "ksubmod2025": {
+      "doi_check": {
+        "doi": "10.1007/s10287-025-00541-6",
+        "exists": true,
+        "title": "k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning",
+        "ok": true,
+        "source": "crossref",
+        "error": null
+      },
+      "arxiv_check": {
+        "arxiv_id": "2406.13023",
+        "exists": true,
+        "title": "$k$-Submodular Interdiction Problems under Distributional Risk-Receptiveness and Robustness: Application to Machine Learning",
+        "authors": [
+          "Seonghun Park",
+          "Manish Bansal"
+        ],
+        "year": "2024",
+        "ok": true,
+        "error": null
+      }
+    },
+    "dumbrava2018approxlcr": {
+      "arxiv_check": {
+        "arxiv_id": "1811.11561",
+        "exists": true,
+        "title": "Approximate Evaluation of Label-Constrained Reachability Queries",
+        "authors": [
+          "Stefania Dumbrava",
+          "Angela Bonifati",
+          "Amaia Nazabal Ruiz Diaz",
+          "Romain Vuillemot"
+        ],
+        "year": "2018",
+        "ok": true,
+        "error": null
+      }
+    },
+    "seufert2012sizelimit": {
+      "arxiv_check": {
+        "arxiv_id": "1211.3375",
+        "exists": true,
+        "title": "High-Performance Reachability Query Processing under Index Size Restrictions",
+        "authors": [
+          "Stephan Seufert",
+          "Avishek Anand",
+          "Srikanta Bedathur",
+          "Gerhard Weikum"
+        ],
+        "year": "2012",
+        "ok": true,
+        "error": null
+      }
+    },
+    "yildirim2013dagger": {
+      "arxiv_check": {
+        "arxiv_id": "1301.0977",
+        "exists": true,
+        "title": "DAGGER: A Scalable Index for Reachability Queries in Large Dynamic Graphs",
+        "authors": [
+          "Hilmi Yildirim",
+          "Vineet Chaoji",
+          "Mohammed J. Zaki"
+        ],
+        "year": "2013",
+        "ok": true,
+        "error": null
+      }
+    },
+    "yang2025pcr": {
+      "arxiv_check": {
+        "arxiv_id": "2511.01025",
+        "exists": true,
+        "title": "Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index",
+        "authors": [
+          "Huihui Yang",
+          "Pingpeng Yuan"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "atre2012bitpath": {
+      "arxiv_check": {
+        "arxiv_id": "1203.2886",
+        "exists": true,
+        "title": "BitPath -- Label Order Constrained Reachability Queries over Large Graphs",
+        "authors": [
+          "Medha Atre",
+          "Vineet Chaoji",
+          "Mohammed J. Zaki"
+        ],
+        "year": "2012",
+        "ok": true,
+        "error": null
+      }
+    },
+    "cai2026neurotaint": {
+      "arxiv_check": {
+        "arxiv_id": "2604.23374",
+        "exists": true,
+        "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+        "authors": [
+          "Yuandao Cai",
+          "Wensheng Tang",
+          "Cheng Wen",
+          "Shengchao Qin"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "li2026pace": {
+      "arxiv_check": {
+        "arxiv_id": "2610.01349",
+        "exists": true,
+        "title": "PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents",
+        "authors": [
+          "Fengpeng Li",
+          "Qizhou Wang",
+          "Yuke Hu",
+          "Kemou Li",
+          "Jun Liu",
+          "Haiwei Wu",
+          "Jiantao Zhou",
+          "Di Wang"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "debenedetti2025camel": {
+      "arxiv_check": {
+        "arxiv_id": "2503.18813",
+        "exists": true,
+        "title": "Defeating Prompt Injections by Design",
+        "authors": [
+          "Edoardo Debenedetti",
+          "Ilia Shumailov",
+          "Tianqi Fan",
+          "Jamie Hayes",
+          "Nicholas Carlini",
+          "Daniel Fabian",
+          "Christoph Kern",
+          "Chongyang Shi",
+          "Andreas Terzis",
+          "Florian Tramèr"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "nguyen2026vepa": {
+      "arxiv_check": {
+        "arxiv_id": "2610.12813",
+        "exists": true,
+        "title": "VEPA: Verified Evolving Formal Policy for Lifelong LLM Agent Guardrails",
+        "authors": [
+          "Duy Nguyen",
+          "Lesly Miculicich",
+          "Bhavana Dalvi Mishra",
+          "Shuo Li",
+          "Krishnamurthy Dj Dvijotham",
+          "Mohit Bansal",
+          "Tomas Pfister",
+          "Long T. Le"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "zhang2026actgov": {
+      "arxiv_check": {
+        "arxiv_id": "2609.24446",
+        "exists": true,
+        "title": "ActGov: Governing LLM Agent Actions via Policy-Constrained Validation",
+        "authors": [
+          "Kaiyuan Zhang",
+          "Yuke Peng",
+          "Ke Jiang",
+          "Yinqian Zhang"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "shi2025progent": {
+      "arxiv_check": {
+        "arxiv_id": "2504.11703",
+        "exists": true,
+        "title": "Progent: Securing AI Agents with Privilege Control",
+        "authors": [
+          "Tianneng Shi",
+          "Jingxuan He",
+          "Zhun Wang",
+          "Hongwei Li",
+          "Linyu Wu",
+          "Wenbo Guo",
+          "Dawn Song"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "wang2025agentarmor": {
+      "arxiv_check": {
+        "arxiv_id": "2508.01249",
+        "exists": true,
+        "title": "AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection",
+        "authors": [
+          "Peiran Wang",
+          "Yang Liu",
+          "Yunfei Lu",
+          "Yifeng Cai",
+          "Hongbo Chen",
+          "Qingyou Yang",
+          "Jie Zhang",
+          "Jue Hong",
+          "Ye Wu"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "koohestani2025agentguard": {
+      "arxiv_check": {
+        "arxiv_id": "2509.23864",
+        "exists": true,
+        "title": "AgentGuard: Runtime Verification of AI Agents",
+        "authors": [
+          "Roham Koohestani"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "miculicich2025veriguard": {
+      "arxiv_check": {
+        "arxiv_id": "2510.05156",
+        "exists": true,
+        "title": "VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation",
+        "authors": [
+          "Lesly Miculicich",
+          "Mihir Parmar",
+          "Hamid Palangi",
+          "Krishnamurthy Dj Dvijotham",
+          "Mirko Montanari",
+          "Tomas Pfister",
+          "Long T. Le"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "fides2025ifc": {
+      "arxiv_check": {
+        "arxiv_id": "2505.23643",
+        "exists": true,
+        "title": "Securing AI Agents with Information-Flow Control",
+        "authors": [
+          "Manuel Costa",
+          "Boris Köpf",
+          "Aashish Kolluri",
+          "Andrew Paverd",
+          "Mark Russinovich",
+          "Ahmed Salem",
+          "Shruti Tople",
+          "Lukas Wutschitz",
+          "Santiago Zanella-Béguelin"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "pcas2026policycompiler": {
+      "arxiv_check": {
+        "arxiv_id": "2602.16708",
+        "exists": true,
+        "title": "Formal Policy Enforcement for Agentic Systems",
+        "authors": [
+          "Nils Palumbo",
+          "Sarthak Choudhary",
+          "Jihye Choi",
+          "Guy Amir",
+          "Prasad Chalasani",
+          "Isil Dillig",
+          "Somesh Jha"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "limitsifc2026": {
+      "arxiv_check": {
+        "arxiv_id": "2611.10395",
+        "exists": true,
+        "title": "The Limits of Information-Flow Control Enforcement for Agentic Systems",
+        "authors": [
+          "Jonathan Gregory",
+          "Kyle Domico",
+          "Kunyang Li",
+          "Jean-Charles Noirot Ferrand",
+          "Patrick McDaniel"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    },
+    "levy2025roma": {
+      "arxiv_check": {
+        "arxiv_id": "2504.17723",
+        "exists": true,
+        "title": "Statistical Runtime Verification for LLMs via Robustness Estimation",
+        "authors": [
+          "Natan Levy",
+          "Adiel Ashrov",
+          "Guy Katz"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "certrob2025position": {
+      "arxiv_check": {
+        "arxiv_id": "2506.13024",
+        "exists": true,
+        "title": "Position: Certified Robustness Does Not (Yet) Imply Model Security",
+        "authors": [
+          "Andrew C. Cullen",
+          "Paul Montague",
+          "Sarah M. Erfani",
+          "Benjamin I. P. Rubinstein"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "designpatterns2025": {
+      "arxiv_check": {
+        "arxiv_id": "2506.08837",
+        "exists": true,
+        "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+        "authors": [
+          "Luca Beurer-Kellner",
+          "Beat Buesser",
+          "Ana-Maria Creţu",
+          "Edoardo Debenedetti",
+          "Daniel Dobos",
+          "Daniel Fabian",
+          "Marc Fischer",
+          "David Froelicher",
+          "Kathrin Grosse",
+          "Daniel Naeff",
+          "Ezinwanne Ozoani",
+          "Andrew Paverd",
+          "Florian Tramèr",
+          "Václav Volhejn"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "budgetsubmod2025": {
+      "arxiv_check": {
+        "arxiv_id": "2507.12875",
+        "exists": true,
+        "title": "A 1/2-Approximation for Budgeted $k$-Submodular Maximization",
+        "authors": [
+          "Chenhao Wang"
+        ],
+        "year": "2025",
+        "ok": true,
+        "error": null
+      }
+    },
+    "flare2021context": {
+      "arxiv_check": {
+        "arxiv_id": "2109.01321",
+        "exists": true,
+        "title": "Indexing Context-Sensitive Reachability",
+        "authors": [
+          "Qingkai Shi",
+          "Yongchao Wang",
+          "Charles Zhang"
+        ],
+        "year": "2021",
+        "ok": true,
+        "error": null
+      }
+    },
+    "staticno2026": {
+      "arxiv_check": {
+        "arxiv_id": "2610.39504",
+        "exists": true,
+        "title": "When Static Reachability Says No: Checking Joern-Based Negative Verdicts for Python Against Execution",
+        "authors": [
+          "Artur Zięba-Kozarzewski",
+          "Bartosz Grzegorzewski"
+        ],
+        "year": "2026",
+        "ok": true,
+        "error": null
+      }
+    }
+  },
+  "problems": []
+}

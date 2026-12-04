@@ -107,8 +107,7 @@ any partial index's positives.
 
 ## B4. DLCR — the complete path-constrained index
 
-**Source:** Comin & Petri, *Dynamic Labeling of Reachability in a DAG*, ICALP 2019, LNCS 10726,
-pp. 5–17. DOI: 10.1007/978-3-030-04812-9_1.
+**Source:** Chen, Peng, Wang, Yu, *DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs*, PVLDB 15(8), 2022. DOI: 10.14778/3529337.3529348.
 
 **Purpose:** the *complete* reference implementation for path-constrained reachability; the
 "expensive but exact" alternative to a partial index.
@@ -131,8 +130,7 @@ pp. 5–17. DOI: 10.1007/978-3-030-04812-9_1.
 
 ## B5. 2-hop indexing (`P2H+`) — the fast but unsound baseline
 
-**Source:** Ferragina et al., *Distance-Adaptive Sketching for the Reachability Query Problem*,
-ICALP 2020, LNCS 12229, pp. 505–518. DOI: 10.1007/978-3-030-39357-3_29.
+**Source:** Peng, Zhang, Lin, Qin, Zhang, *Answering Billion-Scale Label-Constrained Reachability Queries within Microsecond*, PVLDB 13(6), 2020, pp. 812-825. DOI: 10.14778/3380750.3380753.
 
 **Purpose:** the standard fast reachability baseline; shows what "fast but unsound" looks like.
 
@@ -151,9 +149,16 @@ counterexample 2.3 (filter-based summaries are unsafe in the disjointness positi
 
 ## B6. Landmark indexing (`LANDMARK`) — the closest prior work
 
-**Source:** Valstar, Otsuka, Callow, Herman, Veliäinen, Drake, Hoekstra, *Building a
-2-hop-covering index with label sets to support dynamic reachability queries*, SIGMOD 2017,
-pp. 227–240. DOI: 10.1145/3093983.3094043.
+**Source:** Valstar, Fletcher, Yoshida, *Landmark Indexing for Evaluation of Label-Constrained
+Reachability Queries*, SIGMOD 2017, pp. 345–358. DOI: 10.1145/3035918.3035955.
+
+> ⚠️ **SỬA LỖI (2026-12-04):** bản gốc ghi tác giả *"Valstar, Otsuka, Callow, Herman, Veliäinen,
+> Drake, Hoekstra"*, tiêu đề *"Building a 2-hop-covering index with label sets…"*, trang
+> 227–240, và DOI `10.1145/3093983.3094043`. DOI đó **không tồn tại** (kiểm chứng doi.org +
+> Crossref). Theo Crossref, bản ghi thật là:
+> **Valstar, L. D. J.; Fletcher, G. H. L.; Yoshida, Y. — "Landmark Indexing for Evaluation of
+> Label-Constrained Reachability Queries", SIGMOD 2017, pp. 345–358, DOI
+> `10.1145/3035918.3035955`**. Tiêu đề và trang đã lấy từ bản ghi Crossref.
 
 **Purpose:** the **closest competitor**. A partial index for path-constrained reachability that
 may answer with **false negatives**.

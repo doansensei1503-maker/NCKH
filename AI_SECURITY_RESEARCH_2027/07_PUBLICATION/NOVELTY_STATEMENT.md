@@ -29,7 +29,7 @@ A reviewer will test each component separately. Each must stand alone.
 **Status: KNOWN.**
 * The landmark index (Valstar et al., SIGMOD 2017) — a partial index for path-constrained
   reachability.
-* DLCR (Comin & Cheong, VLDB 2022) — the complete counterpart.
+* DLCR (Chen, Peng, Wang, Yu, VLDB 2022) — the complete counterpart.
 * The CSUR 2025 survey's taxonomy (§2, §4.1.4, §4.1.6).
 
 **We do not claim novelty here.**

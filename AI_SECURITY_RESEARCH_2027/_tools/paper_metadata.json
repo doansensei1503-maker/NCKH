@@ -1,0 +1,351 @@
+[
+  {
+    "file": "ActGov_2609.24446.md",
+    "bytes": 131335,
+    "title": "ActGov: Governing LLM Agent Actions via Policy-Constrained Validation",
+    "authors": [
+      "Zhang, Kaiyuan",
+      "Peng, Yuke",
+      "Jiang, Ke",
+      "Zhang, Yinqian"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2609.24446",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "AgentArmor_2508.01249.md",
+    "bytes": 76759,
+    "title": "Securing Large Language Model Agents via Structured Graph Abstraction",
+    "authors": [
+      "Wang, Peiran",
+      "Liu, Yang",
+      "Lu, Yunfei",
+      "Cai, Yifeng",
+      "Chen, Hongbo",
+      "Yang, Qingyou",
+      "Zhang, Jie",
+      "Hong, Jue",
+      "Wu, Ye"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2508.01249",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "AgentGuard_2509.23864.md",
+    "bytes": 27088,
+    "title": "AgentGuard: Runtime Verification of AI Agents",
+    "authors": [
+      "Roham Koohestani"
+    ],
+    "author_source": "tu-dong",
+    "arxiv": "2509.23864",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "CSUR2026_Reachability_Survey.md",
+    "bytes": 277167,
+    "title": "Indexing Techniques for Graph Reachability Queries",
+    "authors": [
+      "Zhang, Chao",
+      "Bonifati, Angela",
+      "Özsu, M. Tamer"
+    ],
+    "author_source": "XAC-MINH: tac gia ghi trong ban luu (dong 'Authors:')",
+    "arxiv": "2311.03542",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "CSUR2026_Reachability_Survey_FULL.md",
+    "bytes": 139788,
+    "title": "Indexing Techniques for Graph Reachability Queries",
+    "authors": [
+      "Zhang, Chao",
+      "Bonifati, Angela",
+      "Özsu, M. Tamer"
+    ],
+    "author_source": "XAC-MINH: tac gia ghi trong ban luu (dong 'Authors:')",
+    "arxiv": "2311.03542",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "CSUR2026_Reachability_Survey_arxiv_full.md",
+    "bytes": 155743,
+    "title": "Indexing Techniques for Graph Reachability Queries",
+    "authors": [
+      "Zhang, Chao",
+      "Bonifati, Angela",
+      "Özsu, M. Tamer"
+    ],
+    "author_source": "XAC-MINH: tac gia ghi trong ban luu (header khoang 'Affiliation')",
+    "arxiv": "2311.03542",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "CaMeL_2503.18813.md",
+    "bytes": 141961,
+    "title": "Defeating Prompt Injections by Design",
+    "authors": [
+      "Debenedetti, Edoardo",
+      "Shumailov, Ilia",
+      "Fan, Tianqi",
+      "Hayes, Jamie",
+      "Carlini, Nicholas",
+      "Fabian, Daniel",
+      "Kern, Christoph",
+      "Shi, Chongyang",
+      "Terzis, Andreas",
+      "Tramèr, Florian"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu (co 'Affiliation' xen giua cac ten)",
+    "arxiv": "2503.18813",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "CertRobustnessNotSecurity_2506.13024.md",
+    "bytes": 72575,
+    "title": "Position: Certified Robustness Does Not (Yet) Imply Model Security",
+    "authors": [
+      "Cullen, Andrew C.",
+      "Montague, Paul",
+      "Erfani, Sarah M.",
+      "Rubinstein, Benjamin I. P."
+    ],
+    "author_source": "XAC-MINH: muc '## Authors' cua ban luu",
+    "arxiv": "2506.13024",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "DLCR_vldb2022.md",
+    "bytes": 160060,
+    "title": "DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs",
+    "authors": [],
+    "author_source": "tu-dong",
+    "arxiv": null,
+    "year": "2022",
+    "venue": null
+  },
+  {
+    "file": "DesignPatterns_2506.08837.md",
+    "bytes": 84019,
+    "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+    "authors": [
+      "Beurer-Kellner, Luca",
+      "Buesser, Beat",
+      "Creţu, Ana-Maria",
+      "Debenedetti, Edoardo",
+      "Dobos, Daniel",
+      "Fabian, Daniel",
+      "Fischer, Marc",
+      "Froelicher, David",
+      "Grosse, Kathrin",
+      "Naeff, Daniel",
+      "Ozoani, Ezinwanne",
+      "Paverd, Andrew",
+      "Tramèr, Florian",
+      "Volhejn, Václav"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2506.08837",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "Fides_IFC_2505.23643.md",
+    "bytes": 124547,
+    "title": "Securing AI Agents with Information-Flow Control",
+    "authors": [
+      "Costa, Manuel",
+      "Köpf, Boris",
+      "Kolluri, Aashish",
+      "Paverd, Andrew",
+      "Russinovich, Mark",
+      "Salem, Ahmed",
+      "Tople, Shruti",
+      "Wutschitz, Lukas",
+      "Zanella-Béguelin, Santiago"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2505.23643",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "IncrementalReachabilityIndex_SEA2025.md",
+    "bytes": 35776,
+    "title": "Incremental Reachability Index",
+    "authors": [],
+    "author_source": "tu-dong",
+    "arxiv": null,
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "Johnson_NNVerification_Allerton2025.md",
+    "bytes": 55282,
+    "title": "Is Neural Network Verification Useful and What Is Its Role in AI Safety?",
+    "authors": [
+      "Johnson, Taylor T."
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu (ten file 'Allerton2025' KHONG khop venue trong ban luu: day la 'AIES 2025')",
+    "arxiv": "",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "LimitsOfIFC_2611.10395.md",
+    "bytes": 33905,
+    "title": "The Limits of Information-Flow Control Enforcement for Agentic Systems",
+    "authors": [
+      "Gregory, Jonathan",
+      "Domico, Kyle",
+      "Li, Kunyang",
+      "Noirot Ferrand, Jean-Charles",
+      "McDaniel, Patrick Drew"
+    ],
+    "author_source": "XAC-MINH: muc '## Authors' cua ban luu",
+    "arxiv": "2611.10395",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "NeuroTaint_2604.23374.md",
+    "bytes": 93554,
+    "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+    "authors": [
+      "Cai, Yuandao",
+      "Tang, Wensheng",
+      "Wen, Cheng",
+      "Qin, Shengchao"
+    ],
+    "author_source": "XAC-MINH: arXiv API 2604.23374 + OpenAlex: header ban luu bi cat giua danh sach",
+    "arxiv": "2604.23374",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "PACE_2610.01349.md",
+    "bytes": 171917,
+    "title": "PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents",
+    "authors": [
+      "Li, Fengpeng",
+      "Wang, Qizhou",
+      "Hu, Yuke",
+      "Li, Kemou",
+      "Liu, Jun",
+      "Wu, Haiwei",
+      "Zhou, Jiantao",
+      "Wang, Di"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2610.01349",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "PCAS_2602.16708.md",
+    "bytes": 109596,
+    "title": "Policy Compiler for Secure Agentic Systems",
+    "authors": [
+      "Palumbo, Nils",
+      "Choudhary, Sarthak",
+      "Choi, Jihye",
+      "Chalasani, Prasad",
+      "Christodorescu, Mihai",
+      "Jha, Somesh"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2602.16708",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "Progent_2504.11703.md",
+    "bytes": 205821,
+    "title": "Progent: Programmable Privilege Control for LLM Agents",
+    "authors": [
+      "Shi, Tianneng",
+      "He, Jingxuan",
+      "Wang, Zhun",
+      "Li, Hongwei",
+      "Wu, Linyu",
+      "Guo, Wenbo",
+      "Song, Dawn"
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2504.11703",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "RoMA_StatisticalRuntime_2504.17723.md",
+    "bytes": 65802,
+    "title": "Statistical Runtime Verification for LLMs via Robustness Estimation",
+    "authors": [
+      "Natan Levy  Adiel Ashrov  Guy Katz"
+    ],
+    "author_source": "tu-dong",
+    "arxiv": "2504.17723",
+    "year": null,
+    "venue": null
+  },
+  {
+    "file": "VEPA_2610.12813.md",
+    "bytes": 216303,
+    "title": "VEPA: Verified Evolving Formal Policy for Lifelong LLM Agent Guardrails",
+    "authors": [
+      "Nguyen, Duy",
+      "Miculicich, Lesly",
+      "Dalvi Mishra, Bhavana",
+      "Li, Shuo",
+      "Dvijotham, Krishnamurthy Dj",
+      "Bansal, Mohit",
+      "Pfister, Tomas",
+      "Le, Long T."
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2610.12813",
+    "year": "2026",
+    "venue": null
+  },
+  {
+    "file": "VeriGuard_2510.05156.md",
+    "bytes": 46961,
+    "title": "VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation",
+    "authors": [
+      "Miculicich, Lesly",
+      "Parmar, Mihir",
+      "Palangi, Hamid",
+      "Dvijotham, Krishnamurthy Dj",
+      "Montanari, Mirko",
+      "Pfister, Tomas",
+      "Le, Long T."
+    ],
+    "author_source": "XAC-MINH: doc header cua ban luu",
+    "arxiv": "2510.05156",
+    "year": "2025",
+    "venue": null
+  },
+  {
+    "file": "kSubmodularInterdiction_2025.md",
+    "bytes": 85203,
+    "title": "k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning",
+    "authors": [
+      "Park, Seonghun",
+      "Bansal, Manish"
+    ],
+    "author_source": "XAC-MINH: muc '## Authors' cua ban luu + Crossref doi 10.1007/s10287-025-00541-6",
+    "arxiv": null,
+    "year": "2025",
+    "venue": null
+  }
+]

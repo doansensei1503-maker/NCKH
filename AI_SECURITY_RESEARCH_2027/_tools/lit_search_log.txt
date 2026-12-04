@@ -1,0 +1,116 @@
+  [1/36] openalex   dynamic label-constrained reachability         -> 25 ket qua
+  [1/36] crossref   dynamic label-constrained reachability         -> 20 ket qua
+  [1/36] arxiv      dynamic label-constrained reachability         -> 25 ket qua
+  [2/36] openalex   incremental label-constrained reachability     -> 25 ket qua
+  [2/36] crossref   incremental label-constrained reachability     -> 20 ket qua
+  [2/36] arxiv      incremental label-constrained reachability     -> 25 ket qua
+  [3/36] openalex   label-constrained reachability dynamic graph   -> 25 ket qua
+  [3/36] crossref   label-constrained reachability dynamic graph   -> 20 ket qua
+  [3/36] arxiv      label-constrained reachability dynamic graph   -> 25 ket qua
+  [4/36] openalex   dynamic transitive closure label constraint    -> 25 ket qua
+  [4/36] crossref   dynamic transitive closure label constraint    -> 20 ket qua
+  [4/36] arxiv      dynamic transitive closure label constraint    -> 25 ket qua
+  [5/36] openalex   partial reachability index                     -> 25 ket qua
+  [5/36] crossref   partial reachability index                     -> 20 ket qua
+  [5/36] arxiv      partial reachability index                     -> 25 ket qua
+  [6/36] openalex   reachability index without false negatives     -> 25 ket qua
+  [6/36] crossref   reachability index without false negatives     -> 20 ket qua
+  [6/36] arxiv      reachability index without false negatives     -> 25 ket qua
+  [7/36] openalex   sound negative reachability certificate        -> 25 ket qua
+  [7/36] crossref   sound negative reachability certificate        -> 20 ket qua
+  [7/36] arxiv      sound negative reachability certificate        -> 25 ket qua
+  [8/36] openalex   reachability index false negatives             -> 25 ket qua
+  [8/36] crossref   reachability index false negatives             -> 20 ket qua
+  [8/36] arxiv      reachability index false negatives             -> 25 ket qua
+  [9/36] openalex   dynamic graph reachability memory constraint   -> 25 ket qua
+  [9/36] crossref   dynamic graph reachability memory constraint   -> 20 ket qua
+  [9/36] arxiv      dynamic graph reachability memory constraint   -> 25 ket qua
+  [10/36] openalex   incremental transitive closure                 -> 25 ket qua
+  [10/36] crossref   incremental transitive closure                 -> 20 ket qua
+  [10/36] arxiv      incremental transitive closure                 -> 25 ket qua
+  [11/36] openalex   incremental graph reachability caching         -> 25 ket qua
+  [11/36] crossref   incremental graph reachability caching         -> 20 ket qua
+  [11/36] arxiv      incremental graph reachability caching         -> 25 ket qua
+  [12/36] openalex   bounded-memory reachability index              -> 25 ket qua
+  [12/36] crossref   bounded-memory reachability index              -> 20 ket qua
+  [12/36] arxiv      bounded-memory reachability index              -> 25 ket qua
+  [13/36] openalex   exact reachability cache                       -> 25 ket qua
+  [13/36] crossref   exact reachability cache                       -> 20 ket qua
+  [13/36] arxiv      exact reachability cache                       -> 25 ket qua
+  [14/36] openalex   policy-filtered graph reachability             -> 25 ket qua
+  [14/36] crossref   policy-filtered graph reachability             -> 20 ket qua
+  [14/36] arxiv      policy-filtered graph reachability             -> 25 ket qua
+  [15/36] openalex   access control reachability index              -> 25 ket qua
+  [15/36] crossref   access control reachability index              -> 20 ket qua
+  [15/36] arxiv      access control reachability index              -> 25 ket qua
+  [16/36] openalex   provenance reachability security index         -> 25 ket qua
+  [16/36] crossref   provenance reachability security index         -> 20 ket qua
+  [16/36] arxiv      provenance reachability security index         -> 25 ket qua
+  [17/36] openalex   regular path query indexing                    -> 25 ket qua
+  [17/36] crossref   regular path query indexing                    -> 20 ket qua
+  [17/36] arxiv      regular path query indexing                    -> 25 ket qua
+  [18/36] openalex   dynamic regular path queries                   -> 25 ket qua
+  [18/36] crossref   dynamic regular path queries                   -> 20 ket qua
+  [18/36] arxiv      dynamic regular path queries                   -> 25 ket qua
+  [19/36] openalex   path-constrained reachability index            -> 25 ket qua
+  [19/36] crossref   path-constrained reachability index            -> 20 ket qua
+  [19/36] arxiv      path-constrained reachability index            -> 25 ket qua
+  [20/36] openalex   incremental view maintenance                   -> 25 ket qua
+  [20/36] crossref   incremental view maintenance                   -> 20 ket qua
+  [20/36] arxiv      incremental view maintenance                   -> 25 ket qua
+  [21/36] openalex   incremental datalog                            -> 25 ket qua
+  [21/36] crossref   incremental datalog                            -> 20 ket qua
+  [21/36] arxiv      incremental datalog                            -> 25 ket qua
+  [22/36] openalex   differential dataflow                          -> 25 ket qua
+  [22/36] crossref   differential dataflow                          -> 20 ket qua
+  [22/36] arxiv      differential dataflow                          -> 25 ket qua
+  [23/36] openalex   monotone fixed-point incremental evaluation    -> 25 ket qua
+  [23/36] crossref   monotone fixed-point incremental evaluation    -> 20 ket qua
+  [23/36] arxiv      monotone fixed-point incremental evaluation    -> 25 ket qua
+  [24/36] openalex   graph-based information-flow control           -> 25 ket qua
+  [24/36] crossref   graph-based information-flow control           -> 20 ket qua
+  [24/36] arxiv      graph-based information-flow control           -> 25 ket qua
+  [25/36] openalex   taint tracking provenance graph                -> 25 ket qua
+  [25/36] crossref   taint tracking provenance graph                -> 20 ket qua
+  [25/36] arxiv      taint tracking provenance graph                -> 25 ket qua
+  [26/36] openalex   information flow control agent provenance      -> 25 ket qua
+  [26/36] crossref   information flow control agent provenance      -> 20 ket qua
+  [26/36] arxiv      information flow control agent provenance      -> 25 ket qua
+  [27/36] openalex   AI agent provenance                            -> 25 ket qua
+  [27/36] crossref   AI agent provenance                            -> 20 ket qua
+  [27/36] arxiv      AI agent provenance                            -> 25 ket qua
+  [28/36] openalex   LLM agent taint tracking                       -> 25 ket qua
+  [28/36] crossref   LLM agent taint tracking                       -> 20 ket qua
+  [28/36] arxiv      LLM agent taint tracking                       -> 25 ket qua
+  [29/36] openalex   provenance-based security enforcement agent    -> 25 ket qua
+  [29/36] crossref   provenance-based security enforcement agent    -> 20 ket qua
+  [29/36] arxiv      provenance-based security enforcement agent    -> 25 ket qua
+  [30/36] openalex   prompt injection provenance graph              -> 25 ket qua
+  [30/36] crossref   prompt injection provenance graph              -> 20 ket qua
+  [30/36] arxiv      prompt injection provenance graph              -> 25 ket qua
+  [31/36] openalex   abstract interpretation security analysis      -> 25 ket qua
+  [31/36] crossref   abstract interpretation security analysis      -> 20 ket qua
+  [31/36] arxiv      abstract interpretation security analysis      -> 25 ket qua
+  [32/36] openalex   runtime verification AI agents                 -> 25 ket qua
+  [32/36] crossref   runtime verification AI agents                 -> 20 ket qua
+  [32/36] arxiv      runtime verification AI agents                 -> 25 ket qua
+  [33/36] openalex   formal verification LLM agent                  -> 25 ket qua
+  [33/36] crossref   formal verification LLM agent                  -> 20 ket qua
+  [33/36] arxiv      formal verification LLM agent                  -> 25 ket qua
+  [34/36] openalex   agent guardrail runtime enforcement            -> 25 ket qua
+  [34/36] crossref   agent guardrail runtime enforcement            -> 20 ket qua
+  [34/36] arxiv      agent guardrail runtime enforcement            -> 25 ket qua
+  [35/36] openalex   tool invocation policy enforcement LLM agent   -> 25 ket qua
+  [35/36] crossref   tool invocation policy enforcement LLM agent   -> 20 ket qua
+  [35/36] arxiv      tool invocation policy enforcement LLM agent   -> 25 ket qua
+  [36/36] openalex   privilege control LLM agent                    -> 25 ket qua
+  [36/36] crossref   privilege control LLM agent                    -> 20 ket qua
+  [36/36] arxiv      privilege control LLM agent                    -> 25 ket qua
+
+==========================================================================================
+Truy van : 36
+Nguon    : openalex, crossref, arxiv
+Raw hits : 2520
+Unique   : 1945
+Failures : 0
+--> Ghi ra: D:\NCKH\AI_SECURITY_RESEARCH_2027\_tools\lit_search_results.json

@@ -20,8 +20,8 @@ These are not "further reading" — they are the **primary inputs** to the paper
 | # | Work | Access | Role | Weeks |
 |---|---|---|---|---|
 | 1 | **Zhang, Bonifati & Özsu — *Indexing Techniques for Graph Reachability Queries***, ACM CSUR 58(6) Art. 156, 2025. DOI 10.1145/3776737 · preprint arXiv:2311.03542 | **FULL** (archived, 1 234 lines) | The **anchor**: the taxonomy and the **§5.1 open challenge** | 1, 8, 9 |
-| 2 | **Comin & Cheong — *Dynamic Labeling of Reachability in a DAG***, PVLDB 15(8), 2022. DOI 10.14778/3529337.3529348 | **FULL** (archived, 617 lines) | The **complete** counterpart; the space ceiling \(O(\|V\|\|E\|)\) | 2, 7, 9 |
-| 3 | **Valstar et al. — *Building a 2-hop-covering index with label sets…***, SIGMOD 2017. DOI 10.1145/3093983.3094043 | **[paywalled] — MANDATORY (M11)** | The **closest prior work**; the correctness-axis differentiation | **10** |
+| 2 | **Chen, Peng, Wang, Yu — *DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs***, PVLDB 15(8), 2022. DOI 10.14778/3529337.3529348 | **FULL** (archived, 617 lines) | The **complete** counterpart; the space ceiling \(O(\|V\|\|E\|)\) | 2, 7, 9 |
+| 3 | **Valstar, Fletcher & Yoshida — *Landmark Indexing for Evaluation of Label-Constrained Reachability Queries***, SIGMOD 2017, pp. 345–358. DOI 10.1145/3035918.3035955 | **[paywalled] — MANDATORY (M11)** | The **closest prior work**; the correctness-axis differentiation | **10** |
 | 4 | **NeuroTaint — arXiv:2604.23374** | **FULL** (archived, 666 lines) | The **motivation**; the heuristic cost rule; the DCPG | 3, 12 |
 | 5 | **PACE — arXiv:2610.01349** | **FULL** (archived, 1 048 lines) | The **append-only property (Definition 1)**; the provenance graph | 12, 14 |
 | 6 | **TTP — Zenodo 10.5281/zenodo.20793383** | **[UNVERIFIED-FULL]** (record + abstract) | The cross-session problem; the "no index" gap | 12, 16 |
@@ -32,7 +32,7 @@ These are not "further reading" — they are the **primary inputs** to the paper
 | 11 | **Incremental Reachability Index — SEA 2025, LIPIcs 372**. DOI 10.4230/LIPIcs.SEA.2025.9 | **FULL** (archived, 272 lines) | The closest work in the **update model** | 11 |
 | 12 | **When Static Reachability Says No — arXiv:2610.39504** | **[ABS]** | The **closest neighbour** in the epistemic dimension | 13 |
 | 13 | **FLARE — arXiv:2109.01321** | **[ABS]** | The closest IFC-indexing work (static) | 13 |
-| 14 | **P2H+ — ICALP 2020**. DOI 10.1007/978-3-030-39357-3_29 | **[ABS]** | The fast-but-unsound reference | 9 |
+| 14 | **P2H+ — *Answering Billion-Scale Label-Constrained Reachability Queries within Microsecond***, PVLDB 13(6), 2020, pp. 812–825. DOI 10.14778/3380750.3380753 | **[ABS]** | The fast-but-unsound reference | 9 |
 | 15 | **ActGov — arXiv:2609.24446** | **FULL** | The crowding evidence (rejects Candidate E) | 12 |
 | 16 | **VEPA — arXiv:2610.12813** | **FULL** | The crowding evidence | 12 |
 | 17 | **Progent — arXiv:2504.11703** | **FULL** | The crowding evidence | 12 |

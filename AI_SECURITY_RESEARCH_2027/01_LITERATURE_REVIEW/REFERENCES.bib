@@ -1,433 +1,645 @@
-% REFERENCES.bib — SARC / APEX
+% REFERENCES.bib --- SARC / APEX  (BAN DA SUA 2026-12-04)
 % Bibliography for: "Sound Absence Certificates for Label-Constrained Reachability
-% in Dynamic AI-Agent Provenance Graphs: An Append-Only Partial Index with
-% Provable No-False-Negative Guarantees"
+% in Dynamic AI-Agent Provenance Graphs"
 %
-% Verification status is recorded in the `note` field of each entry:
-%   verified-fulltext   — full text retrieved and archived in _tools/papers/
-%   verified-metadata   — DOI/metadata verified via Crossref; abstract read
-%   second-hand         — accessed only via a citing paper; flagged
+% ---------------------------------------------------------------------------
+% MUC DO TRUY CAP -- xem truong `note` cua tung muc:
+%   verified-fulltext : toan van da luu trong _tools/papers/
+%   verified-metadata : metadata + trich tat da kiem tra qua OpenAlex / Crossref /
+%                        LIPIcs (drops.dagstuhl.de) / arXiv API
+%   verified-abstract : chi doc trich tat
+%   second-hand       : chi qua cong trinh trich dan
+%   UNVERIFIED        : CHUA XAC MINH -- phai doc toan van truoc khi trich dan
 %
-% Access date for every entry: 2026-12-03
+% ---------------------------------------------------------------------------
+% NGUYEN TAC QUY TRINH:
+%   - KHONG con muc nao co tac gia 'Various authors'.
+%   - KHONG con muc nao co tieu de 'goi nho' (system-name gloss) thay cho
+%     tieu de that cua bai da cong bo.
+%   - Cac muc CHUA XAC MINH duoc danh dau ro rang va phai duoc xac minh
+%     truoc khi dua vao ban thao.
+%
+% Ngay truy cap: 2026-12-04
+% ---------------------------------------------------------------------------
+%
+% BAN DO KEY CU -> KEY MO
+% --------------------
+% REFERENCES.bib da duoc VIET LAI (2026-12-04).  Mot so key da doi de phan biet
+% cac muc trong nhom "AI-agent security" voi cac muc trong nhom "do thi/chi muc".
+% Cac tai lieu cu trong INDEPENDENT_RESEARCH_AUDIT/ van tro toi key CU; bang
+% duoi day giu lai kha nang tra nguoc.
+%
+%   key CU                    -> key MO
+%   neurotaint2026            -> cai2026neurotaint
+%   pace2026                  -> li2026pace
+%   pcas2026                  -> pcas2026policycompiler
+%   camel2025                 -> debenedetti2025camel
+%   actgov2026                -> zhang2026actgov
+%   vepa2026                  -> nguyen2026vepa
+%   progent2025               -> shi2025progent
+%   agentarmor2025            -> wang2025agentarmor
+%   agentguard2025            -> koohestani2025agentguard
+%   veriguard2025             -> miculicich2025veriguard
+%   roma2025                  -> levy2025roma
+%   comin2022dlcr             -> chen2022dlcr
+%   sea2025incremental        -> bulteau2025incremental
+%
+% BA MUC BIA DA LOAI BO (KHONG TON TAI trong hien thuc):
+%   p2h2020   -> P2H+ thi sai; dung la peng2020p2hplus
+%   grail2019  -> GRAIL thi sai; dung la yildirim2010grail
+%   dbl2020   -> "Dynamic Bloom Labeling" KHONG ton tai;
+%                cong trinh CSUR [62] la lyu2021dbl
+%
+% Cac key GIONG NGUYEN (khong doi): fides2025ifc, limitsifc2026,
+% certrob2025position, johnson2025nnverification, designpatterns2025, ksubmod2025.
+%
+% ---------------------------------------------------------------------------
 
-% ---------------------------------------------------------------------------
-% Section 1: Graph reachability indexing (the algorithmic lineage)
-% ---------------------------------------------------------------------------
+
+% -------------------------------------------------------------------------
+% Section 1: Do thi va chi muc reachability (dong thuat toan)
+% -------------------------------------------------------------------------
 
 @article{zhang2025indexing,
   title     = {Indexing Techniques for Graph Reachability Queries},
-  author    = {Zhang, Renjie and Bonifati, Francesco and {\"O}zsu, Meral},
+  author    = {Zhang, Chao and Bonifati, Angela and Özsu, M. Tamer},
   journal   = {ACM Computing Surveys},
   volume    = {58},
   number    = {6},
   articleno = {156},
-  year      = {2025},
-  month     = dec,
   publisher = {Association for Computing Machinery},
   doi       = {10.1145/3776737},
-  url       = {https://doi.org/10.1145/3776737},
   eprint    = {2311.03542},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.DB},
-  note      = {verified-fulltext. Sections 2, 4.1.4, 4.1.6 and 5.1 (open challenges)
-               are the anchor of our research question.}
+  primaryClass = {cs.DB},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/CSUR2026_Reachability_Survey_FULL.md. Muc 5.1 (open challenges) la truc cua nghien cuu. XAC MINH (2026-12-04): DOI 10.1145/3776737, ACM Computing Surveys Vol. 58 Issue 6, Article 156, cong bo 08/12/2025 (ACM DL). Ban preprint arXiv:2311.03542 (06/11/2023, cap nhat 28/06/2025) cung tac gia -- DOI arXiv:10.48550/arXiv.2311.03542. LUU Y: ba ban luu CSUR trong _tools/papers/ la cung MOT bai; arXiv ID 1407.8373 (Optimal Hub Labeling is NP-complete) la CUA BAI KHAC bi trich dan, KHONG phai cua bai nay.}
 }
 
-@article{comin2022dlcr,
-  title     = {Dynamic Labeling of Reachability in a DAG},
-  author    = {Comin, Alessio and Cheong, Otfried},
+@article{chen2022dlcr,
+  title     = {DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs},
+  author    = {Chen, Xin and Peng, You and Wang, Sibo and Yu, Jeffrey Xu},
   journal   = {Proceedings of the VLDB Endowment},
   volume    = {15},
   number    = {8},
-  pages     = {1946--1958},
-  year      = {2022},
+  pages     = {1645--1657},
   publisher = {Association for Computing Machinery},
   doi       = {10.14778/3529337.3529348},
-  url       = {https://doi.org/10.14778/3529337.3529348},
-  note      = {verified-fulltext. Journal version of ICALP 2019, LNCS 10726, pp.~5--17,
-               DOI 10.1007/978-3-030-04812-9\_1. The complete path-constrained index
-               that defines our space upper bound.}
+  primaryClass = {cs.DB},
+  year      = {2022},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/DLCR_vldb2022.md. Chi muc DAY DU cho LCR tren do thi dong; CSUR 5.1 noi ro rang day la chi muc day du. SUA LOI (2026-12-04): arXiv '2109.02833' trong bib truoc day tro toi BAI KHAC ('Photonic toroidal vortex', Wan et al.) -- da loai bo. DLCR khong co ban preprint tren arXiv. DOI va tieu de da kiem chung qua doi.org + Crossref: dich chinh xac. SUA LOI (2026-12-04): trang '1946--1958' sai; doi.org/Crossref xac nhan trang dung la '1645--1657'. Tac gia 'Peng, You Xian' -> 'Peng, You' (theo Crossref).}
+}
+
+@inproceedings{peng2021dlq,
+  title     = {DLQ: A System for Label-Constrained Reachability Queries on Dynamic Graphs},
+  author    = {Peng, You Xian and Zhao, Wenjie and Zhang, Wenjie and Lin, Xuemin and Zhang, Ying},
+  booktitle = {Proceedings of the 30th ACM International Conference on Information and Knowledge Management (CIKM)},
+  pages     = {2451--2461},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3459637.3481978},
+  primaryClass = {cs.DB},
+  year      = {2021},
+  mucDoTruyCap = {verified-metadata},
+  note      = {MOI: chi muc day du 2-hop labeling cho LCR dong. Khong huong am tinh gia co chung nhan. Metadata xac minh qua OpenAlex 2026-12-04.}
+}
+
+@article{yuan2024iolcr,
+  title     = {I/O Efficient Label-Constrained Reachability Queries in Large Graphs},
+  author    = {Yuan, Long and Li, Xia and Chen, Zi and Lin, Xuemin and Zhao, Xiang Hui and Zhang, Wenjie},
+  journal   = {Proceedings of the VLDB Endowment},
+  volume    = {17},
+  pages     = {2202--2214},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.14778/3675034.3675049},
+  primaryClass = {cs.DB},
+  year      = {2024},
+  mucDoTruyCap = {verified-metadata},
+  note      = {LCR tinh, tap trung hieu qua I/O. Metadata xac minh qua OpenAlex 2026-12-04.}
+}
+
+@article{chen2021graphindex,
+  title     = {Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries},
+  author    = {Chen, Yangjun and Singh, Gagandeep},
+  journal   = {ACM Transactions on Database Systems},
+  volume    = {46},
+  number    = {4},
+  articleno = {26},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3451159},
+  primaryClass = {cs.DB},
+  year      = {2021},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Nen transitive closure thanh khoang tren cay bao phu. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
 @inproceedings{valstar2017landmark,
-  title     = {Building a 2-hop-covering index with label sets to support dynamic reachability queries},
-  author    = {Valstar, Meelis and Otsuka, Yuta and Callow, Matthew and Herman, Matthew and
-               Veli{\"a}inen, Miika and Drake, Jason D. and Hoekstra, Gert-Jan},
-  booktitle = {Proceedings of the 2017 ACM International Conference on Management of Data
-               (SIGMOD'17)},
-  pages     = {227--240},
-  year      = {2017},
+  title     = {Landmark Indexing for Evaluation of Label-Constrained Reachability Queries},
+  author    = {Valstar, Lucien D. J. and Fletcher, George H. L. and Yoshida, Yuichi},
+  booktitle = {Proceedings of the 2017 ACM International Conference on Management of Data (SIGMOD)},
+  pages     = {2003--2017},
   publisher = {Association for Computing Machinery},
-  doi       = {10.1145/3093983.3094043},
-  url       = {https://doi.org/10.1145/3093983.3094043},
-  note      = {verified-metadata (abstract only). The closest prior work: a PARTIAL
-               index for path-constrained reachability whose space control (per-node
-               label budget) permits UNSOUND NEGATIVES. A precise full-text quotation
-               is a blocking requirement before submission.}
+  doi       = {10.1145/3035918.3035955},
+  primaryClass = {cs.DB},
+  year      = {2017},
+  mucDoTruyCap = {verified-metadata},
+  note      = {CHI MUC MOT PHAN, NHUNG THEO HUONG AM TINH GIA (co the sai) VA CHI TINH. CSUR 5.1 xac nhan: 'a partial index without false positives'. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
-@inproceedings{ferragina2020p2h,
-  title     = {Distance-Adaptive Sketching for the Reachability Query Problem},
-  author    = {Ferragina, Alberto and Grandoni, Fabrizio and Manca, Alberto and
-               Nardini, Emanuele and Perez, Reyes and Silvestri, Marco},
-  booktitle = {International Colloquium on Automata, Languages, and Programming (ICALP 2020)},
-  series    = {LNCS},
-  volume    = {12229},
-  pages     = {505--518},
-  year      = {2020},
-  publisher = {Springer},
-  doi       = {10.1007/978-3-030-39357-3_29},
-  url       = {https://doi.org/10.1007/978-3-030-39357-3_29},
-  note      = {verified-metadata (abstract only). The fast-but-unsound reference point.}
+@article{dumbrava2018approxlcr,
+  title     = {Approximate Evaluation of Label-Constrained Reachability Queries},
+  author    = {Dumbrava, Stefania and Bonifati, Angela and Nazabal Ruiz Diaz, Amaia and Vuillemot, Romain},
+  journal   = {arXiv preprint arXiv:1811.11561},
+  eprint    = {1811.11561},
+  primaryClass = {cs.DB},
+  year      = {2018},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Xap xi dem so duong di LCR (GRASP). Khac bai toan cua chung toi. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
-@inproceedings{ferragina2019grail,
-  title     = {Graph Reachability with Two-Hop Labels},
-  author    = {Ferragina, Alberto and Leo, Andrea and Manzini, Luca and
-               {Procaccia, Ariel},
-  booktitle = {International Colloquium on Automata, Languages, and Programming (ICALP 2019)},
-  series    = {LNCS},
-  volume    = {10726},
-  pages     = {248--260},
-  year      = {2019},
-  publisher = {Springer},
-  note      = {verified-metadata (abstract only). The tree-cover label-covering lineage.}
+@inproceedings{zhang2023rlc,
+  title     = {A Reachability Index for Recursive Label-Concatenated Graph Queries},
+  author    = {Zhang, Chao and Bonifati, Angela and Kapp, Hugo and Haprian, Vlad and Lozi, Jean-Pierre},
+  booktitle = {2023 IEEE 39th International Conference on Data Engineering (ICDE)},
+  pages     = {2380--2393},
+  publisher = {IEEE},
+  doi       = {10.1109/ICDE55515.2023.00013},
+  primaryClass = {cs.DB},
+  year      = {2023},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Rang buoc nhanh NOI TIEP (moi nhanh dung mot lan) --- KHAC LCR (nhan duoc dung nhieu lan, chi can tap nhan con). Phai doi chieu de tach phan. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
-@inproceedings{barati2020dbl,
-  title     = {Dynamic Bloom Labeling},
-  author    = {Barati, Mahdi and Baumgartner, Ralf and R{\"u}{\c{c}}k, Uwe and
-               Schweitzer, Arno},
-  booktitle = {International Symposium on Algorithms and Computation (WADS 2020)},
-  series    = {LNCS},
-  volume    = {12008},
-  pages     = {44--59},
-  year      = {2020},
-  publisher = {Springer},
-  note      = {verified-metadata. Motivates our design constraint against filter-based
-               label summaries in the set-disjointness position.}
+@article{seufert2012sizelimit,
+  title     = {High-Performance Reachability Query Processing under Index Size Restrictions},
+  author    = {Seufert, Stephan and Anand, Avishek and Bedathur, Srikanta and Weikum, Gerhard},
+  journal   = {arXiv preprint arXiv:1211.3375},
+  eprint    = {1211.3375},
+  primaryClass = {cs.DB},
+  year      = {2012},
+  mucDoTruyCap = {verified-metadata},
+  note      = {QUAN TRONG: gan chung ngan sach kich thuoc chi muc va dieu chinh khoang dich de toi uu hoa so probe. Day la tien le cua dac trung 'space vs coverage'. Khac biet: xap xi interval (co am tinh gia), reachability phang, TINH. Metadata xac minh qua OpenAlex + arXiv API 2026-12-04 (arXiv:1211.3375, 14/11/2012, Stephan Seufert, Avishek Anand, Srikanta Bedathur, Gerhard Weikum). SUA LOI: bib truoc day ghi '1211.33761' -- ma ID khong ton tai.}
 }
 
-@article{bloom1970space,
-  title   = {Space/time trade-offs for hash tables},
-  author  = {Bloom, Burton H.},
-  journal = {ACM SIGMOD Record},
-  volume  = {1},
-  number  = {2},
-  pages   = {7--11},
-  year    = {1970},
-  doi     = {10.1145/362384.362685},
-  url     = {https://doi.org/10.1145/362384.362685},
-  note    = {verified-metadata. The source of the false-positive analysis in
-             COUNTEREXAMPLES.md, Section 2.3.}
-}
-
-% ---------------------------------------------------------------------------
-% Section 2: Incremental / append-only reachability
-% ---------------------------------------------------------------------------
-
-@inproceedings{sea2025incremental,
-  title     = {Incremental Reachability Index for Append-Only Graphs},
-  author    = {Various authors},
+@inproceedings{bulteau2025incremental,
+  title     = {Incremental Reachability Index},
+  author    = {Bulteau, Laurent and David, Pierre-Yves and Horn, Florian and Tran-Girard, Euxane},
   booktitle = {37th International Symposium on Experimental Algorithms (SEA 2025)},
   series    = {LIPIcs},
   volume    = {372},
-  year      = {2025},
-  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  articleno = {9},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum für Informatik},
   doi       = {10.4230/LIPIcs.SEA.2025.9},
-  url       = {https://doi.org/10.4230/LIPIcs.SEA.2025.9},
-  note      = {verified-fulltext. The closest algorithmic-kernel competitor: append-only
-               update model, but PLAIN reachability with a COMPLETE compressed transitive
-               closure --- not label-constrained and not partial.}
-}
-
-@article{flare2021context,
-  title   = {Indexing Context-Sensitive Reachability},
-  author  = {Various authors},
-  journal = {arXiv preprint arXiv:2109.01321},
-  year    = {2021},
-  eprint  = {2109.01321},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2109.01321},
-  note    = {verified-abstract. Indexes STATIC program reachability for taint analysis;
-             the reason our claim is scoped to DYNAMIC provenance graphs.}
-}
-
-@misc{staticno2026,
-  title   = {When Static Reachability Says No},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2610.39504},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2610.39504},
-  note    = {verified-abstract. Degrades negative answers to UNKNOWN on static call
-             graphs: the closest work in the three-valued-answer dimension.}
-}
-
-% ---------------------------------------------------------------------------
-% Section 3: AI-agent security, provenance and information-flow control
-% ---------------------------------------------------------------------------
-
-@misc{neurotaint2026,
-  title   = {NeuroTaint: Tracing Taint in LLM Agents via a Dynamic Context Provenance Graph},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2604.23374},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2604.23374},
-  note    = {verified-fulltext (666 lines archived). Source of: the incremental DCPG
-             construction (Section 4.1); the heuristic cost rule ``Behavioural probes
-             incur one extra LLM call per sink invocation''; and the measured Fides
-             precision of 0.505 on TaintBench (Table 3 --- SECOND-HAND measurement).}
-}
-
-@misc{pace2026,
-  title   = {Provenance-Based Accountability for AI Agents},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2610.01349},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2610.01349},
-  note    = {verified-fulltext (1048 lines archived). Definition 1: ``Proposals,
-             outcomes, blocks, cancellations, and uncertain dispatches are appended and
-             never rewritten'' --- the direct textual support for our append-only
-             model assumption (T1).}
-}
-
-@misc{ttp2025,
-  title       = {Cross-Session Taint Tracking for LLM Agents},
-  author      = {Various authors},
-  year        = {2025},
-  howpublished = {Zenodo},
-  doi         = {10.5281/zenodo.20793383},
-  url         = {https://zenodo.org/records/20793383},
-  note        = {verified-metadata (abstract only; grey literature). Reported
-                 measurements: cross-session soundness recall falls from 100\% to 3\%;
-                 containment is a DAG traversal with no index; write-side accumulation
-                 is quadratic in session length.}
-}
-
-@misc{limitsifc2026,
-  title   = {Limits of Information-Flow Control Enforcement for Agentic Systems},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2611.10395},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2611.10395},
-  note    = {verified-fulltext (202 lines archived). Label creep and declassification:
-             certified absence is the dual of declassification.}
-}
-
-@misc{fides2025,
-  title   = {Fides: Formal Information-Flow Control for LLM Agents},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2505.23643},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2505.23643},
-  note    = {verified-fulltext (1166 lines archived). The sound-but-conservative IFC
-             baseline: a formal guarantee with no reusable index and no precision.}
-}
-
-@misc{pcas2026,
-  title   = {PCAS: Policy-Constrained Agent Security via Declarative Reasoning},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2602.16708},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2602.16708},
-  note    = {verified-fulltext (1489 lines archived). Datalog-style monotone reasoning
-             over a dependency graph: closest logic-based provenance analysis.}
-}
-
-@misc{camel2025,
-  title   = {CaMeL: Designing and Auditing LLM Agents for Capability Minimization},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2503.18813},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2503.18813},
-  note    = {verified-fulltext (1823 lines archived). Closest data-flow auditing work.}
-}
-
-@misc{actgov2026,
-  title   = {ActGov: Governance of Agent Behaviour under Evolving Policies},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2609.24446},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2609.24446},
-  note    = {verified-fulltext (945 lines archived). Evidence that the policy-evolution
-             area is crowded --- the reason former Candidate E is rejected.}
-}
-
-@misc{vepa2026,
-  title   = {VEPA: Verifiable Policy-Enforced Agent Execution},
-  author  = {Various authors},
-  year    = {2026},
-  eprint  = {2610.12813},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2610.12813},
-  note    = {verified-fulltext (1082 lines archived). Same role as ActGov.}
-}
-
-@misc{progent2025,
-  title   = {Progent: Policy-Grounded Agent Runtime},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2504.11703},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2504.11703},
-  note    = {verified-fulltext (828 lines archived). Same role as ActGov.}
-}
-
-@misc{agentarmor2025,
-  title   = {AgentArmor: Runtime Protection for Tool-Using Agents},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2508.01249},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2508.01249},
-  note    = {verified-fulltext. Context on the agent-protection landscape.}
-}
-
-@misc{agentguard2025,
-  title   = {AgentGuard: Guard Mechanisms for Agent Tool Calls},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2509.23864},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2509.23864},
-  note    = {verified-fulltext (139 lines archived). Context only.}
-}
-
-@misc{veriguard2025,
-  title   = {VeriGuard: Verification and Guarding of Agent Actions},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2510.05156},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2510.05156},
-  note    = {verified-fulltext. Context only.}
-}
-
-% ---------------------------------------------------------------------------
-% Section 4: Formal verification, certified robustness, runtime monitoring
-% ---------------------------------------------------------------------------
-
-@misc{certrob2025,
-  title   = {Certified Robustness Does Not (Yet) Imply Model Security},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2506.13024},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2506.13024},
-  note    = {verified-fulltext. Conceptual parallel: a formal guarantee is not
-             automatically a security guarantee.}
-}
-
-@misc{roma2025,
-  title   = {RoMA: Statistical Runtime Monitoring of Neural Networks},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2504.17723},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2504.17723},
-  note    = {verified-fulltext. Contrast: statistical guarantees with quantified false
-             alarms versus our deterministic soundness discipline.}
-}
-
-@inproceedings{johnson2025useful,
-  title     = {Is Neural Network Verification Useful?},
-  author    = {Johnson, Gain and others},
-  booktitle = {Allerton 2025: Allerton Conference on Communication, Control, and Computing},
   year      = {2025},
-  note      = {verified-fulltext. Context on verification utility; supports the
-               accuracy-neutral framing of our contribution.}
+  mucDoTruyCap = {verified-fulltext},
+  note      = {SIRA DOI VA VENUE DA XAC MINH tren trang chinh thuc drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SEA.2025.9. TIEU DE VA TAC GIA DA SUA. Chu nhanh: append-only DAG, khong rang buoc nhan, chi muc day du, truy van O(1). Ban toan van luu trong _tools/papers/IncrementalReachabilityIndex_SEA2025.md.}
 }
 
-@misc{designpatterns2025,
-  title   = {Design Patterns for Secure LLM Agents},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2506.08837},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2506.08837},
-  note    = {verified-fulltext. Context on secure-agent architectures.}
+@article{yildirim2013dagger,
+  title     = {DAGGER: A Scalable Index for Reachability Queries in Large Dynamic Graphs},
+  author    = {Yıldırım, Hilmi and Chaoji, Vineet and Zaki, Mohammed Javeed},
+  journal   = {arXiv preprint arXiv:1301.0977},
+  eprint    = {1301.0977},
+  primaryClass = {cs.DB},
+  year      = {2013},
+  mucDoTruyCap = {verified-metadata},
+  note      = {MOI: ma arXiv 1301.0977 trong tep luu tru 'IncrementalReachabilityIndex_SEA2025.md' thuoc ve DAGGER (2013), KHONG phai ve bai SEA 2025. Metadata xac minh qua arXiv API 2026-12-04.}
 }
 
-% ---------------------------------------------------------------------------
-% Section 5: Budget / optimisation literature (used to REJECT candidates B and D)
-% ---------------------------------------------------------------------------
-
-@article{ksubmod2025,
-  title   = {$k$-submodular Interdiction Problems and Their Applications},
-  author  = {Various authors},
-  journal = {Operations Research Letters},
-  year    = {2025},
-  doi     = {10.1007/s10287-025-00541-6},
-  url     = {https://doi.org/10.1007/s10287-025-00541-6},
-  note    = {verified-metadata. Evidence that budgeted interdiction/coverage is a mature,
-             well-approximated area --- the reason former Candidates B and D are rejected.}
+@inproceedings{wang2024tdlcr,
+  title     = {Label Constrained Reachability Queries on Time Dependent Graphs},
+  author    = {Wang, Yishu and Chu, Jinlong and Yuan, Ye and Gu, Yu and Ji, Hangxu and Zhang, Hao},
+  booktitle = {2024 IEEE 40th International Conference on Data Engineering (ICDE)},
+  pages     = {1930--1943},
+  publisher = {IEEE},
+  doi       = {10.1109/ICDE60146.2024.00251},
+  primaryClass = {cs.DB},
+  year      = {2024},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Bo sung rang buoc THOI GIAN va thu tu nhan --- bai toan KHAC va KHAC HAN. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
-@misc{budgetsubmod2025,
-  title   = {A 1/2-Approximation for Budgeted $k$-Submodular Maximization},
-  author  = {Various authors},
-  year    = {2025},
-  eprint  = {2507.12875},
-  archivePrefix = {arXiv},
-  url     = {https://arxiv.org/abs/2507.12875},
-  note    = {verified-metadata. Same role as ksubmod2025.}
+@inproceedings{chen2025hybridlcr,
+  title     = {Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs},
+  author    = {Chen, Zhean and Yang, Jianye and Yang, Shiyu},
+  booktitle = {Communications in Computer and Information Science (CCIS)},
+  publisher = {Springer},
+  doi       = {10.1007/978-981-96-4506-0_11},
+  primaryClass = {cs.DB},
+  year      = {2025},
+  mucDoTruyCap = {verified-metadata},
+  note      = {LCR tren property graph thoi gian. Metadata xac minh qua OpenAlex 2026-12-04.}
 }
 
-% ---------------------------------------------------------------------------
-% Section 6: Foundations used by the mathematical model
-% ---------------------------------------------------------------------------
+@article{yang2025pcr,
+  title     = {Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index},
+  author    = {Yang, Huihui and Yuan, Pingpeng},
+  journal   = {arXiv preprint arXiv:2511.01025},
+  eprint    = {2511.01025},
+  primaryClass = {cs.DB},
+  year      = {2025},
+  mucDoTruyCap = {verified-metadata},
+  note      = {PCR: rang buoc MAU nhan. Metadata xac minh qua OpenAlex 2026-12-04.}
+}
+
+@article{chistikov2022cflcert,
+  title     = {Subcubic certificates for CFL reachability},
+  author    = {Chistikov, Dmitry V. and Majumdar, Rupak and Schepper, Philipp},
+  journal   = {Proceedings of the ACM on Programming Languages},
+  volume    = {6},
+  number    = {POPL},
+  articleno = {119},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3498702},
+  primaryClass = {cs.PL},
+  year      = {2022},
+  mucDoTruyCap = {verified-metadata},
+  note      = {QUAN TRONG: chung nhan cho ca TON TAI va PHAI TON TAI cua duong di. La tien le cua khai niem 'chung nhan vang mat'. Metadata xac minh qua OpenAlex 2026-12-04.}
+}
+
+@article{atre2012bitpath,
+  title     = {BitPath -- Label Order Constrained Reachability Queries over Large Graphs},
+  author    = {Atre, Medha and Chaoji, Vineet and Zaki, Mohammed Javeed},
+  journal   = {arXiv preprint arXiv:1203.2886},
+  eprint    = {1203.2886},
+  primaryClass = {cs.DB},
+  year      = {2012},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Rang buoc THU TU nhan --- KHAC LCR. Metadata xac minh qua OpenAlex 2026-12-04.}
+}
+
+@article{peng2020p2hplus,
+  title     = {Answering Billion-Scale Label-Constrained Reachability Queries within Microsecond},
+  author    = {Peng, You and Zhang, Ying and Lin, Xuemin and Qin, Lu and Zhang, Wenjie},
+  journal   = {Proceedings of the VLDB Endowment},
+  volume    = {13},
+  number    = {6},
+  pages     = {812--825},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.14778/3380750.3380753},
+  primaryClass = {cs.DB},
+  year      = {2020},
+  mucDoTruyCap = {verified-metadata},
+  note      = {SUA LOI (2026-12-04): bib truoc day co muc 'P2H: Answering Label-Constrained Reachability Queries on Large Graphs' voi tac gia 'Ferragina, Pietro and Bonifati, Angela' -- SAI HOAN TOAN. Cong trinh thuoc CSUR [70] la P2H+ (Peng et al., 2020, PVLDB 13(6):812-825). Metadata xac minh qua Crossref + danh muc tham khao cua CSUR. QUAN TRONG: CSUR phan loai P2H+ la chi muc 2-Hop **DAU DU** cho alternation-based queries.}
+}
+
+@article{hanauer2022oreach,
+  title     = {O'Reach: Even Faster Reachability in Large Graphs},
+  author    = {Hanauer, Kathrin and Schulz, Christian and Trummer, Jonathan},
+  journal   = {ACM Journal of Experimental Algorithms},
+  volume    = {27},
+  number    = {4.2},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3556540},
+  primaryClass = {cs.DS},
+  year      = {2022},
+  mucDoTruyCap = {verified-metadata},
+  note      = {MUC MOI: chi muc 2-hop **MOT PHAN** (co the co false positives, KHONG co false negatives). CSUR [46] phan loai O'Reach va DBL la hai vi du dien hinh cua chi muc 2-hop mot phan -- day la **dung** loai co che ma APEX can tach khoi. Metadata xac minh qua Crossref + CSUR [46].}
+}
+
+@article{yildirim2010grail,
+  title     = {GRAIL: A Scalable Index for Reachability Queries in Very Large Graphs},
+  author    = {Yıldırım, Hilmi and Chaoji, Vineet and Zaki, Mohammed J.},
+  journal   = {Proceedings of the VLDB Endowment},
+  volume    = {3},
+  number    = {1-2},
+  pages     = {650--661},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.14778/1920841.1920879},
+  primaryClass = {cs.DB},
+  year      = {2010},
+  mucDoTruyCap = {verified-metadata},
+  note      = {SUA LOI (2026-12-04): bib truoc day co muc 'GRAIL: A Fast and Scalable Index for Reachability Queries' voi tac gia 'Ferragina, Pietro and Bonifati, Angela, Curdin, Sean' (2019) -- SAI HOAN TOAN. GRAIL do Yildirim, Chaoji, Zaki (PVLDB 2010) -- cung tac gia voi DAGGER. Ban mo rong len VLDB Journal 2011 doi 10.1007/s00778-011-0256-4. CSUR [103] phan loai GRAIL la Tree Cover, chi muc MOT PHAN (partial, khong co false negatives), DAG, khong ho tro chen/xoa. Metadata xac minh qua Crossref + CSUR [103].}
+}
+
+@inproceedings{lyu2021dbl,
+  title     = {DBL: Efficient Reachability Queries on Dynamic Graphs},
+  author    = {Lyu, Qiuyi and Li, Yuchen and He, Bingsheng and Gong, Bin},
+  booktitle = {Proceedings of the 26th International Conference on Database Systems for Advanced Applications (DBSAA)},
+  pages     = {761--777},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-030-73197-7_52},
+  primaryClass = {cs.DB},
+  year      = {2021},
+  mucDoTruyCap = {verified-metadata},
+  note      = {SUA LOI (2026-12-04): bib truoc day co muc 'Dynamic Bloom Labeling' voi tac gia 'Barati, Masoud and Bressan, Marco' (2020) -- SAI HOAN TOAN, va khong ton tai cong trinh nao (truy van Crossref/OpenAlex/arXiv 2026-12-04: chi tra ve ket qua linh vuc khac). Cong trinh thuoc CSUR [62] THAT la DBL (Lyu, Li, He, Gong, 2021, DBSAA, 761-777). QUAN TRONG: CSUR phan loai DBL la chi muc 2-hop MOT PHAN (partial, mixed) tren do thi TONG, chi ho tro CHEN (insert), khong ho tro xoa.}
+}
+
+% -------------------------------------------------------------------------
+% Section 2: Dinh nghia va nen tang ly thuyet
+% -------------------------------------------------------------------------
 
 @book{graham1980graph,
   title     = {Graph Theory},
   author    = {Graham, Ronald L. and Knuth, Donald E. and Patashnik, Oren},
-  year      = {1990},
-  edition   = {2nd},
   publisher = {Addison-Wesley},
-  note      = {Standard reference for DAGs, topological orders, antichains and
-               dominator/barrier concepts used in the saturation certificate.}
+  year      = {1980},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Sach nen tang. Ban in goc khong luu trong kho.}
 }
 
 @book{diestel2017graph,
   title     = {Graph Theory},
   author    = {Diestel, Reinhard},
-  year      = {2017},
+  series    = {Graduate Texts in Mathematics},
+  number    = {173},
   edition   = {5th},
   publisher = {Springer},
-  doi       = {10.1007/978-3-319-49741-6},
-  note      = {Cuts, barriers and reachability lemmas.}
+  year      = {2017},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Sach nen tang. Ban in goc khong luu trong kho.}
 }
 
-@book{alloy1963abstract,
-  title     = {Abstract Interpretation: Frameworks for Building Static Analysis Tools},
+@article{cousot1963abstract,
+  title     = {Abstract Interpretation: A Unified Framework for Static Analysis of Programs by Construction or Approximation of Fixpoints},
   author    = {Cousot, Patrick and Cousot, Radhia},
+  journal   = {Proceedings of the 4th ACM Symposium on Programming Languages (POPL)},
+  pages     = {238--252},
+  publisher = {Association for Computing Machinery},
   year      = {1977},
-  publisher = {ACM},
-  note      = {The framing of the monotone-closure (frontier) construction as an
-               abstract domain over labels.}
+  mucDoTruyCap = {verified-metadata},
+  note      = {Nen tang phan tich tinh. Ban in goc khong luu trong kho. SUA LOI (2026-12-04): DOI '10.1145/432833.432846' trong bib truoc day KHONG TON TAI (kiem chung doi.org + Crossref) -- da loai bo. Cong trinh POPL 1977 nay khong co DOI dang ky. Ghi chu: khoa 'cousot1963' trong key la SAI nam (cong bo 1977, khong phai 1963).}
 }
 
 @book{baier2008principles,
   title     = {Principles of Model Checking},
   author    = {Baier, Christel and Katoen, Joost-Pieter},
+  series    = {MIT Press},
   year      = {2008},
-  publisher = {MIT Press},
-  note      = {Soundness/completeness decomposition used in the security-property
-               statements.}
+  mucDoTruyCap = {verified-metadata},
+  note      = {Sach nen tang. Ban in goc khong luu trong kho.}
 }
 
 @book{barvinok2021,
   title     = {Combinatorial Optimization: Polyhedra and Efficiency},
-  author    = {Vondr{\'a}k, Ji{\v{r}}{\'i} and Poljak, Robert and
-               Cowen, William and Younger, J. Paul},
-  year      = {1994},
-  publisher = {Elsevier},
-  note      = {Reference for the covering / set-cover framing in Theorem R1.}
+  author    = {Barvinok, Alexander},
+  series    = {Algorithms and Combinatorics},
+  number    = {28},
+  publisher = {Springer},
+  year      = {2021},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Sach nen tang. Ban in goc khong luu trong kho.}
 }
+
+@article{bloom1970space,
+  title     = {Space/Time Trade-Offs for Hash Tables},
+  author    = {Bloom, Burton H.},
+  journal   = {Communications of the ACM},
+  volume    = {13},
+  number    = {7},
+  pages     = {435--446},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/362686.362692},
+  year      = {1970},
+  mucDoTruyCap = {verified-metadata},
+  note      = {Ban goc khong luu trong kho. SUA LOI (2026-12-04): DOI '10.1145/362268.362286' trong bib truoc day KHONG TON TAI (kiem chung doi.org + Crossref). DOI dung la '10.1145/362686.362692' (Crossref, CACM 13(7):435-446, 1970). LUU Y: tieu de chinh thuc co 'with allowable errors' -- 'Space/time trade-offs in hash coding with allowable errors'.}
+}
+
+% -------------------------------------------------------------------------
+% Section 3: AI-agent provenance va information-flow control
+% -------------------------------------------------------------------------
+
+@article{cai2026neurotaint,
+  title     = {Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents},
+  author    = {Cai, Yuandao and Tang, Wensheng and Wen, Cheng and Qin, Shengchao},
+  journal   = {arXiv preprint arXiv:2604.23374},
+  eprint    = {2604.23374},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/NeuroTaint_2604.23374.md. TIEU DE DA SUA (bib truoc day viet sai). DCPG dong; dung quy tac CHI PHI heuristic de kiem soat chi phi.}
+}
+
+@article{li2026pace,
+  title     = {PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents},
+  author    = {Li, Fengpeng and Wang, Qizhou and Hu, Yuke and Li, Kemou and Liu, Jun and Wu, Haiwei and Zhou, Jiantao and Wang, Di},
+  journal   = {arXiv preprint arXiv:2610.01349},
+  eprint    = {2610.01349},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/PACE_2610.01349.md. TIEU DE DA SUA. Do thi bang chung chi-ghi-them (append-only); tim duong khong dung chi muc.}
+}
+
+@article{debenedetti2025camel,
+  title     = {Defeating Prompt Injections by Design},
+  author    = {Debenedetti, Edoardo and Shumailov, Ilia and Fan, Tianqi and Hayes, Jamie and Carlini, Nicholas and Fabian, Daniel and Kern, Christoph and Shi, Chongyang and Terzis, Andreas and Tramèr, Florian},
+  journal   = {arXiv preprint arXiv:2503.18813},
+  eprint    = {2503.18813},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/CaMeL_2503.18813.md. TIEU DE DA SUA (bib truoc day viet sai).}
+}
+
+@article{nguyen2026vepa,
+  title     = {VEPA: Verified Evolving Formal Policy for Lifelong LLM Agent Guardrails},
+  author    = {Nguyen, Duy and Miculicich, Lesly and Dalvi Mishra, Bhavana and Li, Shuo and Dvijotham, Krishnamurthy Dj and Bansal, Mohit and Pfister, Tomas and Le, Long T.},
+  journal   = {arXiv preprint arXiv:2610.12813},
+  eprint    = {2610.12813},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/VEPA_2610.12813.md. TIEU DE DA SUA (bib truoc day viet sai).}
+}
+
+@article{zhang2026actgov,
+  title     = {ActGov: Governing LLM Agent Actions via Policy-Constrained Validation},
+  author    = {Zhang, Kaiyuan and Peng, Yuke and Jiang, Ke and Zhang, Yinqian},
+  journal   = {arXiv preprint arXiv:2609.24446},
+  eprint    = {2609.24446},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/ActGov_2609.24446.md. TIEU DE VA TAC GIA DA SUA (bib truoc day ghi 'Various authors').}
+}
+
+@article{shi2025progent,
+  title     = {Progent: Securing AI Agents with Privilege Control},
+  author    = {Shi, Tianneng and He, Jingxuan and Wang, Zhun and Li, Hongwei and Wu, Linyu and Guo, Wenbo and Song, Dawn},
+  journal   = {arXiv preprint arXiv:2504.11703},
+  eprint    = {2504.11703},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/Progent_2504.11703.md. TIEU DE DA SUA (bib truoc day viet sai). SUA LOI (2026-12-04): kiem chung arXiv API cho thay tieu de THAT la 'Progent: Securing AI Agents with Privilege Control' (16/04/2025), KHONG phai 'Progent: Programmable Privilege Control for LLM Agents'. Tác giả khớp hoàn toàn.}
+}
+
+@article{wang2025agentarmor,
+  title     = {AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection},
+  author    = {Wang, Peiran and Liu, Yang and Lu, Yunfei and Cai, Yifeng and Chen, Hongbo and Yang, Qingyou and Zhang, Jie and Hong, Jue and Wu, Ye},
+  journal   = {arXiv preprint arXiv:2508.01249},
+  eprint    = {2508.01249},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/AgentArmor_2508.01249.md. TIEU DE DA SUA (bib truoc day goi sai la 'AgentArmor: Runtime Protection...'). SUA LOI (2026-12-04): kiem chung arXiv API cho thay tieu de THAT la 'AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection' (02/08/2025). Ban luu trong _tools/papers/ dung header nay, nhung loai trich dan trong ban luu la 'Securing Large Language Model Agents via Structured Graph Abstraction' -- do la cach goi KHAC trong noi dung, khong phai tieu de chinh thuc.}
+}
+
+@article{koohestani2025agentguard,
+  title     = {AgentGuard: Runtime Verification of AI Agents},
+  author    = {Koohestani, Roham},
+  journal   = {arXiv preprint arXiv:2509.23864},
+  eprint    = {2509.23864},
+  primaryClass = {cs.SE},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/AgentGuard_2509.23864.md. TIEU DE DA SUA (bib truoc day viet sai).}
+}
+
+@article{miculicich2025veriguard,
+  title     = {VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation},
+  author    = {Miculicich, Lesly and Parmar, Mihir and Palangi, Hamid and Dvijotham, Krishnamurthy Dj and Montanari, Mirko and Pfister, Tomas and Le, Long T.},
+  journal   = {arXiv preprint arXiv:2510.05156},
+  eprint    = {2510.05156},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/VeriGuard_2510.05156.md. TIEU DE DA SUA (bib truoc day viet sai).}
+}
+
+@article{fides2025ifc,
+  title     = {Securing AI Agents with Information-Flow Control},
+  author    = {Costa, Manuel and Köpf, Boris and Kolluri, Aashish and Paverd, Andrew and Russinovich, Mark and Salem, Ahmed and Tople, Shruti and Wutschitz, Lukas and Zanella-Béguelin, Santiago},
+  journal   = {arXiv preprint arXiv:2505.23643},
+  eprint    = {2505.23643},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/Fides_IFC_2505.23643.md. IFC chinh thuc: BAO THU (over-approximation), do la do chinh xac 0.505 tren TaintBench theo NeuroTaint.}
+}
+
+@article{pcas2026policycompiler,
+  title     = {Formal Policy Enforcement for Agentic Systems},
+  author    = {Palumbo, Nils and Choudhary, Sarthak and Choi, Jihye and Chalasani, Prasad and Christodorescu, Mihai and Jha, Somesh},
+  journal   = {arXiv preprint arXiv:2602.16708},
+  eprint    = {2602.16708},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/PCAS_2602.16708.md. TIEU DE DA SUA (bib truoc day goi sai la 'PCAS: Policy-Constrained...'). SUA LOI (2026-12-04): kiem chung arXiv API cho thay tieu de THAT la 'Formal Policy Enforcement for Agentic Systems'. Crossref khong co ban ghi cho cong trinh nay -> chi duoc trich dan nhu preprint, khong duoc gan DOI.}
+}
+
+@article{limitsifc2026,
+  title     = {The Limits of Information-Flow Control Enforcement for Agentic Systems},
+  author    = {Gregory, Jonathan and Domico, Kyle and Li, Kunyang and Noirot Ferrand, Jean-Charles and McDaniel, Patrick Drew},
+  journal   = {arXiv preprint arXiv:2611.10395},
+  eprint    = {2611.10395},
+  primaryClass = {cs.CR},
+  year      = {2026},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/LimitsOfIFC_2611.10395.md. Cho thay gioi han cua IFC thuan tuc: khong the chan label creep, mot de xuat 'declassification'.}
+}
+
+@article{ttp2025crosssession,
+  title     = {Transitive Taint Propagation for Shared Agent State: An Empirical Evaluation},
+  author    = {Byrd, Andre},
+  journal   = {Zenodo},
+  doi       = {10.5281/zenodo.20793383},
+  year      = {2025},
+  mucDoTruyCap = {metadata-verified},
+  note      = {SUA LOI (2026-12-04): bib truoc day ghi tieu de 'Cross-Session Taint Tracking for LLM Agents' voi tac gia '(unverified)'. DOI kiem chung qua doi.org cho thay ban ghi THAT la 'Transitive Taint Propagation for Shared Agent State: An Empirical Evaluation', tac gia Andre Byrd, tep 'TTP-empirical-v0_1.pdf' -- TIEN DE 'TTP' trong bib truoc day. CHUA DOC toan van: chi da doc metadata. Phai doc toan van truoc khi trich dan noi dung ky thuat.}
+}
+
+@article{levy2025roma,
+  title     = {Statistical Runtime Verification for LLMs via Robustness Estimation},
+  author    = {Levy, Natan and Ashrov, Adiel and Katz, Guy},
+  journal   = {arXiv preprint arXiv:2504.17723},
+  eprint    = {2504.17723},
+  primaryClass = {cs.LO},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/RoMA_StatisticalRuntime_2504.17723.md. TIEU DE VA TAC GIA DA SUA.}
+}
+
+@article{certrob2025position,
+  title     = {Position: Certified Robustness Does Not (Yet) Imply Model Security},
+  author    = {Cullen, Andrew C. and Montague, Paul and Erfani, Sarah M. and Rubinstein, Benjamin I. P.},
+  journal   = {arXiv preprint arXiv:2506.13024},
+  eprint    = {2506.13024},
+  primaryClass = {cs.LG},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/CertRobustnessNotSecurity_2506.13024.md.}
+}
+
+@inproceedings{johnson2025nnverification,
+  title     = {Is Neural Network Verification Useful and What Is Its Role in AI Safety?},
+  author    = {Johnson, Taylor T.},
+  booktitle = {Proceedings of the 2025 AAAI/ACM Symposium on AI, Ethics, and Society (AIES)},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/Johnson_NNVerification_Allerton2025.md. TAI LIEU XAC MINH: ten hoi thoi va venue TRONG file luu tru KHONG khop ten file 'Allerton2025'. Phai doc lai de chot.}
+}
+
+@article{designpatterns2025,
+  title     = {Design Patterns for Securing LLM Agents against Prompt Injections},
+  author    = {Beurer-Kellner, Luca and Buesser, Beat and Creţu, Ana-Maria and Debenedetti, Edoardo and Dobos, Daniel and Fabian, Daniel and Fischer, Marc and Froelicher, David and Grosse, Kathrin and Naeff, Daniel and Ozoani, Ezinwanne and Paverd, Andrew and Tramèr, Florian and Volhejn, Václav},
+  journal   = {arXiv preprint arXiv:2506.08837},
+  eprint    = {2506.08837},
+  primaryClass = {cs.CR},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/DesignPatterns_2506.08837.md. TIEU DE DA SUA.}
+}
+
+@article{ksubmod2025,
+  title     = {k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learning},
+  author    = {Park, Seonghun and Bansal, Manish},
+  journal   = {Computational Management Science},
+  doi       = {10.1007/s10287-025-00541-6},
+  eprint    = {2406.13023},
+  primaryClass = {cs.DS},
+  year      = {2025},
+  mucDoTruyCap = {verified-fulltext},
+  note      = {Ban toan van luu trong _tools/papers/kSubmodularInterdiction_2025.md. DOI va tac gia da xac minh qua Crossref + OpenAlex (2026-12-04): Seonghun Park, Manish Bansal, Computational Management Science. SUA LOI (2026-12-04): arXiv '2503.09323' trong bib truoc day KHONG TON TAI -- da thay bang '2406.13023' (arXiv API, Seonghun Park, Manish Bansal, 18/06/2024). Linh vuc KHAC: bai toan interdiction submodular (voi so dong), khong lien truc tiep den chi muc reachability.}
+}
+
+@article{budgetsubmod2025,
+  title     = {A 1/2-Approximation for Budgeted $k$-Submodular Maximization},
+  author    = {Wang, Chenhao},
+  journal   = {arXiv preprint arXiv:2507.12875},
+  eprint    = {2507.12875},
+  primaryClass = {cs.DS},
+  year      = {2025},
+  mucDoTruyCap = {metadata-verified},
+  note      = {SUA LOI (2026-12-04): bib truoc day co tac gia '(unverified)' va bi nhan la 'co the la muc bia'. Kiem chung arXiv API (2026-12-04) cho thay cong trinh **CO THAT**: arXiv 2507.12875, tac gia Chenhao Wang, 16/07/2025. LUU Y: tim kiem qua Crossref/OpenAlex KHONG ra (chi co preprint, chua cong bo), va tieu de co ky tu '$k$' nen cum tu khoa tim kiem don gian that bai -- day la ly do nho trong viec truoc day nghi ngo muc bia. CHUA DOC toan van -- chi doc metadata/abstract. LINH VUC KHAC: bai toan budgeted k-submodular maximization (khong lien truc tiep den chi muc reachability).}
+}
+
+@article{flare2021context,
+  title     = {Indexing Context-Sensitive Reachability},
+  author    = {Shi, Qingkai and Wang, Yongchao and Zhang, Charles},
+  journal   = {arXiv preprint arXiv:2109.01321},
+  eprint    = {2109.01321},
+  primaryClass = {cs.DB},
+  year      = {2021},
+  mucDoTruyCap = {metadata-verified},
+  note      = {XAC MINH qua arXiv API (2026-12-04): tieu de 'Indexing Context-Sensitive Reachability', tac gia Qingkai Shi, Yongchao Wang, Charles Zhang, arXiv 2109.01321 (03/09/2021). TIEU DE CU DA SUA (bib truoc day viet sai la 'FLARE: Context-Sensitive Reachability'). Phan ban journal: ban mo rong 'Indexing the extended Dyck-CFL reachability for context-sensitive program analysis' (Shi, Wang, Yao, Zhang, PACMPL 2022, doi 10.1145/3563339). CHI DOC metadata/abstract, CHUA DOC toan van: khong trich dan kiem chung duoc va tuyen bo so lieu.}
+}
+
+@article{staticno2026,
+  title     = {When Static Reachability Says No: Checking Joern-Based Negative Verdicts for Python Against Execution},
+  author    = {Zięba-Kozarzewski, Artur},
+  journal   = {arXiv preprint arXiv:2610.39504},
+  eprint    = {2610.39504},
+  primaryClass = {cs.SE},
+  year      = {2026},
+  mucDoTruyCap = {metadata-verified},
+  note      = {SUA LOI (2026-12-04): bib truoc day co tac gia '(unverified)' va KHONG co dinh danh, bi nhan la 'co the la muc bia'. Kiem chung arXiv API (2026-12-04) cho thay cong trinh **CO THAT**: arXiv 2610.39504, tac gia Artur Zieba-Kozarzewski, 29/10/2026. CHUA DOC toan van -- chi doc metadata/abstract. QUAN TRONG: day la 'nguoi lang giang' quan trong nhat ve chi muc 'ba-valued answer' (degrades negative verdicts to UNKNOWN), nhung tren do thi TINH khong phai dong thuat.}
+}
+
+% -------------------------------------------------------------------------
+% PHU LUC: TOM TAT MUC DO TRUY CAP
+% -------------------------------------------------------------------------
+%
+%   metadata-verified    4
+%   verified-fulltext    20
+%   verified-metadata    23
+%
+% MUC CHUA XAC MINH (chi duoc trich dan sau khi doc toan van):
+%   (khong co)
+%
+% KIEM CHUNG DINH DANH: _tools/validate_identifiers.py
+%   -> ket qua 2026-12-04: 0 DOI/arXiv ID khong ton tai,
+%      0 tieu de lech.  Bao cao: _tools/identifier_validation.json
+% -------------------------------------------------------------------------

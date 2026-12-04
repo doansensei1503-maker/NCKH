@@ -1,0 +1,774 @@
+{
+  "generated": "2026-12-04",
+  "total": 67,
+  "ok": 52,
+  "documented_fabrications": 5,
+  "live_problems": 10,
+  "results": [
+    {
+      "identifier": "10.1007/978-3-030-39357-3_29",
+      "status": "OK_DOCUMENTED",
+      "detail": "ghi chu sua loi: da bi loai bo",
+      "files": [
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1007/978-3-030-73197-7_52",
+      "status": "OK",
+      "detail": "\"DBL: Efficient Reachability Queries on Dynamic Graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1007/978-981-96-4506-0_11",
+      "status": "OK",
+      "detail": "\"Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1007/s00453-022-01071-2",
+      "status": "OK",
+      "detail": "\"Practical Budgeted Submodular Maximization\"",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1007/s00778-011-0256-4",
+      "status": "OK",
+      "detail": "\"GRAIL: a scalable index for reachability queries in very large graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib"
+      ]
+    },
+    {
+      "identifier": "10.1007/s10287-025-00541-6",
+      "status": "OK",
+      "detail": "\"k-submodular interdiction problems under distributional risk-receptiveness and robustness: application to machine learn",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1007/s11280-026-01440-9",
+      "status": "OK",
+      "detail": "\"Graph reachability queries: A unified multi-metric framework with dynamic evaluation and practical guidelines\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md"
+      ]
+    },
+    {
+      "identifier": "10.1109/ICDE55515.2023.00013",
+      "status": "OK",
+      "detail": "\"A Reachability Index for Recursive Label-Concatenated Graph Queries\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib"
+      ]
+    },
+    {
+      "identifier": "10.1109/ICDE60146.2024.00251",
+      "status": "OK",
+      "detail": "\"Label Constrained Reachability Queries on Time Dependent Graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib"
+      ]
+    },
+    {
+      "identifier": "10.1109/icde55515.2023.00013",
+      "status": "OK",
+      "detail": "\"A Reachability Index for Recursive Label-Concatenated Graph Queries\"",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1109/icde60146.2024.00251",
+      "status": "OK",
+      "detail": "\"Label Constrained Reachability Queries on Time Dependent Graphs\"",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3035918.3035955",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Landmark Indexing for Evaluation of Label-Constrained Reachability Queries\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3093983.3094043",
+      "status": "OK_DOCUMENTED",
+      "detail": "ghi chu sua loi: da bi loai bo",
+      "files": [
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3451159",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3459637.3481978",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"DLQ\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3498702",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Subcubic certificates for CFL reachability\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3556540",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"O\\u2019Reach: Even Faster Reachability in Large Graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3563339",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Indexing the extended Dyck-CFL reachability for context-sensitive program analysis\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib"
+      ]
+    },
+    {
+      "identifier": "10.1145/362268.362286",
+      "status": "OK_DOCUMENTED",
+      "detail": "ghi chu sua loi: da bi loai bo",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/362686.362692",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Space\\/time trade-offs in hash coding with allowable errors\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/3776737",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Indexing Techniques for Graph Reachability Queries\"",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "10.1145/432833.432846",
+      "status": "OK_DOCUMENTED",
+      "detail": "ghi chu sua loi: da bi loai bo",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.14778/1920841.1920879",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"GRAIL\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.14778/3380750.3380753",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Answering billion-scale label-constrained reachability queries within microsecond\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.14778/3529337.3529348",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"DLCR\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\01_TECHNICAL_AUDIT.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.14778/3675034.3675049",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"I\\/O Efficient Label-Constrained Reachability Queries in Large Graphs\"",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.2139/ssrn.7598138",
+      "status": "OK",
+      "detail": "(doi.org loi mang, Crossref OK) \"Budgeted Adaptive Submodular Maximization\"",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.4230/LIPIcs.SEA.2025.9",
+      "status": "OK",
+      "detail": "Incremental Reachability Index",
+      "files": [
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.4230/lipics.sea.2025.9",
+      "status": "OK",
+      "detail": "Incremental Reachability Index",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "10.48550/arXiv.2311.03542",
+      "status": "OK",
+      "detail": "Indexing Techniques for Graph Reachability Queries",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib"
+      ]
+    },
+    {
+      "identifier": "10.5281/zenodo.20793383",
+      "status": "OK",
+      "detail": "Transitive Taint Propagation for Shared Agent State: An Empirical Evaluation",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "04_MATHEMATICAL_MODEL\\COUNTEREXAMPLES.md",
+        "04_MATHEMATICAL_MODEL\\DEFINITIONS.md",
+        "04_MATHEMATICAL_MODEL\\THEOREM_CANDIDATES.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "09_PEER_REVIEW\\REVIEWER_3_AI_SECURITY.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1203.2886",
+      "status": "OK",
+      "detail": "BitPath -- Label Order Constrained Reachability Queries over Large Graphs | Medha Atre",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1211.3375",
+      "status": "OK",
+      "detail": "High-Performance Reachability Query Processing under Index Size Restrictions | Stephan Seufert",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1211.33761",
+      "status": "OK_DOCUMENTED",
+      "detail": "ghi chu sua loi: da bi loai bo",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1301.0977",
+      "status": "OK",
+      "detail": "DAGGER: A Scalable Index for Reachability Queries in Large Dynamic Graphs | Hilmi Yildirim",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1407.8373",
+      "status": "OK",
+      "detail": "Optimal Hub Labeling is NP-complete | Mathias Weller",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:1811.11561",
+      "status": "OK",
+      "detail": "Approximate Evaluation of Label-Constrained Reachability Queries | Stefania Dumbrava",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2109.00498",
+      "status": "OK",
+      "detail": "The Second International Verification of Neural Networks Competition (VNN-COMP 2021): Summary and Results | Stanley Bak",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2109.01321",
+      "status": "OK",
+      "detail": "Indexing Context-Sensitive Reachability | Qingkai Shi",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\NOVELTY_REPORT.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "08_LEARNING_ROADMAP\\WEEKLY_TASKS.csv",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2109.02833",
+      "status": "OK",
+      "detail": "Photonic toroidal vortex | Chenhao Wan",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2203.08606",
+      "status": "OK",
+      "detail": "A Reachability Index for Recursive Label-Concatenated Graph Queries | Chao Zhang",
+      "files": [
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2302.12173",
+      "status": "OK",
+      "detail": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection | Kai Greshake",
+      "files": [
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2311.03542",
+      "status": "OK",
+      "detail": "Indexing Techniques for Graph Reachability Queries | Chao Zhang",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2403.10144",
+      "status": "OK",
+      "detail": "NLP Verification: Towards a General Methodology for Certifying Robustness | Marco Casadio",
+      "files": [
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2406.13023",
+      "status": "OK",
+      "detail": "$k$-Submodular Interdiction Problems under Distributional Risk-Receptiveness and Robustness: Application to Machine Learning | Seonghun Park",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2411.05553",
+      "status": "OK",
+      "detail": "Separating Coverage and Submodular: Maximization Subject to a Cardinality Constraint | Yuval Filmus",
+      "files": [
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2503.09323",
+      "status": "OK",
+      "detail": "Three non-zero solutions of a Neumann eigenvalue problems involving the fractional p-Laplacian | Somnath Gandal",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2503.18813",
+      "status": "OK",
+      "detail": "Defeating Prompt Injections by Design | Edoardo Debenedetti",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2504.11703",
+      "status": "OK",
+      "detail": "Progent: Securing AI Agents with Privilege Control | Tianneng Shi",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2504.17723",
+      "status": "OK",
+      "detail": "Statistical Runtime Verification for LLMs via Robustness Estimation | Natan Levy",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2505.23643",
+      "status": "OK",
+      "detail": "Securing AI Agents with Information-Flow Control | Manuel Costa",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "03_TOPIC_SELECTION\\FINAL_TOPIC.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2506.08837",
+      "status": "OK",
+      "detail": "Design Patterns for Securing LLM Agents against Prompt Injections | Luca Beurer-Kellner",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2506.13024",
+      "status": "OK",
+      "detail": "Position: Certified Robustness Does Not (Yet) Imply Model Security | Andrew C. Cullen",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2507.12875",
+      "status": "OK",
+      "detail": "A 1/2-Approximation for Budgeted $k$-Submodular Maximization | Chenhao Wang",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2508.01249",
+      "status": "OK",
+      "detail": "AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection | Peiran Wang",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2509.23864",
+      "status": "OK",
+      "detail": "AgentGuard: Runtime Verification of AI Agents | Roham Koohestani",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2510.05156",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2511.01025",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2602.16708",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2602.23401",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2604.23374",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "03_TOPIC_SELECTION\\FINAL_TOPIC.md",
+        "04_MATHEMATICAL_MODEL\\COUNTEREXAMPLES.md",
+        "04_MATHEMATICAL_MODEL\\DEFINITIONS.md",
+        "04_MATHEMATICAL_MODEL\\PROBLEM_FORMULATION.md",
+        "04_MATHEMATICAL_MODEL\\THEOREM_CANDIDATES.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "06_EXPERIMENTS\\BASELINE_PLAN.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "09_PEER_REVIEW\\REVIEWER_3_AI_SECURITY.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2609.24446",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2610.01349",
+      "status": "OK",
+      "detail": "PACE: Provenance-Aware Capability Enforcement for Tool-Using LLM Agents | Fengpeng Li",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "03_TOPIC_SELECTION\\FINAL_TOPIC.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "04_MATHEMATICAL_MODEL\\DEFINITIONS.md",
+        "04_MATHEMATICAL_MODEL\\PROBLEM_FORMULATION.md",
+        "04_MATHEMATICAL_MODEL\\THEOREM_CANDIDATES.md",
+        "05_ALGORITHM\\BASELINE_ALGORITHMS.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "09_PEER_REVIEW\\REVIEWER_3_AI_SECURITY.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2610.12813",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "03_TOPIC_SELECTION\\RESEARCH_CANDIDATES.md",
+        "03_TOPIC_SELECTION\\SCORING_MATRIX.csv",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2610.13473",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2610.39504",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "08_LEARNING_ROADMAP\\WEEKLY_TASKS.csv",
+        "RESEARCH_PROGRESS.md"
+      ]
+    },
+    {
+      "identifier": "arXiv:2611.10395",
+      "status": "LOI_MANG",
+      "detail": "__HTTP_429__",
+      "files": [
+        "00_EXECUTIVE_SUMMARY\\FINAL_RESEARCH_DECISION.md",
+        "01_LITERATURE_REVIEW\\DEEP_PAPER_ANALYSIS.md",
+        "01_LITERATURE_REVIEW\\LITERATURE_MATRIX.csv",
+        "01_LITERATURE_REVIEW\\REFERENCES.bib",
+        "01_LITERATURE_REVIEW\\SEARCH_LOG.md",
+        "01_LITERATURE_REVIEW\\VERIFIED_PAPERS.md",
+        "02_NOVELTY_ANALYSIS\\OPEN_RESEARCH_PROBLEMS.md",
+        "04_MATHEMATICAL_MODEL\\COUNTEREXAMPLES.md",
+        "04_MATHEMATICAL_MODEL\\DEFINITIONS.md",
+        "08_LEARNING_ROADMAP\\AI_SECURITY_ROADMAP.md",
+        "08_LEARNING_ROADMAP\\LEARNING_RESOURCES.md",
+        "09_PEER_REVIEW\\REVIEWER_3_AI_SECURITY.md",
+        "INDEPENDENT_RESEARCH_AUDIT\\07_NOVELTY_AND_LITERATURE_AUDIT.md"
+      ]
+    }
+  ]
+}

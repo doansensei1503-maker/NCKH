@@ -179,6 +179,10 @@ compile_commands.json
 # ---------------------------------------------------------------------------
 # Raw API responses and cached search results are large and reproducible.
 AI_SECURITY_RESEARCH_2027/_tools/raw/
+# Raw search-API response caches (>1 MB) -- reproducible via lit_search.py.
+AI_SECURITY_RESEARCH_2027/_tools/lit_search_results.json
+AI_SECURITY_RESEARCH_2027/_tools/lit_test.json
+AI_SECURITY_RESEARCH_2027/_tools/pool.json
 # Local scratch and audit working notes.
 AI_SECURITY_RESEARCH_2027/**/_scratch_*.md
 *.log

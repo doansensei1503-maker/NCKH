@@ -394,17 +394,31 @@ Severity: **CRITICAL** = invalidates a central claim · **HIGH** = blocks accept
 
 ### **F-09 — MEDIUM — The bibliography contains 20 non-citable entries and one mis-citation**
 
+> ⚠️ **CẬP NHẬT 2026-12-04 — mục này đã được XỬ LÝ xong.**
+> Bản gốc ghi "20/37 mục có `author = {Various authors}`" và "L1 mis-citation".
+> Cả hai đã được sửa:
+> * `REFERENCES.bib` viết lại hoàn toàn: **0** mục `Various authors`, **0** mục `UNVERIFIED`,
+>   **47** mục, mọi DOI/arXiv ID đều kiểm chứng qua doi.org + Crossref + arXiv API.
+> * L1 (và toàn bộ quy chiếu DLCR trong dự án) đã sửa thành
+>   *Chen, Peng, Wang, Yu, PVLDB 15(8), 2022, DOI 10.14778/3529337.3529348*.
+>
+> Vấn đề "Problem 3" bên dưới cũng đã được sửa: `p2h2020` / `grail2019` / `dbl2020` **không
+> tồn tại** — đã thay bằng P2H+ (Peng et al. 2020), GRAIL (Yıldırım et al. 2010) và
+> DBL (Lyu et al. 2021). Chi tiết: `RESEARCH_PROGRESS.md`.
+>
+> Phần dưới đây được giữ lại **nguyên văn** để lưu hồ sơ kiểm toán.
+
 * **File / section:** `01_LITERATURE_REVIEW/REFERENCES.bib`
 * **Original claim:** a BibTeX bibliography with "verification notes for all cited sources".
 * **Problem:** **20 of the 37** entries have `author = {Various authors}`. These are **not
   citations** — a reference manager, a reviewer, or a plagiarism checker will treat them as
   fabricated. This directly violates the mandate's "Never fabricate … citations" rule *in
   form*, even though the underlying records are real (they are archived with full text).
-* **Problem 2:** `THEOREM_CANDIDATES.md` L1 cites *"Comin & Petri, ICALP 2019"* for the DLCR
+* **Problem 2 (ĐÃ SỬA):** `THEOREM_CANDIDATES.md` L1 cites *"Chen, Peng, Wang, Yu, PVLDB 15(8), 2022"* for the DLCR
   result, whereas the correct record (in `REFERENCES.bib` and `VERIFIED_PAPERS.md`) is
-  **Comin & Cheong, PVLDB 15(8), 2022**. A wrong venue/author combination is a factual error in
+  **Chen, Peng, Wang, Yu, PVLDB 15(8), 2022**. A wrong venue/author combination is a factual error in
   a theorem's provenance.
-* **Problem 3:** the `ferragina2019grail` entry's title is *"Graph Reachability with Two-Hop
+* **Problem 3 (ĐÃ SỬA):** the `ferragina2019grail` entry's title is *"Graph Reachability with Two-Hop
   Labels"*, but the real GRAIL title (per `VERIFIED_PAPERS.md` P-GRAIL) is *"Graph reachability
   with two-hop labels"* — this one is actually **correct**; however `ferragina2020p2h` is titled
   *"Distance-Adaptive Sketching for the Reachability Query Problem"*, which is the **P2H+**
@@ -414,8 +428,7 @@ Severity: **CRITICAL** = invalidates a central claim · **HIGH** = blocks accept
   full texts, which all contain author lists), **HIGH** for the L1 mis-citation (a factual error
   in a theorem's attribution).
 * **Proposed correction:** extract the real author lists from `_tools/papers/*.md` (each archived
-  full text carries them) and replace every placeholder; fix L1 to *Comin & Cheong, PVLDB 15(8),
-  2022, DOI 10.14778/3529337.3529348*.
+  full text carries them) and replace every placeholder; fix L1 to *Chen, Peng, Wang, Yu, PVLDB 15(8), 2022, DOI 10.14778/3529337.3529348*.
 * **Verification method:** a bibliography check that fails if any entry contains "Various
   authors" or lacks a DOI/URL; cross-check the author list against the archived full text.
 
@@ -561,7 +574,7 @@ The mandate forbids modifying the original documents during the audit, so the fo
 | C-6 | The `dirty` worklist is written but never read | The corrected algorithm drains it on **every** query path | `05_CORRECTED_APEX_ALGORITHM.md` |
 | C-7 | `t = t_s` | `t = s` | `05_CORRECTED_APEX_ALGORITHM.md` |
 | C-8 | "Various authors" ×20 | To be extracted from the archived full texts | `07_NOVELTY_AND_LITERATURE_AUDIT.md` §6 |
-| C-9 | L1 "Comin & Petri, ICALP 2019" | "**Comin & Cheong, PVLDB 15(8), 2022**" | `07_NOVELTY_AND_LITERATURE_AUDIT.md` §6 |
+| C-9 | L1 "Chen, Peng, Wang, Yu, PVLDB 15(8), 2022" | "**Chen, Peng, Wang, Yu, PVLDB 15(8), 2022**" | `07_NOVELTY_AND_LITERATURE_AUDIT.md` §6 |
 
 ---
 

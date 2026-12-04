@@ -21,7 +21,7 @@ is the *fraction* of queries that can be answered without it.
 
 ### 1.2 Limitation of the complete index (DLCR) — space
 
-DLCR (Comin & Petri, ICALP 2019) is exact but stores \(O(|V|\cdot|E|)\) entries. At
+DLCR (Chen, Peng, Wang, Yu, PVLDB 15(8), 2022) is exact but stores \(O(|V|\cdot|E|)\) entries. At
 \(n = 10^5, m = 5\cdot10^5\), that is \(5\cdot10^{10}\) entries — infeasible for an in-process
 runtime monitor on a consumer machine.
 

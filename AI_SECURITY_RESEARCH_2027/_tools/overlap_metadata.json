@@ -1,0 +1,270 @@
+{
+  "DLQ: A System for Label-Constrained Reachability Queries on Dynamic Graphs": {
+    "title": "DLQ: A System for Label-Constrained Reachability Queries on Dynamic Graphs",
+    "authors": [
+      "You Xian Peng",
+      "Wenjie Zhao",
+      "Wenjie Zhang",
+      "Xuemin Lin",
+      "Ying Zhang"
+    ],
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3459637.3481978",
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "type": "conference-paper",
+    "citations": 10,
+    "url": "https://doi.org/10.1145/3459637.3481978",
+    "abstract": "Label-Constraint Reachability query (LCR) which extracts of reachability information from large edge-labeled graphs, has attracted tremendous interest. Various LCR algorithms have been proposed to solve this fundamental query, which has a wide range of applications in social networks, biological networks, economic networks, etc. In this paper, we implement the state-of-the-art P2H+ algorithm as well as functions to analyze the effectiveness. Moreover, our Dynamic LCR Query (DLQ) system also supports dynamic updates with the 2-hop labeling method. In this demonstration, we present the DLQ system for Label-Constrained Reachability Queries that utilize the 2-hop labeling algorithm with dynamic graph maintenance.",
+    "n_candidates": 1
+  },
+  "I/O Efficient Label-Constrained Reachability Queries in Large Graphs": {
+    "title": "I/O Efficient Label-Constrained Reachability Queries in Large Graphs",
+    "authors": [
+      "Long Yuan",
+      "Xia Li",
+      "Zi Chen",
+      "Xuemin Lin",
+      "Xiang Hui Zhao",
+      "Wenjie Zhang"
+    ],
+    "year": 2024,
+    "doi": "https://doi.org/10.14778/3675034.3675049",
+    "venue": "Proceedings of the VLDB Endowment",
+    "type": "article",
+    "citations": 9,
+    "url": "https://doi.org/10.14778/3675034.3675049",
+    "abstract": "Computing the reachability between two vertices in a graph is a fundamental problem in graph data analysis. Most of the existing works assume that the edges in the graph have no labels, but in many real application scenarios, edges naturally come with edge-labels, and label constraints may be placed on the edges appearing on a valid path between two query vertices. Therefore, we study the label-constrained reachability (LCR) queries in this paper, where we are given a source vertex s, a target vertex t, a label set Δ, and the goal is to check whether there exists any path from s to t such that all the labels of edges on the path belong to Δ. A plethora of methods have been proposed in the literature to support the LCR queries. All these methods take the assumption that the graph is resident in the main memory of a machine. Nevertheless, the graphs in many real application scenarios are generally big and may not reside in memory. In these cases, existing methods suffer from serious scalability problem, i.e., result in huge I/O costs. Motivated by this, in this paper, we study the I/O efficient LCR query problem and aim to efficiently answer the LCR queries when the graph cannot fit in the main memory. To achieve this goal, we propose a reduction-based indexing approach. We introduce two elegant graph reduction operators which aims to reduce the size of the graph loaded in memory",
+    "n_candidates": 1
+  },
+  "Label Constrained Reachability Queries on Time Dependent Graphs": {
+    "title": "Label Constrained Reachability Queries on Time Dependent Graphs",
+    "authors": [
+      "Yishu Wang",
+      "Jinlong Chu",
+      "Ye Yuan",
+      "Yu Gu",
+      "Hangxu Ji",
+      "Hao Zhang"
+    ],
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icde60146.2024.00251",
+    "venue": "IEEE International Conference on Data Engineering (ICDE)",
+    "type": "conference-paper",
+    "citations": 3,
+    "url": "https://doi.org/10.1109/icde60146.2024.00251",
+    "abstract": "Label-constrained reachability (LCR) has been ex-tensively studied. However, these studies have neglected two aspects: the label sequence and time-dependent properties. When processing reachability queries, not only label presence but also label sequence and time-dependent properties should be considered. Various real-world scenarios, including vehicular networks, computing networks, and biological networks, require such queries. In this paper, we present a formal definition of time-dependent label-constrained reachability (TDLCR) queries based on LCR. These queries require both label sequence and time-dependent constraints to be considered, thus introducing a higher level of complexity. To address this challenge, we propose two indexing algorithms that are optimized for the label constraint: OneL and TD2H. OneL builds a single-label index for each vertex and provides a baseline for solving the TDLCR problem. TD2H is based on classical 2-hop index with excellent query efficiency, while innovative pruning rules and vertex order strategies are proposed to reduce indexing overhead. To further balance indexing overhead and query efficiency and to optimize the time-dependent constraint, we introduce a BII algorithm. It effectively improves index construction efficiency by building only a local index instead of a global one. Finally, experiments on many real datasets demonstrate that",
+    "n_candidates": 1
+  },
+  "Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs": {
+    "title": "Hybrid Indexing for Label-Constrained Reachability on Temporal Property Graphs",
+    "authors": [
+      "Zhean Chen",
+      "Jianye Yang",
+      "Shiyu Yang"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.1007/978-981-96-4506-0_11",
+    "venue": "Communications in computer and information science",
+    "type": "conference-paper",
+    "citations": 0,
+    "url": "https://doi.org/10.1007/978-981-96-4506-0_11",
+    "abstract": "",
+    "n_candidates": 1
+  },
+  "Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries": {
+    "title": "Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries",
+    "authors": [
+      "Yangjun Chen",
+      "Gagandeep Singh"
+    ],
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3451159",
+    "venue": "ACM Transactions on Database Systems",
+    "type": "article",
+    "citations": 20,
+    "url": "https://doi.org/10.1145/3451159",
+    "abstract": "Given a directed edge labeled graph G, to check whether vertex v is reachable from vertex u under a label set S is to know if there is a path from u to v whose edge labels across the path are a subset of S. Such a query is referred to as a label-constrained reachability (LCR) query. In this article, we present a new approach to store a compressed transitive closure of G in the form of intervals over spanning trees (forests). The basic idea is to associate each vertex v with two sequences of some other vertices: one is used to check reachability from v to any other vertex, by using intervals, while the other is used to check reachability to v from any other vertex. We will show that such sequences are in general much shorter than the number of vertices in G. Extensive experiments have been conducted, which demonstrates that our method is much better than all the previous methods for this problem in all the important aspects, including index construction times, index sizes, and query times.",
+    "n_candidates": 1
+  },
+  "Landmark Indexing for Evaluation of Label-Constrained Reachability Queries": {
+    "title": "Landmark Indexing for Evaluation of Label-Constrained Reachability Queries",
+    "authors": [
+      "Lucien D.J. Valstar",
+      "George Fletcher",
+      "Yuichi Yoshida"
+    ],
+    "year": 2017,
+    "doi": "https://doi.org/10.1145/3035918.3035955",
+    "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+    "type": "conference-paper",
+    "citations": 81,
+    "url": "https://doi.org/10.1145/3035918.3035955",
+    "abstract": "Consider a directed edge-labeled graph, such as a social network or a citation network. A fundamental query on such data is to determine if there is a path in the graph from a given source vertex to a given target vertex, using only edges with labels in a restricted subset of the edge labels in the graph. Such label-constrained reachability (LCR) queries play an important role in graph analytics, for example, as a core fragment of the so-called regular path queries which are supported in practical graph query languages such as the W3C's SPARQL 1.1, Neo4j's Cypher, and Oracle's PGQL. Current solutions for LCR evaluation, however, do not scale to large graphs which are increasingly common in a broad range of application domains. In this paper we present the first practical solution for efficient LCR evaluation, leveraging landmark-based indexes for large graphs. We show through extensive experiments that our indexes are significantly smaller than state-of-the-art LCR indexing techniques, while supporting up to orders of magnitude faster query evaluation times. Our complete C++ codebase is available as open source for further research.",
+    "n_candidates": 2
+  },
+  "Approximate Evaluation of Label-Constrained Reachability Queries": {
+    "title": "Approximate Evaluation of Label-Constrained Reachability Queries",
+    "authors": [
+      "Stefania Dumbrava",
+      "Angela Bonifati",
+      "Amaia Nazabal Ruiz Diaz",
+      "Romain Vuillemot"
+    ],
+    "year": 2018,
+    "doi": "https://doi.org/10.48550/arxiv.1811.11561",
+    "venue": "arXiv",
+    "type": "preprint",
+    "citations": 6,
+    "url": "http://arxiv.org/abs/1811.11561",
+    "abstract": "The current surge of interest in graph-based data models mirrors the usage of increasingly complex reachability queries, as witnessed by recent analytical studies on real-world graph query logs. Despite the maturity of graph DBMS capabilities, complex label-constrained reachability queries, along with their corresponding aggregate versions, remain difficult to evaluate. In this paper, we focus on the approximate evaluation of counting label-constrained reachability queries. We offer a human-explainable solution to graph Approximate Query Processing (AQP). This consists of a summarization algorithm (GRASP), as well as of a custom visualization plug-in, which allows users to explore the obtained summaries. We prove that the problem of node group minimization, associated to the creation of GRASP summaries, is NP-complete. Nonetheless, our GRASP summaries are reasonably small in practice, even for large graph instances, and guarantee approximate graph query answering, paired with controllable error estimates. We experimentally gauge the scalability and efficiency of our GRASP algorithm, and verify the accuracy and error estimation of the graph AQP module. To the best of our knowledge, ours is the first system capable of handling visualization-driven approximate graph analytics for complex label-constrained reachability queries.",
+    "n_candidates": 1
+  },
+  "High-Performance Reachability Query Processing under Index Size Restrictions": {
+    "title": "High-Performance Reachability Query Processing under Index Size Restrictions",
+    "authors": [
+      "Stephan Seufert",
+      "Avishek Anand",
+      "Srikanta Bedathur",
+      "Gerhard Weikum"
+    ],
+    "year": 2012,
+    "doi": "https://doi.org/10.48550/arxiv.1211.3375",
+    "venue": "arXiv",
+    "type": "preprint",
+    "citations": 2,
+    "url": "http://arxiv.org/abs/1211.3375",
+    "abstract": "In this paper, we propose a scalable and highly efficient index structure for the reachability problem over graphs. We build on the well-known node interval labeling scheme where the set of vertices reachable from a particular node is compactly encoded as a collection of node identifier ranges. We impose an explicit bound on the size of the index and flexibly assign approximate reachability ranges to nodes of the graph such that the number of index probes to answer a query is minimized. The resulting tunable index structure generates a better range labeling if the space budget is increased, thus providing a direct control over the trade off between index size and the query processing performance. By using a fast recursive querying method in conjunction with our index structure, we show that in practice, reachability queries can be answered in the order of microseconds on an off-the-shelf computer - even for the case of massive-scale real world graphs. Our claims are supported by an extensive set of experimental results using a multitude of benchmark and real-world web-scale graph datasets.",
+    "n_candidates": 1
+  },
+  "Incremental Reachability Index": {
+    "title": "Incremental Reachability Index",
+    "authors": [
+      "Laurent Bulteau",
+      "Pierre-Yves David",
+      "Florian Horn",
+      "Euxane Tran-Girard"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.4230/lipics.sea.2025.9",
+    "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+    "type": "article",
+    "citations": 1,
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SEA.2025.9",
+    "abstract": "We study the reachability problem in append-only DAGs: given two nodes u and v, is there a path from u to v? While the problem is linear in general, it can be answered faster by using a precomputed index, which gives a compressed representation of the transitive closure of the graph. Index algorithms are evaluated on three dimensions: the query time that the algorithm needs to answer whether there is a path from one node to another, the memory that the index uses per node, and the indexing time that is required to update the index when a node is added to the graph. In this paper, we combine Jagadish’s static index [Jagadish, 1990] with Felsner’s online chain-decomposition algorithm [Stefan Felsner, 1997] to create an incremental index: data associated with a node is immutable, guaranteeing that queries are answered properly even if new nodes are inserted while the query is processed. Its query time is constant, but its index size is heavily dependent on the graph width, and as such is not competitive with recent indexing algorithms (2-hop, tree-chain, ...). We also propose a version of that incremental algorithm with a much lighter index. In the most compressed version, the query time becomes O(log n). However, constant-time queries can be retained depending on the desired time/memory trade-off.",
+    "n_candidates": 2
+  },
+  "DLCR: efficient indexing for label-constrained reachability queries on large dynamic graphs": {
+    "title": "DLCR: efficient indexing for label-constrained reachability queries on large dynamic graphs",
+    "authors": [
+      "Xin Chen",
+      "You Xian Peng",
+      "Sibo Wang",
+      "Jeffrey Xu Yu"
+    ],
+    "year": 2022,
+    "doi": "https://doi.org/10.14778/3529337.3529348",
+    "venue": "Proceedings of the VLDB Endowment",
+    "type": "article",
+    "citations": 38,
+    "url": "https://doi.org/10.14778/3529337.3529348",
+    "abstract": "Many real-world graphs, e.g., social networks, biological networks, knowledge graphs, naturally come with edge-labels, with different labels representing different relationships between nodes. On such edge-labeled graphs, an important query is the label-constrained reachability (LCR) query, where we are given a source s, a target t, a label set ψ, and the goal is to check if there exists any path P from s to t such that labels of edges on P all belong to ψ. Existing indexing schemes for LCR queries still focus on static graphs, despite the fact that many edge-labeled graphs are dynamic in nature. Motivated by the limitations of existing solutions, we present a study on how to effectively maintain the indexing scheme on dynamic graphs. Our proposed approach is based on the state-of-the-art 2-hop index for LCR queries. In this paper, we present efficient algorithms for updating the index structure in response to dynamic edge insertions/deletions and demonstrate the correctness of our update algorithms. Following that, we present that adopting a query-friendly but update-unfriendly indexing scheme results in surprisingly superb query/update efficiency and outperforms those update-friendly ones. We analyze and demonstrate that the query-friendly indexing scheme actually achieves the same time complexity as those of update-friendly ones. Finally, we present the batched update algori",
+    "n_candidates": 1
+  },
+  "A Reachability Index for Recursive Label-Concatenated Graph Queries": {
+    "title": "A Reachability Index for Recursive Label-Concatenated Graph Queries",
+    "authors": [
+      "Chao Zhang",
+      "Angela Bonifati",
+      "Hugo Kapp",
+      "Vlad Haprian",
+      "Jean-Pierre Lozi"
+    ],
+    "year": 2023,
+    "doi": "https://doi.org/10.1109/icde55515.2023.00013",
+    "venue": "IEEE International Conference on Data Engineering (ICDE)",
+    "type": "conference-paper",
+    "citations": 17,
+    "url": "https://doi.org/10.1109/icde55515.2023.00013",
+    "abstract": "Reachability queries checking the existence of a path from a source node to a target node are fundamental operators for querying and processing graph data. Current approaches for index-based evaluation of reachability queries either focus on plain reachability or constraint-based reachability with the alternation of edge labels only. In this paper, we study for the first time the problem of index-based processing for recursive label-concatenated reachability queries, referred to as RLC queries. These queries check the existence of a path that can satisfy the constraint defined by a concatenation of at most k edge labels under the Kleene plus. Many practical graph database and network analysis applications exhibit RLC queries. However, their evaluation remains prohibitive in current graph database engines. We introduce the RLC index, the first reachability index to efficiently process RLC queries. The RLC index checks whether the source vertex can reach an intermediate vertex that can also reach the target vertex under a recursive label-concatenated constraint. We propose an indexing algorithm to build the RLC index, which guarantees the soundness and the completeness of query execution and avoids recording redundant index entries. Comprehensive experiments on real-world graphs show that the RLC index can significantly reduce both the offline processing cost and the memory overh",
+    "n_candidates": 1
+  },
+  "Subcubic certificates for CFL reachability": {
+    "title": "Subcubic certificates for CFL reachability",
+    "authors": [
+      "Dmitry V. Chistikov",
+      "Rupak Majumdar",
+      "Philipp Schepper"
+    ],
+    "year": 2022,
+    "doi": "https://doi.org/10.1145/3498702",
+    "venue": "Proceedings of the ACM on Programming Languages",
+    "type": "article",
+    "citations": 33,
+    "url": "https://doi.org/10.1145/3498702",
+    "abstract": "Many problems in interprocedural program analysis can be modeled as the context-free language (CFL) reachability problem on graphs and can be solved in cubic time. Despite years of efforts, there are no known truly sub-cubic algorithms for this problem. We study the related certification task: given an instance of CFL reachability, are there small and efficiently checkable certificates for the existence and for the non-existence of a path? We show that, in both scenarios, there exist succinct certificates (O (n 2) in the size of the problem) and these certificates can be checked in subcubic (matrix multiplication) time. The certificates are based on grammar-based compression of paths (for reachability) and on invariants represented as matrix inequalities (for non-reachability). Thus, CFL reachability lies in nondeterministic and co-nondeterministic subcubic time. A natural question is whether faster algorithms for CFL reachability will lead to faster algorithms for combinatorial problems such as Boolean satisfiability (SAT). As a consequence of our certification results, we show that there cannot be a fine-grained reduction from SAT to CFL reachability for a conditional lower bound stronger than n ω, unless the nondeterministic strong exponential time hypothesis (NSETH) fails. In a nutshell, reductions from SAT are unlikely to explain the cubic bottleneck for CFL reachability. ",
+    "n_candidates": 1
+  },
+  "Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index": {
+    "title": "Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index",
+    "authors": [
+      "Huihui Yang",
+      "Pingpeng Yuan"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2511.01025",
+    "venue": "arXiv",
+    "type": "preprint",
+    "citations": 0,
+    "url": "http://arxiv.org/abs/2511.01025",
+    "abstract": "Reachability queries ask whether there exists a path from the source vertex to the target vertex on a graph. Recently, several powerful reachability queries, such as Label-Constrained Reachability (LCR) queries and Regular Path Queries (RPQ), have been proposed for emerging complex edge-labeled digraphs. However, they cannot allow users to describe complex query requirements by composing query patterns. Here, we introduce composite patterns, a logical expression of patterns that can express complex constraints on the set of labels. Based on pattern, we propose pattern-constrained reachability queries (PCR queries). However, answering PCR queries is NP-hard. Thus, to improve the performance to answer PCR queries, we build a two-dimensional reachability (TDR for short) index which consists of a multi-way index (horizontal dimension) and a path index (vertical dimension). Because the number of combinations of both labels and vertices is exponential, it is very expensive to build full indices that contain all the reachability information. Thus, the reachable vertices of a vertex are decomposed into blocks, each of which is hashed into the horizontal dimension index and the vertical dimension index, respectively. The indices in the horizontal dimension and the vertical dimension serve as a global filter and a local filter, respectively, to prune the search space. Experimental result",
+    "n_candidates": 1
+  },
+  "DAGGER: A Scalable Index for Reachability Queries in Large Dynamic Graphs": {
+    "title": "DAGGER: A Scalable Index for Reachability Queries in Large Dynamic Graphs",
+    "authors": [
+      "Hilmi Yıldırım",
+      "Vineet Chaoji",
+      "Mohammed Javeed Zaki"
+    ],
+    "year": 2013,
+    "doi": "https://doi.org/10.48550/arxiv.1301.0977",
+    "venue": "arXiv",
+    "type": "preprint",
+    "citations": 47,
+    "url": "http://arxiv.org/abs/1301.0977",
+    "abstract": "With the ubiquity of large-scale graph data in a variety of application domains, querying them effectively is a challenge. In particular, reachability queries are becoming increasingly important, especially for containment, subsumption, and connectivity checks. Whereas many methods have been proposed for static graph reachability, many real-world graphs are constantly evolving, which calls for dynamic indexing. In this paper, we present a fully dynamic reachability index over dynamic graphs. Our method, called DAGGER, is a light-weight index based on interval labeling, that scales to million node graphs and beyond. Our extensive experimental evaluation on real-world and synthetic graphs confirms its effectiveness over baseline methods.",
+    "n_candidates": 1
+  },
+  "Privacy-preserving label-constrained reachability queries for large graphs in": {
+    "title": "Privacy-preserving label-constrained reachability queries for large graphs in cloud environments",
+    "authors": [
+      "Zenglu Li",
+      "Xiaoyu Guo",
+      "Xiaohua Wu",
+      "Zhanghua Xu"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.1093/comjnl/bxaf116",
+    "venue": "The Computer Journal",
+    "type": "article",
+    "citations": 0,
+    "url": "https://doi.org/10.1093/comjnl/bxaf116",
+    "abstract": "As real-world networks continue to evolve and expand, edge-labeled graphs have garnered attention for their capability to capture information more effectively in complex networks. To enhance the speed of queries on networks, researchers often opt to outsource complex and large amounts of network data to cloud servers. However, this approach raises concerns regarding the security and privacy of sensitive information inherent to the graph. This paper presents an innovative and practical privacy-preserving scheme for label-constrained reachability queries on edge-labeled graphs. To safeguard the privacy and security of sensitive information in the graph, we employ a range of encryption technologies to construct a secure label-constrained index. To ensure the privacy of query results, we design three functions based on symmetric homomorphic encryption. These functions effectively convert the label query problem on the index into a computational task with ciphertexts. This approach ensures the confidentiality of sensitive information while enabling efficient and accurate processing of label-constrained reachability queries. Comprehensive security analysis, complexity analysis, and simulation experiments utilizing real datasets collectively confirm the effectiveness of the proposed scheme in enabling privacy-preserving label-constrained reachability queries in cloud environments.",
+    "n_candidates": 1
+  },
+  "Answering Label-Constrained Reachability Queries via Reduction Techniques": {
+    "title": "Answering Label-Constrained Reachability Queries via Reduction Techniques",
+    "authors": [
+      "Yuzheng Cai",
+      "Weiguo Zheng"
+    ],
+    "year": 2023,
+    "doi": "https://doi.org/10.1007/978-3-031-30637-2_8",
+    "venue": "Lecture notes in computer science",
+    "type": "conference-paper",
+    "citations": 4,
+    "url": "https://doi.org/10.1007/978-3-031-30637-2_8",
+    "abstract": "",
+    "n_candidates": 1
+  }
+}

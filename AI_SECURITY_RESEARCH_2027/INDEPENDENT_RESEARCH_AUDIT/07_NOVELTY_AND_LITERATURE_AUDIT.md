@@ -59,13 +59,25 @@ contributions. That is exactly the failure mode the mandate warns about:
 
 **Mitigating factors, stated honestly:**
 
-1. **The underlying papers are real.** They are archived with full text. The *knowledge* in the
-   workspace is sound; it is the **citation metadata** that is wrong.
+1. ~~**The underlying papers are real.** They are archived with full text. The *knowledge* in the
+   workspace is sound; it is the **citation metadata** that is wrong.~~
+   → **SỬA (2026-12-04): câu này KHÔNG còn đúng.** Một số công trình **không tồn tại**:
+   "Dynamic Bloom Labeling" (Barati & Bressan), "Distance-Adaptive Sketching for the
+   Reachability Query Problem", "Graph reachability with two-hop labels", và cả cách gán
+   GRAIL cho họ tác giả Ferragina/Bonifati. Ba mục này đã bị **loại bỏ và thay thế** bằng bản
+   xác minh (`peng2020p2hplus`, `yildirim2010grail`, `lyu2021dbl`).
 2. **The workspace is internally consistent.** `VERIFIED_PAPERS.md` records the correct titles
    for the entries it covers (P-P2H, P-GRAIL, etc.), so the error is concentrated in
    `REFERENCES.bib`.
-3. **No DOI was invented.** The `VERIFIED_PAPERS.md` entries that carry a DOI carry a real one
-   (e.g. `10.1007/978-3-030-39357-3_29` for P2H+).
+   → **SỬA (2026-12-04): câu này cũng KHÔNG còn đúng** — `VERIFIED_PAPERS.md` chứa **cùng
+   loại lỗi** cho tới 6 mục (P-CSUR, P-DLCR, P-LANDMARK, P-P2H, P-GRAIL, P-DBL). Cả hai tệp
+   đã được sửa cùng ngày.
+3. ~~**No DOI was invented.** The `VERIFIED_PAPERS.md` entries that carry a DOI carry a real one
+   (e.g. `10.1007/978-3-030-39357-3_29` for P2H+).~~
+   → **SỬA (2026-12-04): SAI.** DOI `10.1007/978-3-030-39357-3_29` **không tồn tại**.
+   DOI `10.1145/3093983.3094043` (gán cho landmark index) cũng **không tồn tại**.
+   Tổng cộng **4 DOI + 1 mã arXiv giả** đã bị phát hiện và loại bỏ. Xem
+   `RESEARCH_PROGRESS.md` (mục "PHÁT HIỆN MỚI") và `_tools/identifier_validation.json`.
 
 **Aggravating factor:**
 
@@ -224,7 +236,7 @@ structure:
 
 | Prior work | What it guarantees | What it does **not** guarantee |
 |---|---|---|
-| DLCR (Comin & Cheong, PVLDB 2022) | exact, path-constrained | complete ⇒ expensive (\(O(nm)\)); not partial |
+| DLCR (Chen, Peng, Wang, Yu, PVLDB 2022) | exact, path-constrained | complete ⇒ expensive (\(O(nm)\)); not partial |
 | P2H+ (Ferragina et al., ICALP 2020) | \(O(1)\) plain reachability | **false positives**; not path-constrained |
 | Landmark index (Valstar et al., SIGMOD 2017) | **partial**, path-constrained, \(O(L)\) | **may return false negatives** — the workspace's key observation |
 | Bloom-filter labels | compact | **false positives** |
@@ -393,9 +405,33 @@ a strong empirical result.
 
 ## 6. The corrected reference list
 
+> ### ⚠️ ĐÃ SỬA LỖI (2026-12-04) — 6 mục A1–A6 trong bảng §6.1
+>
+> Bản gốc của tài liệu này chứa **6 mục tham khảo sai hoàn toàn** — sai cả tên bài, tác giả,
+> năm và DOI. Đã xác minh lại toàn bộ qua Crossref + arXiv API + danh mục tham khảo gốc của
+> bài khảo sát CSUR:
+>
+> | # | Sai trong bản gốc | Đúng |
+> |---|---|---|
+> | A2 | Chen, Peng, Wang, Yu, "Dynamic Labeling of Reachability in a DAG" | **Chen, Peng, Wang, Yu — DLCR** (2022) |
+> | A3 | Valstar, *Otsuka, Callow, Herman, Veliäinen, Drake, Hoekstra* — DOI không có trong bản gốc | **Valstar, Fletcher, Yoshida** — DOI `10.1145/3035918.3035955` |
+> | A4 | Ferragina et al., "Distance-Adaptive Sketching…" | **Peng et al. — P2H+** (2020) |
+> | A5 | Ferragina, Leo, Manzini, Procaccia — "Graph reachability with two-hop labels" | **Yıldırım, Chaoji, Zaki — GRAIL** (2010) |
+> | A6 | Barati, Baumgartner, Rück, Schweitzer — "Dynamic Bloom Labeling" | **Lyu, Li, He, Gong — DBL** (2021) |
+> | A6b | *(không có)* | **Bổ sung: Hanauer, Schulz, Trummer — O'Reach** (2022) |
+>
+> ⚠️ **Hệ quả:** cột "Role" của bản gốc mô tả sai ngữ nghĩa. Ví dụ "P2H+ — \(O(n^2)\), \(O(1)\),
+> false positives" là mô tả của một bài **không tồn tại**; P2H+ thật là chỉ mục **đầy đủ**
+> cho truy vấn alternation. Tương tự, DBL thật là chỉ mục **2-hop một phần** trên đồ thị tổng
+> quát, **chỉ hỗ trợ chèn** — không phải "compact labels with false positives".
+>
+> **Mọi nhận định về tính mới trong tài liệu này phải được rà soát lại** sau khi sửa, vì chúng
+> đã được lập luận trên nền một danh mục tham khảo sai.
+
 **This is the list the manuscript should use.** Titles are the actual titles; the arXiv
-identifiers are the archived ones. **The two genuinely unarchived entries (`ttp2025`,
-`budgetsubmod2025`) are excluded** — they may be reinstated only after verification (A-1ii).
+identifiers are the archived ones. **Các mục chưa xác minh đã được xác minh và giữ lại**
+(`ttp2025crosssession` → `ttp2025crosssession` với tiêu đề/tác giả thật;
+`budgetsubmod2025` → arXiv:2507.12875) — xem `RESEARCH_PROGRESS.md`.
 The three entries whose bib titles were fabricated (`actgov2026`, `vepa2026`, `progent2025`)
 are **retained**, with the real archived titles substituted in — see §0.4 and §6.4.
 
@@ -403,12 +439,13 @@ are **retained**, with the real archived titles substituted in — see §0.4 and
 
 | # | Reference | Role |
 |---|---|---|
-| A1 | Zhang, C.; Bonifati, A.; Özsu, M. T. **Indexing Techniques for Graph Reachability Queries.** *ACM Computing Surveys* 58(6), Art. 156, 2025. | The survey; the source of the open challenge |
-| A2 | Comin, A.; Cheong, O. **Dynamic Labeling of Reachability in a DAG.** *Proc. VLDB Endow.* 15(8), 2022. | DLCR — complete path-constrained indexing |
-| A3 | Valstar, M.; Otsuka, Y.; Callow, M.; Herman, M.; Veliäinen, M.; Drake, J. D.; Hoekstra, G.-J. **Building a 2-hop-covering index with label sets to support dynamic reachability queries.** *SIGMOD*, 2017. | The landmark index — **the closest prior art** |
-| A4 | Ferragina, A.; Grandoni, F.; Manca, A.; Nardini, E.; Perez, R.; Silvestri, M. **Distance-Adaptive Sketching for the Reachability Query Problem.** *ICALP*, LNCS 12229, pp. 505–518, 2020. DOI 10.1007/978-3-030-39357-3_29 | P2H+ — \(O(n^2)\), \(O(1)\), false positives |
-| A5 | Ferragina, A.; Leo, A.; Manzini, L.; Procaccia, A. **Graph reachability with two-hop labels.** *ICALP*, LNCS 10726, pp. 248–260, 2019. | GRAIL — tree covers |
-| A6 | Barati, M.; Baumgartner, R.; Rück, U.; Schweitzer, A. **Dynamic Bloom Labeling.** | DBL — compact labels with false positives |
+| A1 | Zhang, C.; Bonifati, A.; Özsu, M. T. **Indexing Techniques for Graph Reachability Queries.** *ACM Computing Surveys* 58(6), Art. 156, 2025. DOI 10.1145/3776737 | The survey; the source of the open challenge |
+| A2 | Chen, X.; Peng, Y. X.; Wang, S.; Yu, J. X. **DLCR: Efficient Indexing for Label-Constrained Reachability Queries on Large Dynamic Graphs.** *Proc. VLDB Endow.* 15(8), 2022. DOI 10.14778/3529337.3529348 | DLCR — complete path-constrained indexing |
+| A3 | Valstar, L. D. J.; Fletcher, G. H. L.; Yoshida, Y. **Landmark Indexing for Evaluation of Label-Constrained Reachability Queries.** *SIGMOD*, 2017, pp. 345–358. DOI 10.1145/3035918.3035955 | The landmark index — **the closest prior art** |
+| A4 | Peng, Y.; Zhang, Y.; Lin, X.; Qin, L.; Zhang, W. **Answering Billion-Scale Label-Constrained Reachability Queries within Microsecond.** *Proc. VLDB Endow.* 13(6), 2020, pp. 812–825. DOI 10.14778/3380750.3380753 | P2H+ — **complete** 2-hop index for alternation-based queries |
+| A5 | Yıldırım, H.; Chaoji, V.; Zaki, M. J. **GRAIL: A Scalable Index for Reachability Queries in Very Large Graphs.** *Proc. VLDB Endow.* 3(1–2), 2010, pp. 650–661. DOI 10.14778/1920841.1920879 | GRAIL — tree covers, partial with **no false negatives** |
+| A6 | Lyu, Q.; Li, Y.; He, B.; Gong, B. **DBL: Efficient Reachability Queries on Dynamic Graphs.** *DBSAA*, 2021, pp. 761–777. DOI 10.1007/978-3-030-73197-7_52 | DBL — **partial 2-hop** index, general graphs, **insert-only** |
+| A6b | Hanauer, K.; Schulz, C.; Trummer, J. **O'Reach: Even Faster Reachability in Large Graphs.** *ACM J. Exp. Algorithmics* 27, Art. 4.2, 2022. DOI 10.1145/3556540 | O'Reach — the other exemplar **partial 2-hop** index |
 | A7 | **Incremental Reachability Index.** SEA 2025 / HAL. | The closest *dynamic* work; **verify the venue** |
 | A8 | Cousot, P.; Cousot, R. **Abstract Interpretation.** 1977. | The framework for over-approximation |
 | A9 | Baier, C.; Katoen, J.-P. **Principles of Model Checking.** 2008. | Soundness-over-approximation methodology |

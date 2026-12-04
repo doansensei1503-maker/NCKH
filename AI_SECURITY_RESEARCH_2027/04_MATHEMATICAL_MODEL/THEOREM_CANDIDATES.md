@@ -71,16 +71,31 @@ expensive sink-time causal analysis.
 
 | Id | Result | Source |
 |---|---|---|
-| L1 | DLCR stores \(O(\|V\|\cdot\|E\|)\) entries; exact path-constrained index | Comin & Petri, ICALP 2019 |
-| L2 | P2H+ stores \(O(n^2)\) entries; answers reachability but not path-constrained reachability | Ferragina et al., ICALP 2020 |
-| L3 | Landmark index: partial index for path-constrained reachability, **may return false negatives** | Valstar et al., SIGMOD 2017 |
-| L4 | Landmark index uses per-pair label sets with per-node label budgets | Valstar et al., SIGMOD 2017 §4 |
-| L5 | Tree-Cover / GRAIL: label-covering schemes for path queries | Ferragina et al., ICALP 2019 |
-| L6 | Bloom-filter labels: false positives (i.e. false *positives* for reachability) | Bloom, 1970; Ferragina et al., ICALP 2020 |
-| L7 | Dynamic Bloom Labeling; 2-hop indexes under insertions | Barati et al.; Ferragina et al. |
+| L1 | DLCR stores \(O(\|V\|\cdot\|E\|)\) entries; exact path-constrained index | Chen, Peng, Wang, Yu — PVLDB 15(8), 2022 |
+| L2 | P2H+ stores \(O(n^2)\) entries; **complete** 2-hop index for alternation-based (label-constrained) queries | Peng, Zhang, Lin, Qin, Zhang — PVLDB 13(6), 2020 |
+| L3 | Landmark index: partial index for path-constrained reachability, **may return false negatives** | Valstar, Fletcher, Yoshida — SIGMOD 2017 |
+| L4 | Landmark index uses per-pair label sets with per-node label budgets | Valstar, Fletcher, Yoshida — SIGMOD 2017 |
+| L5 | Tree-Cover / GRAIL: label-covering schemes for path queries; **partial, no false negatives**, DAG only | Yıldırım, Chaoji, Zaki — PVLDB 3(1–2), 2010 |
+| L6 | Bloom-filter labels: false positives (i.e. false *positives* for reachability) | Bloom, 1970 |
+| L7 | DBL & O'Reach: **partial 2-hop** indexes; DBL on general graphs supports **insertion only** | Lyu, Li, He, Gong — DBSAA 2021; Hanauer, Schulz, Trummer — ACM JEA 2022 |
 | L8 | PACE: provenance graphs are append-only within an episode | arXiv 2610.01349, Def. 1 |
 | L9 | NeuroTaint DCPG: constructed incrementally | arXiv 2604.23374, §4.1 |
-| L10 | TTP: cross-session soundness recall collapses 100 % → 3 %; containment = DAG traversal; write-side accumulation quadratic | Zenodo 10.5281/zenodo.20793383 |
+| L10 | TTP: cross-session soundness recall collapses 100 % → 3 %; containment = DAG traversal; write-side accumulation quadratic | Zenodo 10.5281/zenodo.20793383 — **chưa đọc toàn văn**, chỉ metadata |
+
+> ⚠️ **ĐÃ SỬA LỖI (2026-12-04):** bảng cột "Nguồn" trong bản gốc gán sai tác giả cho
+> L1, L2, L5, L6, L7 — trong đó "Comin & Petri, ICALP 2019" (cho DLCR),
+> "Ferragina et al., ICALP 2020" (cho P2H+), "Ferragina et al., ICALP 2019" (cho GRAIL)
+> và "Barati et al." (cho DBL) đều **không tồn tại** với nội dung đó.
+> Đã xác minh lại qua Crossref/arXiv + danh mục tham khảo gốc của CSUR.
+>
+> ⚠️ **Lưu ý về L2:** bản gốc mô tả P2H+ là "answers reachability but **not** path-constrained
+> reachability" — **SAI**. P2H+ là chỉ mục **cho truy vấn alternation-based**, tức là **có**
+> ràng buộc nhãn. Mô tả này đã sửa ở trên.
+>
+> ⚠️ **L10:** bản gốc quy "TTP: cross-session taint tracking…" — đúng về mặt *ý nghĩa* nhưng
+> sai về *tiêu đề*. Công trình thật là *"Transitive Taint Propagation for Shared Agent
+> State: An Empirical Evaluation"* (Andre Byrd). Các số liệu trích dẫn (100 % → 3 %) **chưa
+> được kiểm chứng** vì toàn văn chưa được đọc — cần đọc trước khi dùng trong bản thảo.
 
 ---
 
