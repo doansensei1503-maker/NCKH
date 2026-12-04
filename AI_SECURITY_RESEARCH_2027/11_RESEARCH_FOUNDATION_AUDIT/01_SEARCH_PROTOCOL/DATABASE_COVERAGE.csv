@@ -1,0 +1,39 @@
+database,endpoint,status,http_code,detail,probed_utc
+Crossref,https://api.crossref.org/works?rows=1&query.bibliographic=reachability,WORKS,200,"HTTP 200, 1115 bytes",2026-12-04 11:36:20
+OpenAlex,https://api.openalex.org/works?search=reachability&per-page=1,WORKS,200,"HTTP 200, 15360 bytes",2026-12-04 11:36:22
+Semantic Scholar,https://api.semanticscholar.org/graph/v1/paper/search?query=reachability&limit=1,BLOCKED,429,HTTP 429: ,2026-12-04 11:36:24
+DBLP,https://dblp.org/search/publ/api?q=reachability&format=json&h=1,BLOCKED,202,anti-bot interstitial: 'anubis',2026-12-04 11:36:27
+arXiv,http://export.arxiv.org/api/query?search_query=all:reachability&max_results=1,WORKS,200,"HTTP 200, 2555 bytes",2026-12-04 11:36:29
+Europe PMC,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=reachability&format=json&pageSize=1,WORKS,200,"HTTP 200, 1073 bytes",2026-12-04 11:36:40
+CORE,https://api.core.ac.uk/v3/search/works?q=reachability&limit=1,BLOCKED,429,HTTP 429: Too Many Requests,2026-12-04 11:36:41
+Unpaywall,https://api.unpaywall.org/v2/10.1145/3776737?email=doansensei1503@gmail.com,WORKS,200,"HTTP 200, 2787 bytes",2026-12-04 11:36:44
+DataCite,https://api.datacite.org/dois?query=reachability&page[size]=1,WORKS,200,"HTTP 200, 4359 bytes",2026-12-04 11:36:48
+Lens.org,https://api.lens.org/scholarly/search,BLOCKED,401,HTTP 401: ,2026-12-04 11:36:50
+Dimensions,https://app.dimensions.ai/discover/publication,BLOCKED,202,empty body,2026-12-04 11:36:52
+Scopus,https://api.elsevier.com/content/search/scopus?query=reachability,BLOCKED,401,HTTP 401: Unauthorized,2026-12-04 11:36:54
+Web of Science,https://www.webofscience.com/wos/woscc/basic-search,WORKS,200,"HTTP 200, 2705 bytes",2026-12-04 11:36:55
+IEEE Xplore,https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=reachability,BLOCKED,420,HTTP 420: ,2026-12-04 11:36:57
+ACM Digital Library,https://dl.acm.org/action/doSearch?AllField=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:36:58
+ScienceDirect,https://www.sciencedirect.com/search?qs=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:36:59
+SpringerLink,https://link.springer.com/search?query=reachability,WORKS,200,"HTTP 200, 360036 bytes",2026-12-04 11:37:05
+Wiley Online Library,https://onlinelibrary.wiley.com/action/doSearch?AllField=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:06
+Taylor & Francis,https://www.tandfonline.com/action/doSearch?AllField=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:07
+Oxford Academic,https://academic.oup.com/search-results?page=1&q=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:09
+Cambridge Core,https://www.cambridge.org/core/search?q=reachability,WORKS,200,"HTTP 200, 399995 bytes",2026-12-04 11:37:11
+SAGE Journals,https://journals.sagepub.com/action/doSearch?AllField=reachability,BLOCKED,0,URL error: [WinError 10061] No connection could be made because the target machine actively refused it,2026-12-04 11:37:15
+SIAM,https://epubs.siam.org/action/doSearch?AllField=reachability,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:16
+USENIX,https://www.usenix.org/search/site/reachability,WORKS,200,"HTTP 200, 22516 bytes",2026-12-04 11:37:18
+JMLR,https://www.jmlr.org/papers/,WORKS,200,"HTTP 200, 9221 bytes",2026-12-04 11:37:20
+OpenReview,https://api.openreview.net/notes?content.title=reachability&limit=1,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:21
+SSRN,https://api.ssrn.com/content/v1/papers,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:23
+RePEc,https://api.repec.org/call/json/search,BLOCKED,404,HTTP 404: Not Found,2026-12-04 11:37:26
+zbMATH,https://api.zbmath.org/v1/document/_structured_search,BLOCKED,0,URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035),2026-12-04 11:37:27
+DBLP mirror (dawson),https://dblp.org/search/publ/api?q=reachability&format=json,BLOCKED,202,anti-bot interstitial: 'anubis',2026-12-04 11:37:29
+GitHub Search API,https://api.github.com/search/repositories?q=reachability+index&per_page=1,WORKS,200,"HTTP 200, 5000 bytes",2026-12-04 11:37:31
+Zenodo,https://zenodo.org/api/records?q=reachability&size=1,WORKS,200,"HTTP 200, 13527 bytes",2026-12-04 11:37:34
+Figshare,https://api.figshare.com/v2/articles,WORKS,200,"HTTP 200, 9552 bytes",2026-12-04 11:37:36
+Hugging Face Datasets,https://huggingface.co/api/datasets?search=reachability&limit=1,WORKS,200,"HTTP 200, 496 bytes",2026-12-04 11:37:38
+Papers with Code,https://paperswithcode.com/api/v1/papers/?q=reachability,BLOCKED,200,anti-bot interstitial: 'captcha',2026-12-04 11:37:40
+IEEE DataPort,https://ieee-dataport.org/,WORKS,200,"HTTP 200, 72215 bytes",2026-12-04 11:37:42
+Datasets on HuggingFace,https://huggingface.co/api/datasets?search=taint&limit=1,WORKS,200,"HTTP 200, 463 bytes",2026-12-04 11:37:44
+ACM DL Artifact,https://dl.acm.org/action/doSearch?AllField=artifact+evaluation,BLOCKED,403,HTTP 403: Forbidden,2026-12-04 11:37:45

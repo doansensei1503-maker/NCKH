@@ -1,0 +1,200 @@
+path,ext,purpose,content_class,bytes,lines,sha256,modified_utc
+README.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,16741,293,d88c6ac2b7b89110925c6b982d77f9e207bec5960c03926eb0517b22442e0602,2026-12-03 14:09:19
+RESEARCH_PROGRESS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,46238,570,e06c9eccf7ee53b63d90d04dedc008a805d3890b97f34b294a6c3f6bbf6a82cc,2026-12-04 10:19:13
+encoding_report.txt,.txt,Text - log/bao cao,TOOLING,1432,24,7aec1d2f67ee1f4467b2065637174bac34109e2859d27f9026cd1c455140a468,2026-12-03 13:56:04
+repair_report.txt,.txt,Text - log/bao cao,TOOLING,10595,205,f6d390ec45d65a1c83029a10a19b0ffd618f593b7bcc1f7830987ba56426bd71,2026-12-03 13:51:45
+00_EXECUTIVE_SUMMARY/FINAL_RESEARCH_DECISION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,18040,248,b1dcf095fe2bdeb4c226b2d34aba3716824b668a97fb88c6a92c8fe477f856ea,2026-12-03 14:06:49
+01_LITERATURE_REVIEW/DEEP_PAPER_ANALYSIS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,20325,341,5f1b88797992d13794d2faafb61547e10ae494b02d52dd0c7c883dc343de1a9d,2026-12-04 10:08:27
+01_LITERATURE_REVIEW/LITERATURE_MATRIX.csv,.csv,CSV - bang du lieu,DATA_TABLE,27788,29,3f30a1fad3fc5815b9659e5544e3dd4cc09e98b5469208b59c9f56501bd36360,2026-12-04 10:19:56
+01_LITERATURE_REVIEW/REFERENCES.bib,.bib,BibTeX - danh muc tai lieu tham khao,BIBLIOGRAPHY,35030,645,361a29a0dc52f23a12ea9e64e5e4bb11c86781f2f6a8222dae1d99ec1e772d67,2026-12-04 10:10:04
+01_LITERATURE_REVIEW/SEARCH_LOG.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13304,159,5d6da8fc1af36e8fa729240d776529d1ba47ad02c3953c55322111e77ad7ede2,2026-12-03 12:48:01
+01_LITERATURE_REVIEW/SEARCH_PROTOCOL.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,20422,166,5c09f380a5749e0c71419d376499442daf9f869594158718235961414f3ef93f,2026-12-03 13:54:58
+01_LITERATURE_REVIEW/VERIFIED_PAPERS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,26737,1042,21964b937a414049489d5e38e4ad666ea0971bedb193fbf24d3255a9b836b3bc,2026-12-04 03:02:01
+02_NOVELTY_ANALYSIS/MATHEMATICAL_EQUIVALENCE.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,27008,474,62ab655de6e89e2b028700b070e1c137e687b3565f5233e4805234256eb9081f,2026-12-03 13:18:26
+02_NOVELTY_ANALYSIS/NOVELTY_REPORT.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,20816,248,38b81f421cc02e7aa2c0109299dfcba49fee7242a05d826343d030b80ec0b647,2026-12-03 13:58:50
+02_NOVELTY_ANALYSIS/OPEN_RESEARCH_PROBLEMS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,16309,351,3968d6647241d5d571a6cdd24f9b70e3d2da4a815165b2cadcfb5e5675aca767,2026-12-03 13:19:04
+02_NOVELTY_ANALYSIS/OVERLAP_MATRIX.csv,.csv,CSV - bang du lieu,DATA_TABLE,25474,134,9a1ecacb59dafbbd79555f43c725fea6f82ee2b9ce1a50c47ee0a0abf67ccd3d,2026-12-03 13:51:45
+03_TOPIC_SELECTION/FINAL_TOPIC.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,12372,214,87dcb02cac3f843839fadc5d5ad6de315ebbcebc8b571ce527380cddf6528e86,2026-12-03 14:06:49
+03_TOPIC_SELECTION/RESEARCH_CANDIDATES.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,41336,572,abecc4298eca99a6adbf3aeaf1049d445a5438a72da807927c7dd721f0b38a95,2026-12-03 13:22:18
+03_TOPIC_SELECTION/SCORING_MATRIX.csv,.csv,CSV - bang du lieu,DATA_TABLE,9133,20,65ebd46e162ab2bf3f86361912fb38b6422bcf0f4e5d1deec5568fa3ebe31a45,2026-12-03 13:51:45
+03_TOPIC_SELECTION/SENSITIVITY_ANALYSIS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13349,260,6e8c553e770aef4852913a2b48cf4a149cf4c4779b53a6ab8a5621d4aa8fc1c5,2026-12-03 13:23:53
+04_MATHEMATICAL_MODEL/COMPLEXITY_ANALYSIS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,19453,393,31d0e83c45d59bfadb9bf88d637648d8b8b33ce3d2ecf8856ce4d63bea317f9b,2026-12-03 13:00:46
+04_MATHEMATICAL_MODEL/COUNTEREXAMPLES.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,19802,352,5b886992c896d878e1c1a79f59a90af44c991f135d4349f3cb16e8b4ca4202d2,2026-12-04 10:05:52
+04_MATHEMATICAL_MODEL/DEFINITIONS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,19654,403,ce26603e008d9716af15b18cf1bf204f74d19ac50e18f5b2ddb14a9aa600dead,2026-12-03 14:06:49
+04_MATHEMATICAL_MODEL/PROBLEM_FORMULATION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,10751,205,ae2e58089760f805b447b928ab5944c991af145c3ffa1d5c5bf2f5ebde5b1c22,2026-12-04 10:05:52
+04_MATHEMATICAL_MODEL/THEOREM_CANDIDATES.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,17984,319,4d58050b631a052cf05caf33e1e2bbf4337331cc75ef3065d03d540aaba2c37f,2026-12-04 10:09:28
+05_ALGORITHM/ALGORITHM_COMPARISON.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,12032,247,4072a7411e8e3eac96a05c00ea28e55bfc086f0b6d9b8e7b1dfa7b7c3910b16b,2026-12-03 14:06:49
+05_ALGORITHM/BASELINE_ALGORITHMS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,15094,318,e13f6095c4b31410cc421207199f75cb9342adca1d835c2e15d1cf3eec7d61ac,2026-12-04 02:33:36
+05_ALGORITHM/PROPOSED_ALGORITHM.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,19309,332,374f740d59ad1985bb2519fae83b7ff7cc19a4614536fdd3eb8ad9ddfd0215c0,2026-12-03 14:08:28
+05_ALGORITHM/PSEUDOCODE.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,14433,361,dcb184253a7f23b4de6363ef2d22e6b769143a9663fc1f37d3cc6051f697409c,2026-12-03 13:03:06
+06_EXPERIMENTS/BASELINE_PLAN.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,12171,226,582a34a75eac48cbf67774262a71c9086eef1a6c1a069dcd6e6fa0df5e3f09d6,2026-12-04 10:09:00
+06_EXPERIMENTS/DATASET_PLAN.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13669,279,8a8b32cac59ce61c5ca371106f90cb8959d4e81a7041902cb91c1caa0c6a5cbb,2026-12-03 13:06:28
+06_EXPERIMENTS/EXPERIMENTAL_PLAN.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,11493,228,d569907f85dc5d42b702dd50c6c5e4b2dc7183a8d4587a79b1eb4c303a3c056a,2026-12-03 13:05:50
+06_EXPERIMENTS/REPRODUCIBILITY.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,10930,286,fe33f28623740a298f26ea5523187117ef71de134296234af0811229a56e5911,2026-12-03 13:07:57
+06_EXPERIMENTS/SUCCESS_CRITERIA.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,9065,137,41478d9d2ecc159e4c7c9e72573b9a25711832d8f59bfe3d71319281c16a364c,2026-12-03 14:08:28
+07_PUBLICATION/JOURNAL_SELECTION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,18747,299,37dc52f22fc505f7e0b8fcd2c32e634d063f989051e493f5e58649ccb02f2b3d,2026-12-03 13:26:56
+07_PUBLICATION/NOVELTY_STATEMENT.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,12031,197,f7db082d86e869bad5263ef0930cd28d86270c91fab623c79bb4a793a44ca516,2026-12-04 10:08:28
+07_PUBLICATION/PAPER_OUTLINE.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,18632,366,38c4242a56f2eb251dd0847e66b66af368b0d45babb96f8ab4a7c227069faec5,2026-12-03 14:08:28
+07_PUBLICATION/RESEARCH_CONTRIBUTIONS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13711,225,b60c07d670cb5341f6a73d8bbad36c52cdbfeeec6546b2f501a95701e900ecc9,2026-12-03 14:08:28
+08_LEARNING_ROADMAP/AI_SECURITY_ROADMAP.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,17244,269,1e7bc6600d36651bca25f1e05059435ae89477ebe02a46f30b857314e52dd2c0,2026-12-03 13:36:47
+08_LEARNING_ROADMAP/LEARNING_RESOURCES.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,17480,264,859fd495f7498c0fe8c6d4bec734351206a051a2436f37dbf26aff26e18ac161,2026-12-04 10:12:15
+08_LEARNING_ROADMAP/MATHEMATICS_ROADMAP.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,16513,274,8b61ae952b0c47f6727e9e631e99e88abc45dee126f7a6c283d9213ca3ed5f90,2026-12-03 13:35:50
+08_LEARNING_ROADMAP/ROADMAP_52_WEEKS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,35536,550,d025c8736c5c64fe30e907b8f8a5b9caeadc74ec8e9169b87de715d92c1cde32,2026-12-03 14:06:49
+08_LEARNING_ROADMAP/WEEKLY_TASKS.csv,.csv,CSV - bang du lieu,DATA_TABLE,26686,53,9bd9891f40a5b1debbd6c2750dfd5f3e8cf6c368708319f3ec38118eeb22572d,2026-12-03 13:51:45
+09_PEER_REVIEW/FINAL_EDITOR_DECISION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,11444,192,cf94dcff698f1ca361aae537b2b931cf0d7f4776b5651ec71a959abe5f5ac476,2026-12-03 13:10:40
+09_PEER_REVIEW/REVIEWER_1_MATHEMATICS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,14491,242,3067326eac3aa0514b2be70ef391ca82774d2667e7391d34bca4299126b81e89,2026-12-03 13:08:36
+09_PEER_REVIEW/REVIEWER_2_ALGORITHMS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13460,248,7c9c84a0392625463af47735aa3152f1e238a41a15a01d2c546b3d644d4d1dad,2026-12-03 13:09:13
+09_PEER_REVIEW/REVIEWER_3_AI_SECURITY.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,14202,243,2f0290d3d97c02019f8c0b004953af20d21f7630ce6877d84101c45c9beac288,2026-12-03 13:10:13
+10_RESEARCH_PORTFOLIO/CAREER_ALIGNMENT.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,18891,212,f33dd97c74258a7bfe0b51eef2140a43100a201c44b9c2b399eef1a32a34e0fb,2026-12-03 13:57:49
+10_RESEARCH_PORTFOLIO/PORTFOLIO_PLAN.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,19116,380,5d5255cbfa555aa156b7d9f86f5447b61e9ff5bc4187fad4e5415dcb1e806b88,2026-12-03 13:40:00
+13_FINAL_RESEARCH_VALIDATION/03_KIEM_TRA_TRUNG_LAP.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,28284,384,37d510404e6563738625881be14fd2acb51edf2ccfc820f5f83a5f646e309301,2026-12-04 03:02:01
+13_FINAL_RESEARCH_VALIDATION/08_PHAN_VI_DU_VA_LOI.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,22832,421,c9e5d60f426a88603258c82172295143805a229815dd6c5ca74fe63466bb5104,2026-12-04 03:02:01
+13_FINAL_RESEARCH_VALIDATION/10_THUAT_TOAN_DA_SUA.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,27468,520,b20134898ee8d515a241f9934f82b0ee1879b6e33f58805b973dd1acd372c2bd,2026-12-04 03:02:01
+13_FINAL_RESEARCH_VALIDATION/13_PHUONG_AN_NGHIEN_CUU.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,23180,904,38571a3486e5972c7b0b5114612425cac4133e02ad6d462e913c1d5d7c59f3c7,2026-12-04 03:02:01
+INDEPENDENT_RESEARCH_AUDIT/01_TECHNICAL_AUDIT.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,38432,613,937342013b812eb2b0db9a82fa5f29f7e6e6edbeecb438cb7a59cf8b93bcac49,2026-12-04 10:09:11
+INDEPENDENT_RESEARCH_AUDIT/02_MATHEMATICAL_VERIFICATION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,25404,522,4e0fc6b9077f7dbf9fd8278e2eecac75417df9b44e1f6d94e6ca0585a0bf1712,2026-12-03 14:44:01
+INDEPENDENT_RESEARCH_AUDIT/03_COUNTEREXAMPLES.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,23355,594,b5775854a0d4992a8769dabb3fa302819d6d93659df3ace01b5344219046909e,2026-12-03 14:45:02
+INDEPENDENT_RESEARCH_AUDIT/04_FORMAL_SOUNDNESS_PROOF.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,24978,493,2e0d3f39109655caa9a2e88296ef73341262e572709c7989570b29177931e1a2,2026-12-03 14:45:56
+INDEPENDENT_RESEARCH_AUDIT/05_CORRECTED_APEX_ALGORITHM.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,27012,573,34abb44b06bbe4ae9dac1199bc0bfdf8ddcf89931239676b9f7744ee1f44726b,2026-12-03 14:46:47
+INDEPENDENT_RESEARCH_AUDIT/06_COMPLEXITY_ANALYSIS.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,22704,495,e959f1cc6d9f4c3054b20e100b12920f4985771cbc990bd86e02f06a5e69fba7,2026-12-03 14:47:42
+INDEPENDENT_RESEARCH_AUDIT/07_NOVELTY_AND_LITERATURE_AUDIT.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,42947,629,813e914a8179b868ffedd4c09f30a23b36a88cac9d0f02c99f7f330849dd598a,2026-12-04 02:37:44
+INDEPENDENT_RESEARCH_AUDIT/08_EXPERIMENTAL_PROTOCOL.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,23360,412,c599358a4bb7c870255f67a0def921c7a938541ed6b36e2ae8b124a1d4769c81,2026-12-03 14:50:37
+INDEPENDENT_RESEARCH_AUDIT/09_BASELINE_COMPARISON.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,13725,256,7081e601a05de9b3445a941832ba7d8631fa6e6b2b4b4acc6a8c26c6e252989e,2026-12-03 14:51:07
+INDEPENDENT_RESEARCH_AUDIT/10_REPRODUCIBILITY_GUIDE.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,18487,397,3b7505692c6f0c7043de01f7688cc73f126eb1b08872970958611be55362085a,2026-12-03 15:22:17
+INDEPENDENT_RESEARCH_AUDIT/11_RESEARCH_DECISION.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,30013,431,820526b5e07e65f93f86e2bd0b5585ef5ca307a3598ee85ecf663a15ba646659,2026-12-03 15:22:31
+INDEPENDENT_RESEARCH_AUDIT/12_CHANGELOG.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,23198,325,d0ddc7552ce4435474cef93c2884e777d2eff1385030495dfca76e69837c5f85,2026-12-03 15:23:00
+INDEPENDENT_RESEARCH_AUDIT/WORKING_NOTES_stale_closure.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,3437,81,1f155510708130415dd06d8bfadc1d91a008eec3c4746033ef40944ad364f70e,2026-12-03 14:39:25
+INDEPENDENT_RESEARCH_AUDIT/WORKING_NOTES_trace_analysis.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,9813,188,212e366690ff88d78c44520a98b56a9e3f557e9bf06c75c15090341a316589bb,2026-12-03 14:39:05
+INDEPENDENT_RESEARCH_AUDIT/_CSUR_open_challenge_verbatim.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,5919,104,6f0d51baf9749ba3c5b7fbc5b85b6de1528f97001bf208f50015cbe16fce6e78,2026-12-03 14:49:49
+_tools/_probe.py,.py,Python - cong cu phan tich,TOOLING,570,14,e6d121f88b137e2b80c7e789482537baf16785276d63431474dc3350498f7d8b,2026-12-03 12:35:36
+_tools/audit_encoding_check.txt,.txt,Text - log/bao cao,TOOLING,1240,24,da31c367b30cae26d247db43ee8a3e5726bf27e896eb3b9a89f8ebb77d82633f,2026-12-03 14:53:48
+_tools/audit_paper_extraction.py,.py,Python - cong cu phan tich,TOOLING,3272,92,096a02676e8a524855bd7f0787f79f3b29dcfb0629db2e9296c74aaaffe65be1,2026-12-03 14:06:08
+_tools/bib_crosscheck.py,.py,Python - cong cu phan tich,TOOLING,3849,111,0ab92b1f03354428c9a41328cd1299bc8cf7cd456897ba1287e8bde8b0f90c27,2026-12-03 14:47:56
+_tools/bib_title_crosscheck.txt,.txt,Text - log/bao cao,TOOLING,13451,233,b11d97243f3953a3d833939381baa7fc7af36c13ca696fc51902b3233be85b4c,2026-12-03 14:48:07
+_tools/build_references.py,.py,Python - cong cu phan tich,TOOLING,44718,852,c1124c37590afc8f1e231fd28419d465d303402d2dafc65aaa6ac291505e6ddd,2026-12-04 10:09:59
+_tools/car_audit.txt,.txt,Text - log/bao cao,TOOLING,42,1,7b81f8af2b79e9acb8459a1d856d7af93493c52692aec654110a263e23e3f409,2026-12-03 14:08:34
+_tools/ce10_stale_frontier_resume.py,.py,Python - cong cu phan tich,TOOLING,11735,322,96daf662820661b45b0e6a53a04226ac805d81e951046a8948f3792f6d59a956,2026-12-04 03:02:01
+_tools/ce_out.txt,.txt,Text - log/bao cao,TOOLING,1090,32,2520943ace7048312a6979e2adb7d9af377358e2f7be98dab96a04ed4b77cd89,2026-12-03 13:56:03
+_tools/check_audit_encoding.py,.py,Python - cong cu phan tich,TOOLING,1846,57,acb2780a626342fb826ef86cadd4dcd37fc4d189855047d5f09d6af83f1b3d39,2026-12-03 14:53:41
+_tools/check_bib_structure.py,.py,Python - cong cu phan tich,TOOLING,4640,140,21350a2311e3dee17c205e1188e80b1084f61457fbe3c12a0f4a8a9a9d724fe5,2026-12-04 03:02:01
+_tools/check_diff_integrity.py,.py,Python - cong cu phan tich,TOOLING,2744,90,231696d21835fd8934d8829ebcba7e4e0c18294853c7eb4b40d9ee816f36a50d,2026-12-04 10:07:41
+_tools/crosscheck_bib.py,.py,Python - cong cu phan tich,TOOLING,3960,115,e068b8e06e0a28436056bbb6e6864490eadeaa720edc6d25bfefef0597443da1,2026-12-04 03:02:01
+_tools/debug_twohop.py,.py,Python - cong cu phan tich,TOOLING,1090,36,4574c6ed1a1f199d2abfde4702a8f8dae2c2af5c112d4b0f81ee415b4c7e4fc5,2026-12-03 13:54:58
+_tools/dedup.py,.py,Python - cong cu phan tich,TOOLING,4985,145,067f795e3c04002e145c219de37558c732a5b9b6a3cba0ff131ff26f34b44b7c,2026-12-03 12:48:44
+_tools/diag_negative.py,.py,Python - cong cu phan tich,TOOLING,7999,204,e8317a4caf49bfb5f9005ee07a20d644e726e76d736995167417800f80d29bd6,2026-12-03 12:50:39
+_tools/diag_out.txt,.txt,Text - log/bao cao,TOOLING,2059,44,8053d82b4675160f7154ea13161b47f5799ea0c23449e0526dadd8cf714d7a3d,2026-12-03 13:56:03
+_tools/diag_target.py,.py,Python - cong cu phan tich,TOOLING,4159,110,497422635210cffa1f04649f87583140398aaef613df6981419bf26fc063dd27,2026-12-03 12:53:55
+_tools/dt_out.txt,.txt,Text - log/bao cao,TOOLING,1115,22,ddb46cafce1bbc709501aba583b8011cf358fa5939b7a712f3bf65c2619a8be5,2026-12-03 13:56:03
+_tools/enc_audit.txt,.txt,Text - log/bao cao,TOOLING,202,4,1da64ed71e633f904b21d7609bca5e0dccf7b1730a8a5f6c0caf61d4b42324ea,2026-12-03 14:04:47
+_tools/enc_samples.txt,.txt,Text - log/bao cao,TOOLING,5666,12,b898b42da276b1249003750ed1d530f7e038ea83ddc693709277f2c04b82c951,2026-12-03 14:05:32
+_tools/extract_paper_metadata.py,.py,Python - cong cu phan tich,TOOLING,16659,416,f2a37b8dab746c73b25725b4720e36fb4a0869af1e061705ba56260904c5e983,2026-12-04 03:02:01
+_tools/find_counterexample.py,.py,Python - cong cu phan tich,TOOLING,4218,112,026301648d7b739b18d7d55a097052efc2aa55b12a06e79122b7cfba76682da4,2026-12-03 12:51:03
+_tools/fix_dlcr_attribution.py,.py,Python - cong cu phan tich,TOOLING,3517,104,44c2783e5907dd666662ef6c1e1ba6e0f63ff636fa0ac11c7638e301f0f0794e,2026-12-04 10:05:15
+_tools/fix_encoding.py,.py,Python - cong cu phan tich,TOOLING,3450,97,94433388b8e66aa1bd2de2ff0f85fd98a69920cbfbf62dfcdd1a53c08878918f,2026-12-03 13:55:27
+_tools/fix_line_endings.py,.py,Python - cong cu phan tich,TOOLING,2503,84,b66cca943cf73cdcec1b4c93c729ea65e8eca12662c58e31f276c0149f0a1d21,2026-12-04 10:08:21
+_tools/fix_literature_matrix.py,.py,Python - cong cu phan tich,TOOLING,6123,177,47fdd9513e6fc8b63014a5336d04e95d254587e2c40e3f1fc2b24bde3ef1ba12,2026-12-04 02:34:20
+_tools/fixed_twohop.py,.py,Python - cong cu phan tich,TOOLING,1248,38,290df8fc95efb1c903b88d4c0752a2e771690521b3b2eb42f3d1678b4473a267,2026-12-03 13:54:58
+_tools/identifier_validation.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,16705,608,5a28bf297a7e5d5e98f82866cc03ec9c242e72db8ccb226390fe1eb124a7fa41,2026-12-04 03:15:20
+_tools/jaca_out.txt,.txt,Text - log/bao cao,TOOLING,3134,67,e90f1335ce133f59c17337fb3d310d2ba952f48939ce515914795b3f4a006bce,2026-12-03 13:56:03
+_tools/lit_search.py,.py,Python - cong cu phan tich,TOOLING,14372,410,5d717174b1a1f81914c84ee37ac7693708e9b4870b6ea1c2f821c8525a25fb56,2026-12-04 03:02:01
+_tools/lit_search_err.txt,.txt,Text - log/bao cao,TOOLING,0,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,2026-12-03 17:55:23
+_tools/lit_search_log.txt,.txt,Text - log/bao cao,TOOLING,9210,116,6cfd06672c45539e53cf0d595e0274c346ba0fdebe57994e4a9a8c8d8c83730e,2026-12-03 17:58:02
+_tools/lit_search_results.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,1204753,37897,4fb15c4a578546bb0c4e6b8c78fa4ff294524ee6f9ff0485101cfbae142b14b0,2026-12-03 17:58:02
+_tools/lit_test.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,322347,11077,943c471cd9c6b2e381d90ce810485f3092df9699175f7b499390c9732f1c511a,2026-12-03 17:53:27
+_tools/overlap_metadata.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,26241,270,2a1a65b9787e94b7f155b4f7d786aff11a824bb5843635f895f015d09c7aaffd,2026-12-04 10:19:46
+_tools/paper_extraction_audit.txt,.txt,Text - log/bao cao,TOOLING,2602,44,9f954bd5542ce742efe0f07a85d3892d36d2410b4c65ddfd3074e836f9cbf470,2026-12-03 14:06:18
+_tools/paper_metadata.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,9689,351,9dbdcb55833e62dad39a3b5c3965f68661f4bd2f7ea6c2058df0c073cd67320a,2026-12-03 18:06:50
+_tools/pool.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,2430599,47878,6dbbc8d8722e0728a474e199cbdaa731fa86fa1b0d7d306fb7e20ecd80eb59d8,2026-12-03 12:48:49
+_tools/pool_stats.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,925,63,87aa85a0c675a1c6d038600c13823cce1aa0aff86a10e19ce6bc0708fff1f7a1,2026-12-03 12:48:49
+_tools/probe_err.txt,.txt,Text - log/bao cao,TOOLING,914,17,8032571857df1d530261ad734f48eeaba08b0c03bac0e925d9f32210fca5b925,2026-12-03 13:56:53
+_tools/probe_out.txt,.txt,Text - log/bao cao,TOOLING,478,4,142fe60bcc665bd2b2242a5c90f4c44e6e4048f4f86d83c040b56e7003ac9071,2026-12-03 13:56:53
+_tools/project_identifier_scan.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,27945,774,dccb481b3a711f0883eaeecbc65674e954438ad72115f0059d8296ae524d13f7,2026-12-04 10:13:28
+_tools/proto_jaca.py,.py,Python - cong cu phan tich,TOOLING,12220,284,497477d6a706132015d0c16a0dbe44788046a652d2768565b9a8dd048bc6bffa,2026-12-03 12:52:12
+_tools/proto_out.txt,.txt,Text - log/bao cao,TOOLING,397,7,cfd3cada5f0727e9dc27e11237cb7d553e52f7e3319ab119b4bc097841711001,2026-12-03 13:56:53
+_tools/proto_run.txt,.txt,Text - log/bao cao,TOOLING,2489,48,1a8fc647272128cebc1f30dcef6e140dde3163b5d3cb989d99e74694121fd7e6,2026-12-03 13:56:53
+_tools/proto_sfi.py,.py,Python - cong cu phan tich,TOOLING,19092,486,303d18379b36c90616376765a5437e11fcfbe3dca0ac11294a9a0848e134d439,2026-12-03 12:49:43
+_tools/proto_target_aware.py,.py,Python - cong cu phan tich,TOOLING,11269,271,0a6d2199bd062761c0b2d7eb161b4a718f3355c42e9f67130bee064672ec5efc,2026-12-03 12:55:26
+_tools/related_works.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,45435,1423,91a374d8c7b2225b7accfb69191712aa883011c154087974771e28766a7cca1f,2026-12-03 17:56:16
+_tools/repair_csv.py,.py,Python - cong cu phan tich,TOOLING,3253,100,86fea7a4e08040d6dbf649c8df4a3f7a383dc1c7cb3f557d1e226c1ea94d7138,2026-12-03 13:51:25
+_tools/round1.py,.py,Python - cong cu phan tich,TOOLING,2769,51,2b67d4b89201427cda8353fd3501727a4447b97973dd892b6cdd6263a1f69aa4,2026-12-03 13:56:03
+_tools/round1_err.txt,.txt,Text - log/bao cao,TOOLING,6943,109,22c82c44eb633b10bc929161f4952bbd94d0107cf326e28f6dd3a521e3bbcca5,2026-12-03 13:56:53
+_tools/round1_out.txt,.txt,Text - log/bao cao,TOOLING,6681,135,b578938b6c06e854e02e41bd0b227506049d7a39b8d5c42bbd2fd0fde8332ca3,2026-12-03 13:56:53
+_tools/round2.py,.py,Python - cong cu phan tich,TOOLING,2363,42,5e6ae9b5ac09644ed9a498201f52f5a6efe79d55374cedabca1007f85d8522cd,2026-12-03 13:56:03
+_tools/round2_err.txt,.txt,Text - log/bao cao,TOOLING,5825,84,5639d44a9b1dc298ddb4d89f8c7f678eace3568f9a58887a1c6299ec73d8617d,2026-12-03 13:56:53
+_tools/round2_out.txt,.txt,Text - log/bao cao,TOOLING,3561,77,681503cbdd52e4c7f8feef24a11c3c2e54bdf8d2312fc732f9365f8298c645f8,2026-12-03 13:56:53
+_tools/search.py,.py,Python - cong cu phan tich,TOOLING,9476,223,ffd7467537ed20803c07a4ca95c7c549bc94ad13cc810d22d4c4b0bf003cd0f8,2026-12-03 12:37:43
+_tools/secret_scan.py,.py,Python - cong cu phan tich,TOOLING,4392,105,e928d7517b79dbe02411a7259feb392dc40b99630b26cb3cb078ae180111a8c1,2026-12-03 15:24:28
+_tools/secret_scan_report.txt,.txt,Text - log/bao cao,TOOLING,344,11,6e6922170065ac07d5bad99fb6ce8ff4f4cee09aca82b7ad914685a02a0afe7a,2026-12-04 10:20:10
+_tools/select_related.py,.py,Python - cong cu phan tich,TOOLING,4673,135,b1012a4c12fa6e0605ad6bdf427cccb124d7b66613219ff8d55495526e39ef02,2026-12-04 03:02:01
+_tools/show_diff_detail.py,.py,Python - cong cu phan tich,TOOLING,2054,66,0ebd11231b102c28b0dd68676b246856f4fd6ac80f030c533a1dbe1406f8f7b8,2026-12-04 10:08:40
+_tools/static_security_scan.py,.py,Python - cong cu phan tich,TOOLING,3103,79,963f0d4fd383857f2f2eb362b3c4c55379d6aa65c8b7b01da0868aeeb1ca60ac,2026-12-03 14:37:38
+_tools/ta_out.txt,.txt,Text - log/bao cao,TOOLING,3353,69,00e9d8efc9dc620847bb6d15e1b118860413e0e08dd82494a3adbd5d10ad27a0,2026-12-03 13:56:53
+_tools/validate_identifiers.py,.py,Python - cong cu phan tich,TOOLING,8720,252,3466ff1b9d76036df656b102d730b5a94d1c1d4997cab032e04703b160f8951e,2026-12-04 03:02:01
+_tools/validate_project_identifiers.py,.py,Python - cong cu phan tich,TOOLING,10635,268,3b5e1b2adebe394c07dc37f62f468f673e7ea2966e67440c3ad898c0477a4bee,2026-12-04 03:10:41
+_tools/validate_workspace.py,.py,Python - cong cu phan tich,TOOLING,4934,141,dfc5cbee0208a1606e6fa1ccb430f7f85f1ce9bfa8c6a85227c74f9253536ba3,2026-12-03 14:10:09
+_tools/verify_fast.py,.py,Python - cong cu phan tich,TOOLING,2726,78,10d0645ee6617e623193969991e2980930b8c8d0328f9649b80b072b2498a95a,2026-12-03 13:44:20
+_tools/verify_full_out.txt,.txt,Text - log/bao cao,TOOLING,3211,69,6fdb45786962deec2fa198680183a62e7780594ccbeb1f5ea6e0a51ae133ae2e,2026-12-03 14:11:47
+_tools/verify_overlap_metadata.py,.py,Python - cong cu phan tich,TOOLING,5421,147,5457836c09de181f28ad9eed1d92c366d6ce80069c5365055d4df460b85e8b9d,2026-12-04 03:02:01
+_tools/verify_remaining_refs.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,54041,1621,40f9c6f18b25c9ee54ad613640eb6468d7665139e9d081078284a48fa50a6864,2026-12-03 18:02:34
+_tools/verify_remaining_refs.py,.py,Python - cong cu phan tich,TOOLING,7875,229,def2a3849da7178506d47290a20a154bf492e0493910869a2a90aaf8219dac0d,2026-12-04 03:02:01
+_tools/verify_theorem.py,.py,Python - cong cu phan tich,TOOLING,7112,176,bdf30f9ccbb177444838e147af1d3acfdde3ae0d96caf5384edbd5d31d539c76,2026-12-03 12:51:38
+_tools/vt_out.txt,.txt,Text - log/bao cao,TOOLING,3211,69,6fdb45786962deec2fa198680183a62e7780594ccbeb1f5ea6e0a51ae133ae2e,2026-12-03 13:56:53
+_tools/audit/build_file_inventory.py,.py,Python - cong cu phan tich,TOOLING,3880,118,fbb2e5bc4415dfe309d30be07cf31dba237437d15b94662cb72f22c61ae4fb1e,2026-12-04 11:35:26
+_tools/papers/ActGov_2609.24446.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,131335,945,0be677a86e9c985d51362468a659f623926357a2acc9562553c4e6c1bb8ae938,2026-12-03 13:54:58
+_tools/papers/AgentArmor_2508.01249.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,76759,572,306a3951d51f2d445b66452d0e9dad18b9847f1418d905b9840ab29cca9dfe91,2026-12-03 12:33:28
+_tools/papers/AgentGuard_2509.23864.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,27088,139,0cf3ad7490464200f43497b1372044dddc8fe0ab1419ef0471a7b068fe095585,2026-12-03 12:33:29
+_tools/papers/CSUR2026_Reachability_Survey.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,277167,954,e8c08439e261f369899d735197f27155762f631962965b72aa89f66b92a7920a,2026-12-03 13:54:58
+_tools/papers/CSUR2026_Reachability_Survey_FULL.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,139788,952,4ac8c385811cd9c0e31d787a446cc1d241359fa56b52e443b0948e1ce05be78d,2026-12-03 12:41:43
+_tools/papers/CSUR2026_Reachability_Survey_arxiv_full.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,155743,1234,ea3f0f3e20c0ca632a8c1ee0244841dbba65bcd45c1e60d2e3fa7455b0b70c91,2026-12-03 12:41:43
+_tools/papers/CaMeL_2503.18813.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,141961,1823,e2181683128d47eafafb414ad93f860d33835ba11381770edafcd0f55492e3ce,2026-12-03 12:33:27
+_tools/papers/CertRobustnessNotSecurity_2506.13024.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,72575,352,c2d0d9551d146858cee8d494202ece3d27e1c23824a29f925a8400a7cc074184,2026-12-03 12:41:09
+_tools/papers/DLCR_vldb2022.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,160060,617,01d4034e75b494d81d746bd87ae88b0c73e36f1802b8f5bee022b741b8ce5c5e,2026-12-03 13:56:03
+_tools/papers/DesignPatterns_2506.08837.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,84019,824,770cb9b069a33bbbdd723b6b9b36408451a2ddf9b84e5d2612ae6284747bcaf6,2026-12-03 12:33:35
+_tools/papers/Fides_IFC_2505.23643.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,124547,1166,9fd7415325c04ab68b4ed8ba680dcb864cd87c7cb91c725752c03bd6aab02f87,2026-12-03 12:41:17
+_tools/papers/IncrementalReachabilityIndex_SEA2025.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,35776,272,cf812879e46d5f61c7ec07823a38d3dc8a064b484f188092ae3ee145c5cb3b2f,2026-12-03 12:41:43
+_tools/papers/Johnson_NNVerification_Allerton2025.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,55282,40,8788114a61965798359947015637221ad1ba22c8dbea67d6d040b6bda3cc2608,2026-12-03 12:41:07
+_tools/papers/LimitsOfIFC_2611.10395.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,33905,202,07d6b5cb905a4e020f1f32bf41359dd9eb939992349b47a5c164b3d132968e8c,2026-12-03 12:41:20
+_tools/papers/NeuroTaint_2604.23374.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,93554,666,2fead5bcd91ca11379712784808a736d563cffecccff70290b90918c3dbbf952,2026-12-03 12:41:18
+_tools/papers/PACE_2610.01349.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,171917,1048,359d46d71c0b51fd6be9e02ef47dc0f98772242b495c55e7ccd4946e91270737,2026-12-03 12:41:45
+_tools/papers/PCAS_2602.16708.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,109596,1489,a3dade1cde010958853cde0def2794a9bbe5545e6277f6f57f73c8ad48a3d025,2026-12-03 12:41:45
+_tools/papers/Progent_2504.11703.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,205821,828,4344ea230500d78a6946ca8f356e78f4cb5b297360965ae170a7894640d4e205,2026-12-03 13:56:03
+_tools/papers/RoMA_StatisticalRuntime_2504.17723.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,65802,263,a51a64f1afd8dce6c892cd2db4ce4f17cf6936861ccdbf89b4244221d594f367,2026-12-03 12:41:07
+_tools/papers/VEPA_2610.12813.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,216303,1082,ce23d4e0f85fed34867aa1aac6cff0504bd7248b054e09a98a33c96fb6c66138,2026-12-03 13:56:03
+_tools/papers/VeriGuard_2510.05156.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,46961,975,6bffcb73e69b4274102f973a3c18c4ed046b16b0f254161a5d4239710cebe242,2026-12-03 12:33:27
+_tools/papers/kSubmodularInterdiction_2025.md,.md,Markdown - tai lieu nghien cuu,RESEARCH_DOC,85203,441,e10f98db9154e4c719d7589e6a890a3d8d7ef8d36ac1b7b31602f753afc14a00,2026-12-03 12:41:27
+_tools/raw/A1_andor_evidence_graph.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,94029,1525,0d9ebff23ffb8792795c1beaec9276b16c12c96efbf1e261ee69cf010efecc5d,2026-12-03 12:38:56
+_tools/raw/A2_both_evidence_reasoning.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,91201,1520,00c49f2c08b37e89ce91b9a36b52ac5e50f7f3b9288004787e6ca89ed545a16e,2026-12-03 12:39:14
+_tools/raw/A3_truth_maintenance_belief_revision.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,85888,1486,6b59c850a0853478e39e70fe9bd5ded7c6c9f6e1ef8d442a12ed1a3ef95ee366,2026-12-03 12:39:33
+_tools/raw/C1_readonce_boolean.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,83999,1510,bed6ff2eae5c455a413d9d76d7d045555aaf7b7ea58d5cb42dd2f91fd570547f,2026-12-03 12:39:53
+_tools/raw/C2_stochastic_boolean_eval.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,82290,1495,a3c2c088f4acdacc04b705beef9793acc32035a18c059c53bc35a7f6609cf853,2026-12-03 12:40:14
+_tools/raw/C3_dnf_size_approx.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,80798,1531,78e5a91854464737d8c222845998347796ec9d7dd0e60ecb03933f5a260ab4a7,2026-12-03 12:40:36
+_tools/raw/C4_dnf_hitting_set.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,93943,1561,36b519e0367d3fbd64043bea101a5914fa914478c145be4d7bd9c7613b9fb8ec,2026-12-03 12:40:59
+_tools/raw/D1_st_connectivity_cost.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,89658,1584,9efabb858c90069efc4f885ff75eccd361dce274d618aa60790748d804bda83f,2026-12-03 12:41:18
+_tools/raw/D2_budgeted_connectivity.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,102530,1558,afeda635167576e32eb84949d399f8cb01c7b012bf4cd580158498eaee98298a,2026-12-03 12:41:44
+_tools/raw/D3_stochastic_connectivity_cost.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,83738,1470,5aa9e17715f6c9eb5f498ff75f96bac3d8833ad6655a21259648759e67b0103f,2026-12-03 12:42:04
+_tools/raw/E1_incremental_verification_policy.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,91152,1577,b25b9be22929691c5477f5ad6fe01aaa42dae3e64a83a849240e907f0e40acca,2026-12-03 12:42:23
+_tools/raw/E2_incremental_smt_context.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,94446,1551,dcf234b629b202ddc8a5b428c7cdbeb01ef129e7f3bf439d6f39d28f81fd5e18,2026-12-03 12:42:44
+_tools/raw/E3_incremental_model_checking.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,95743,1712,99a2999878a164cdf391f9ba561e07ad1a4a30c0df59a11a057b5266277da5be,2026-12-03 12:43:04
+_tools/raw/F1_dynamic_reachability_partial.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,90577,1501,9cc982471e2d01b1c33af02b7c0ddfc0c7ab540c84618b89b6ad315ed05a0578,2026-12-03 12:43:25
+_tools/raw/F2_dynamic_label_reachability.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,100594,1576,342af40b836cb84742694234044adddffe298ddce776ccb8639fc6ed0f726d25,2026-12-03 12:43:47
+_tools/raw/F3_regular_path_query.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,81669,1543,8c5e2625af71efde129bcf13253d92cc5b4babfa3a13bfdbd2fb16a63af7294f,2026-12-03 12:44:08
+_tools/raw/F4_incremental_transitive_closure.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,85553,1530,17b24fb752a1feb476ed8cfdd225d66017e8ec5870eb830b91e90da57bab3a55,2026-12-03 12:44:29
+_tools/raw/G1_partial_indexing_sound.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,100131,1641,fc2537801440253f7ceb17abeaa8d18399b4aba0080f9b53fe379454ea880afa,2026-12-03 12:44:50
+_tools/raw/G2_conditional_reachability.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,98736,1585,04009879743520de9e58b9918096e96ed532a31e912fccc6dc6fa442811491a6,2026-12-03 12:45:12
+_tools/raw/S10_runtime_monitor_policy.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,127427,1572,2d1f85208312c0c36753c85d878f19f469efa585ae33fdd16fbdd917206bba2f,2026-12-03 12:44:15
+_tools/raw/S11_certificate_robustness_dnn.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,104954,1645,4049b1887043028ec651e81f96be53c71a278a142c97c9e5374152dc91dff82e,2026-12-03 12:44:35
+_tools/raw/S12_submodular_security.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,99806,1583,c5df8362fd5f42244f31148043fc3f0a746ed19ecae5bebf9dee8a167f73b4bd,2026-12-03 12:44:56
+_tools/raw/S13_agent_plan_verification.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,109665,1670,ea3ceecff5f107ab22d55a86673a90842f6a04fd56135dc90e9a89b3157425b5,2026-12-03 12:45:16
+_tools/raw/S14_constraint_solving_security.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,100562,1569,719c9a135e2813f5c19ee6656e155b6a3177687612d5b77f2c020e8a14dd132a,2026-12-03 12:45:36
+_tools/raw/S15_provenance_ai.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,122435,1685,511af935cb0c9f25dd42f6920863d3879e8b6fed7e9c3aa4bf29725c7c79381d,2026-12-03 12:45:56
+_tools/raw/S1_ifc_prompt_injection.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,121336,1653,11986ea4676fa043666ca5404149010b3c8bf9e70402034cc30af3bff61ddcea,2026-12-03 12:40:57
+_tools/raw/S2_agent_memory_poisoning.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,128918,1722,5957333a2eef92f0234e6873579be81061af2cc8fc333891d9103c4de81e7526,2026-12-03 12:41:17
+_tools/raw/S3_certified_robustness_lm.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,102734,1690,3b6dce8538c71b5f761c121ae7118015b8f73ea159829d5b5a9e502ef592afaf,2026-12-03 12:41:39
+_tools/raw/S4_nn_verification_dynamic.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,98555,1572,ffae17ec33623684c8a885ef95fe34555065731cf24311cf0215ba04d2d8a3f0,2026-12-03 12:41:59
+_tools/raw/S5_abstraction_based_verif.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,95783,1558,7850c11b70c9e2fe73443353414865d0793ebe9486ac72dfe27f91fcdfeff32a,2026-12-03 12:42:18
+_tools/raw/S6_graph_security_reach.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,85240,1576,87451fd4143de4f04f2905d187894c2e3ec2a4eff587a3efab530244181eb6f5,2026-12-03 12:42:39
+_tools/raw/S7_budget_aware_security.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,109555,1608,b6e4f34095a90a507aa9cfbea2bb73dc607aa8da96908e0129809c3eb34f6732,2026-12-03 12:43:01
+_tools/raw/S8_interdiction_network.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,99768,1573,1cee0a6fbc4f22427c9b75655188acaa4386d6166e230cef3076129cc294ee78,2026-12-03 12:43:22
+_tools/raw/S9_taint_tracking_llm.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,104565,1674,14398baeb33fabd137afa876a8d67f497bc3300e91ab434bcd2ff25ef721be50,2026-12-03 12:43:45
+_tools/raw/round1_summary.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,2933,116,3d0750371d269aac8983c4ea10e0859f9eeadad577f82d1e789b1be5353938f8,2026-12-03 12:45:14
+_tools/raw/round2_summary.json,.json,JSON - du lieu co cau truc,RESEARCH_DOC,1946,62,1faac268fb6989506f558b1214d0271dcb067474a2c976fd09466e3f6cc83eca,2026-12-03 12:45:58

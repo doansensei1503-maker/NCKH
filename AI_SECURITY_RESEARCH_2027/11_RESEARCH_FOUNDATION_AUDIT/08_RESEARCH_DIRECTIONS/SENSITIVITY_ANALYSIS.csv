@@ -1,0 +1,8 @@
+variant,top1,top1_score,top2,top3,D-A_rank,D-B_rank,D-C_rank,D-D_rank
+baseline,D-A,4.01,D-B,D-C,1,2,3,4
+novelty_dominant,D-A,3.208,D-B,D-C,1,2,3,4
+feasibility_dominant,D-A,3.409,D-B,D-C,1,2,3,4
+security_dominant,D-A,3.409,D-B,D-C,1,2,3,4
+math_dominant,D-A,3.409,D-B,D-C,1,2,3,4
+drop_dataset_penalty,D-A,4.01,D-B,D-C,1,2,3,4
+equal_weights,D-A,4.0,D-B,D-C,1,2,3,4

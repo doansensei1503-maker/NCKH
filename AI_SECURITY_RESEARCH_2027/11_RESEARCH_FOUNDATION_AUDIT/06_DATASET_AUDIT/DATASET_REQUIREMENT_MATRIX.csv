@@ -1,0 +1,181 @@
+dataset_name,requirement,requirement_detail,met,evidence,confidence
+TaintBench (NeuroTaint),append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,"Full text NeuroTaint (read 2026-12-04) describes the DCPG as recording lineage across storage boundaries and session restarts, which is consistent with append-only, but the paper does not state an append-only guarantee; must check the artefact.",LOW
+TaintBench (NeuroTaint),dag_structure,La DAG (khong co chu trinh),LIKELY,"Paper text: DCPG 'records how source content enters the agent context, flows through tool calls and memory operations' - a causal lineage graph over execution steps is acyclic by construction; not directly stated.",MEDIUM
+TaintBench (NeuroTaint),multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+TaintBench (NeuroTaint),source_sink_relations,Co quan he nguon -> dong ro rang,LIKELY,"Paper text: 'untrusted external inputs are sources, privileged tool calls are sinks'; the benchmark labels source-to-sink propagation directly.",HIGH
+TaintBench (NeuroTaint),ground_truth_reachability,Co ground truth reachability tinh san,MET,"Paper text: 'a new benchmark, TaintBench ... that directly labels source-to-sink propagation in LLM-agent executions'; precision/recall are measured against it.",HIGH
+TaintBench (NeuroTaint),policy_dependent_queries,Cho phep truy van theo chinh sach,LIKELY,The benchmark labels source-to-sink propagation (a specific policy pair); arbitrary policy families would still have to be constructed by the project.,MEDIUM
+TaintBench (NeuroTaint),trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",LIKELY,"Explicit propagation is modelled in the DCPG, but NeuroTaint handles IMPLICIT control influence by counterfactual probing, NOT by a graph edge - so the graph is a superset of the causal structure and edges are not all soundly causal.",MEDIUM
+TaintBench (NeuroTaint),has_tool_call_sequence,Co chuoi tool-call co thu tu,MET,Paper text: 'flows through tool calls and memory operations'; 400 scenarios across 20 agent frameworks.,HIGH
+TaintBench (NeuroTaint),has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+AgentDojo,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+AgentDojo,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+AgentDojo,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+AgentDojo,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+AgentDojo,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+AgentDojo,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+AgentDojo,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+AgentDojo,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+AgentDojo,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+Agent-SafetyBench,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+Agent-SafetyBench,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+Agent-SafetyBench,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+Agent-SafetyBench,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+Agent-SafetyBench,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+Agent-SafetyBench,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+Agent-SafetyBench,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+Agent-SafetyBench,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+Agent-SafetyBench,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+PromptBench,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+PromptBench,dag_structure,La DAG (khong co chu trinh),LIKELY,Ten/mo ta nham den do thi,LOW
+PromptBench,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+PromptBench,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+PromptBench,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+PromptBench,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+PromptBench,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+PromptBench,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+PromptBench,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+AgentTrace / ToolBench,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+AgentTrace / ToolBench,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+AgentTrace / ToolBench,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+AgentTrace / ToolBench,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+AgentTrace / ToolBench,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+AgentTrace / ToolBench,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+AgentTrace / ToolBench,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+AgentTrace / ToolBench,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+AgentTrace / ToolBench,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+AgentBank / AgentInstruct,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+AgentBank / AgentInstruct,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+AgentBank / AgentInstruct,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+AgentBank / AgentInstruct,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+Mind2Web,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+Mind2Web,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+Mind2Web,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+Mind2Web,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+Mind2Web,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+Mind2Web,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+Mind2Web,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+Mind2Web,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+Mind2Web,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+WebArena,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+WebArena,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+WebArena,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+WebArena,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+WebArena,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+WebArena,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+WebArena,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+WebArena,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+WebArena,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+SWE-bench,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+SWE-bench,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+SWE-bench,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+SWE-bench,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+SWE-bench,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+SWE-bench,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+SWE-bench,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+SWE-bench,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+SWE-bench,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+τ-bench (tau-bench),append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+τ-bench (tau-bench),dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+τ-bench (tau-bench),multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+τ-bench (tau-bench),source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+τ-bench (tau-bench),ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+τ-bench (tau-bench),policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+τ-bench (tau-bench),trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+τ-bench (tau-bench),has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+τ-bench (tau-bench),has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+MCP-Universe,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+MCP-Universe,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+MCP-Universe,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+MCP-Universe,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+MCP-Universe,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+MCP-Universe,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+MCP-Universe,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+MCP-Universe,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+MCP-Universe,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+InterCode / CodeQL taint,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+InterCode / CodeQL taint,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+InterCode / CodeQL taint,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+InterCode / CodeQL taint,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+InterCode / CodeQL taint,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+InterCode / CodeQL taint,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+InterCode / CodeQL taint,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+InterCode / CodeQL taint,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+InterCode / CodeQL taint,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+Arista taint dataset,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+Arista taint dataset,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+Arista taint dataset,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+Arista taint dataset,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+Arista taint dataset,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+Arista taint dataset,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+Arista taint dataset,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+Arista taint dataset,has_tool_call_sequence,Co chuoi tool-call co thu tu,LIKELY,Ten/mo ta nham den trace/tool,LOW
+Arista taint dataset,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+CyberGym,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+CyberGym,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+CyberGym,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+CyberGym,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+CyberGym,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+CyberGym,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+CyberGym,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+CyberGym,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+CyberGym,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+InterCode-Bench,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+InterCode-Bench,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+InterCode-Bench,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+InterCode-Bench,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+InterCode-Bench,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+InterCode-Bench,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+InterCode-Bench,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+InterCode-Bench,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+InterCode-Bench,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+NEO / Graph index benchmarks,dag_structure,La DAG (khong co chu trinh),LIKELY,Ten/mo ta nham den do thi,LOW
+NEO / Graph index benchmarks,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+NEO / Graph index benchmarks,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+NEO / Graph index benchmarks,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+SNAP graph datasets,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+SNAP graph datasets,dag_structure,La DAG (khong co chu trinh),LIKELY,Ten/mo ta nham den do thi,LOW
+SNAP graph datasets,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+SNAP graph datasets,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+SNAP graph datasets,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+SNAP graph datasets,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+SNAP graph datasets,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+SNAP graph datasets,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+SNAP graph datasets,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+Graph500,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+Graph500,dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+Graph500,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+Graph500,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+Graph500,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+Graph500,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+Graph500,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+Graph500,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+Graph500,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+Real-world provenance DAG,append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+Real-world provenance DAG,dag_structure,La DAG (khong co chu trinh),LIKELY,Ten/mo ta nham den do thi,LOW
+Real-world provenance DAG,multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+Real-world provenance DAG,source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+Real-world provenance DAG,ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+Real-world provenance DAG,policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+Real-world provenance DAG,trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+Real-world provenance DAG,has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+Real-world provenance DAG,has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),append_only_provenance,"Co cau truc append-only (ghi them, khong xoa)",UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),dag_structure,La DAG (khong co chu trinh),UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),multiple_edge_labels,Nhieu loai nhan truc gian canh,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),source_sink_relations,Co quan he nguon -> dong ro rang,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),ground_truth_reachability,Co ground truth reachability tinh san,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),policy_dependent_queries,Cho phep truy van theo chinh sach,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),trustworthy_causal_dependencies,"Phu thuoc nhan la quan he nhien qua, khong phai doan",UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),has_tool_call_sequence,Co chuoi tool-call co thu tu,UNVERIFIED,,LOW
+LLM agent trace (Anthropic/OpenAI),has_edge_labels,Can co nhan canh,UNVERIFIED,,LOW

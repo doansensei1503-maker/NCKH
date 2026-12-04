@@ -1,0 +1,21 @@
+gap_id,supporting_work_doi,supporting_work_title,evidence_type,evidence_anchor,access_level,strength
+GAP-01,10.1145/3776737,Indexing Techniques for Graph Reachability Queries (CSUR 2025),AUTHOR_CONFIRMED_OPEN_CHALLENGE,§5.1 open challenge (verbatim archived in workspace),FULL_TEXT,STRONG
+GAP-01,10.1109/icde65706.2022.00225,Distributed Set Label-Constrained Reachability Queries over Billion-Scale Graphs (ICDE 2022),INDEPENDENT_CONFIRMATION,Abstract: 'existing techniques ... only construct partial index ... worst query time ... could be the same as an online BFS',ABSTRACT_ONLY,STRONG
+GAP-01,10.1145/3035918.3035955,Landmark Indexing (SIGMOD 2017),INDEPENDENT_CONFIRMATION,"CSUR 2025 §4.1.4: partial index, allows false negatives",FULL_TEXT,STRONG
+GAP-01,10.14778/3529337.3529348,DLCR (PVLDB 2022),INDEPENDENT_CONFIRMATION,"Complete index, O(|V||E|) space -> not partial",FULL_TEXT,STRONG
+GAP-01,10.1145/3451159,Graph Indexing for Efficient Evaluation of Label-constrained Reachability Queries (TODS 2021),POTENTIAL_RESOLVER,"NOT YET READ -- 50-page paper, must be read before concluding",METADATA_ONLY,WEAK
+GAP-01,10.1109/icde55515.2023.00013,A Reachability Index for Recursive Label-Concatenated Graphs (ICDE 2023),POTENTIAL_RESOLVER,NOT YET READ,METADATA_ONLY,WEAK
+GAP-02,10.1145/3776737,CSUR 2025,NO_LOWER_BOUND_FOUND,Survey of 33 techniques; no space lower bound for sound partial LCR,FULL_TEXT,MODERATE
+GAP-02,,Workspace THEOREM_CANDIDATES.md R1,HYPOTHESIS_ONLY,"R1 is an explicit hypothesis, not a proof",N/A,N/A
+GAP-03,10.4230/LIPIcs.SEA.2025.9,Incremental Reachability Index (SEA 2025),PARTIAL_RESOLVER,"Amortised update for COMPLETE closure, append-only; no labels, no absence cert",ABSTRACT_ONLY,MODERATE
+GAP-03,10.14778/3734839.3734840,Efficient Maintenance of 2-Hop Labeling Index (PVLDB 2025),METHODOLOGICAL_THREAT,Proves correctness + minimality of index maintenance under insert/delete,FULL_TEXT,MODERATE
+GAP-03,,Workspace audit F-06,OWN_DEFECT,Current pseudocode does not maintain saturation -> amortised bound does not follow,N/A,STRONG
+GAP-04,,Fides (arXiv 2505.23643),PARTIAL_RESOLVER,Formal IFC for agents but dependency complexity does not scale,ABSTRACT_ONLY,MODERATE
+GAP-04,,NeuroTaint (arXiv 2604.23374),PARTIAL_RESOLVER,"DCPG + LLM judge -- heuristic, no formal certificate",ABSTRACT_ONLY,MODERATE
+GAP-04,,TTP (Zenodo 10.5281/zenodo.20793383),POTENTIAL_RESOLVER,"100% -> 3% recall across sessions -- NOT FULL TEXT READ. If it proves absence certification impossible, GAP-04 collapses",SECONDARY_CITATION,POTENTIALLY_DECISIVE
+GAP-05,,Audit dataset verification 2026-12-04,STRUCTURAL_RISK_CONFIRMED,7/20 verified accessible; none satisfies append-only + multi-label + ground truth together,METADATA_ONLY,STRONG
+GAP-06,,Workspace SUCCESS_CRITERIA.md P8,UNPROVABLE_AS_STATED,Audit F-05: 'never costs more than brute force' is false; P8 must become a break-even condition,N/A,STRONG
+GAP-07,,Workspace audit 01_TECHNICAL_AUDIT.md §8,IDENTIFIED_HIGHEST_LEVERAGE,No interleaved-insert fuzz harness exists,N/A,STRONG
+GAP-08,10.14778/3529337.3529348,DLCR (PVLDB 2022),BOUND_REFERENCE,O(|V||E|) space for complete LCR,FULL_TEXT,STRONG
+GAP-08,10.1145/3035918.3035955,Landmark Indexing (SIGMOD 2017),BOUND_REFERENCE,Partial with O(n^2 * L) but allows false negatives,FULL_TEXT,STRONG
+GAP-09,10.14778/3529337.3529348,DLCR (PVLDB 2022) §4.1.6,FORMALISATION_EXISTS,Explicitly separates 'false negative' from 'false positive' for landmark index,FULL_TEXT,STRONG

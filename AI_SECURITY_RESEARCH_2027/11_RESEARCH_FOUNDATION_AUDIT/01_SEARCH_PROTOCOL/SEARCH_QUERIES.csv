@@ -1,0 +1,405 @@
+query_id,kind,group,group_name,source,query_string,records_returned,executed
+A_arxiv_graph reachability,term,A,Reachability,arXiv,graph reachability,60,YES
+A_crossref_graph reachability,term,A,Reachability,Crossref,graph reachability,60,YES
+A_openalex_graph reachability,term,A,Reachability,OpenAlex,graph reachability,60,YES
+A_arxiv_dynamic reachability,term,A,Reachability,arXiv,dynamic reachability,60,YES
+A_crossref_dynamic reachability,term,A,Reachability,Crossref,dynamic reachability,60,YES
+A_openalex_dynamic reachability,term,A,Reachability,OpenAlex,dynamic reachability,60,YES
+A_arxiv_incremental reachability,term,A,Reachability,arXiv,incremental reachability,60,YES
+A_crossref_incremental reachability,term,A,Reachability,Crossref,incremental reachability,60,YES
+A_openalex_incremental reachability,term,A,Reachability,OpenAlex,incremental reachability,60,YES
+A_arxiv_decremental reachability,term,A,Reachability,arXiv,decremental reachability,60,YES
+A_crossref_decremental reachability,term,A,Reachability,Crossref,decremental reachability,60,YES
+A_openalex_decremental reachability,term,A,Reachability,OpenAlex,decremental reachability,60,YES
+A_arxiv_fully dynamic reachability,term,A,Reachability,arXiv,fully dynamic reachability,60,YES
+A_crossref_fully dynamic reachability,term,A,Reachability,Crossref,fully dynamic reachability,60,YES
+A_openalex_fully dynamic reachability,term,A,Reachability,OpenAlex,fully dynamic reachability,60,YES
+A_arxiv_directed acyclic graph reachability,term,A,Reachability,arXiv,directed acyclic graph reachability,60,YES
+A_crossref_directed acyclic graph reachability,term,A,Reachability,Crossref,directed acyclic graph reachability,60,YES
+A_openalex_directed acyclic graph reachability,term,A,Reachability,OpenAlex,directed acyclic graph reachability,60,YES
+A_arxiv_transitive closure,term,A,Reachability,arXiv,transitive closure,60,YES
+A_crossref_transitive closure,term,A,Reachability,Crossref,transitive closure,60,YES
+A_openalex_transitive closure,term,A,Reachability,OpenAlex,transitive closure,60,YES
+A_arxiv_dynamic transitive closure,term,A,Reachability,arXiv,dynamic transitive closure,60,YES
+A_crossref_dynamic transitive closure,term,A,Reachability,Crossref,dynamic transitive closure,60,YES
+A_openalex_dynamic transitive closure,term,A,Reachability,OpenAlex,dynamic transitive closure,60,YES
+A_arxiv_reachability oracle,term,A,Reachability,arXiv,reachability oracle,60,YES
+A_crossref_reachability oracle,term,A,Reachability,Crossref,reachability oracle,60,YES
+A_openalex_reachability oracle,term,A,Reachability,OpenAlex,reachability oracle,60,YES
+A_arxiv_reachability indexing,term,A,Reachability,arXiv,reachability indexing,60,YES
+A_crossref_reachability indexing,term,A,Reachability,Crossref,reachability indexing,60,YES
+A_openalex_reachability indexing,term,A,Reachability,OpenAlex,reachability indexing,60,YES
+A_arxiv_reachability caching,term,A,Reachability,arXiv,reachability caching,60,YES
+A_crossref_reachability caching,term,A,Reachability,Crossref,reachability caching,60,YES
+A_openalex_reachability caching,term,A,Reachability,OpenAlex,reachability caching,60,YES
+A_arxiv_reachability index space trade-off,term,A,Reachability,arXiv,reachability index space trade-off,60,YES
+A_crossref_reachability index space trade-off,term,A,Reachability,Crossref,reachability index space trade-off,60,YES
+A_openalex_reachability index space trade-off,term,A,Reachability,OpenAlex,reachability index space trade-off,60,YES
+A_arxiv_reachability query processing,term,A,Reachability,arXiv,reachability query processing,60,YES
+A_crossref_reachability query processing,term,A,Reachability,Crossref,reachability query processing,60,YES
+A_openalex_reachability query processing,term,A,Reachability,OpenAlex,reachability query processing,60,YES
+B_arxiv_label-constrained reachability,term,B,Label-constrained graphs,arXiv,label-constrained reachability,60,YES
+B_crossref_label-constrained reachability,term,B,Label-constrained graphs,Crossref,label-constrained reachability,60,YES
+B_openalex_label-constrained reachability,term,B,Label-constrained graphs,OpenAlex,label-constrained reachability,60,YES
+B_arxiv_label-restricted reachability,term,B,Label-constrained graphs,arXiv,label-restricted reachability,60,YES
+B_crossref_label-restricted reachability,term,B,Label-constrained graphs,Crossref,label-restricted reachability,60,YES
+B_openalex_label-restricted reachability,term,B,Label-constrained graphs,OpenAlex,label-restricted reachability,60,YES
+B_arxiv_path-constrained reachability,term,B,Label-constrained graphs,arXiv,path-constrained reachability,60,YES
+B_crossref_path-constrained reachability,term,B,Label-constrained graphs,Crossref,path-constrained reachability,60,YES
+B_openalex_path-constrained reachability,term,B,Label-constrained graphs,OpenAlex,path-constrained reachability,60,YES
+B_arxiv_regular path queries,term,B,Label-constrained graphs,arXiv,regular path queries,60,YES
+B_crossref_regular path queries,term,B,Label-constrained graphs,Crossref,regular path queries,60,YES
+B_openalex_regular path queries,term,B,Label-constrained graphs,OpenAlex,regular path queries,60,YES
+B_arxiv_regular language constrained paths,term,B,Label-constrained graphs,arXiv,regular language constrained paths,60,YES
+B_crossref_regular language constrained paths,term,B,Label-constrained graphs,Crossref,regular language constrained paths,60,YES
+B_openalex_regular language constrained paths,term,B,Label-constrained graphs,OpenAlex,regular language constrained paths,60,YES
+B_arxiv_edge-labelled graphs,term,B,Label-constrained graphs,arXiv,edge-labelled graphs,60,YES
+B_crossref_edge-labelled graphs,term,B,Label-constrained graphs,Crossref,edge-labelled graphs,60,YES
+B_openalex_edge-labelled graphs,term,B,Label-constrained graphs,OpenAlex,edge-labelled graphs,60,YES
+B_arxiv_label-aware graph indexing,term,B,Label-constrained graphs,arXiv,label-aware graph indexing,60,YES
+B_crossref_label-aware graph indexing,term,B,Label-constrained graphs,Crossref,label-aware graph indexing,60,YES
+B_openalex_label-aware graph indexing,term,B,Label-constrained graphs,OpenAlex,label-aware graph indexing,60,YES
+B_arxiv_policy-constrained reachability,term,B,Label-constrained graphs,arXiv,policy-constrained reachability,60,YES
+B_crossref_policy-constrained reachability,term,B,Label-constrained graphs,Crossref,policy-constrained reachability,60,YES
+B_openalex_policy-constrained reachability,term,B,Label-constrained graphs,OpenAlex,policy-constrained reachability,60,YES
+B_arxiv_path language reachability,term,B,Label-constrained graphs,arXiv,path language reachability,60,YES
+B_crossref_path language reachability,term,B,Label-constrained graphs,Crossref,path language reachability,60,YES
+B_openalex_path language reachability,term,B,Label-constrained graphs,OpenAlex,path language reachability,60,YES
+B_arxiv_context-free language reachability,term,B,Label-constrained graphs,arXiv,context-free language reachability,60,YES
+B_crossref_context-free language reachability,term,B,Label-constrained graphs,Crossref,context-free language reachability,60,YES
+B_openalex_context-free language reachability,term,B,Label-constrained graphs,OpenAlex,context-free language reachability,60,YES
+B_arxiv_label set containment query,term,B,Label-constrained graphs,arXiv,label set containment query,60,YES
+B_crossref_label set containment query,term,B,Label-constrained graphs,Crossref,label set containment query,60,YES
+B_openalex_label set containment query,term,B,Label-constrained graphs,OpenAlex,label set containment query,60,YES
+B_arxiv_alternation-based reachability,term,B,Label-constrained graphs,arXiv,alternation-based reachability,60,YES
+B_crossref_alternation-based reachability,term,B,Label-constrained graphs,Crossref,alternation-based reachability,60,YES
+B_openalex_alternation-based reachability,term,B,Label-constrained graphs,OpenAlex,alternation-based reachability,60,YES
+C_arxiv_partial reachability index,term,C,Partial indexing,arXiv,partial reachability index,60,YES
+C_crossref_partial reachability index,term,C,Partial indexing,Crossref,partial reachability index,60,YES
+C_openalex_partial reachability index,term,C,Partial indexing,OpenAlex,partial reachability index,60,YES
+C_arxiv_budget-constrained indexing,term,C,Partial indexing,arXiv,budget-constrained indexing,60,YES
+C_crossref_budget-constrained indexing,term,C,Partial indexing,Crossref,budget-constrained indexing,60,YES
+C_openalex_budget-constrained indexing,term,C,Partial indexing,OpenAlex,budget-constrained indexing,60,YES
+C_arxiv_memory-bounded indexing,term,C,Partial indexing,arXiv,memory-bounded indexing,60,YES
+C_crossref_memory-bounded indexing,term,C,Partial indexing,Crossref,memory-bounded indexing,60,YES
+C_openalex_memory-bounded indexing,term,C,Partial indexing,OpenAlex,memory-bounded indexing,60,YES
+C_arxiv_approximate reachability,term,C,Partial indexing,arXiv,approximate reachability,60,YES
+C_crossref_approximate reachability,term,C,Partial indexing,Crossref,approximate reachability,60,YES
+C_openalex_approximate reachability,term,C,Partial indexing,OpenAlex,approximate reachability,60,YES
+C_arxiv_exact negative certification,term,C,Partial indexing,arXiv,exact negative certification,60,YES
+C_crossref_exact negative certification,term,C,Partial indexing,Crossref,exact negative certification,60,YES
+C_openalex_exact negative certification,term,C,Partial indexing,OpenAlex,exact negative certification,60,YES
+C_arxiv_one-sided error graph index,term,C,Partial indexing,arXiv,one-sided error graph index,60,YES
+C_crossref_one-sided error graph index,term,C,Partial indexing,Crossref,one-sided error graph index,60,YES
+C_openalex_one-sided error graph index,term,C,Partial indexing,OpenAlex,one-sided error graph index,60,YES
+C_arxiv_sound negative answers,term,C,Partial indexing,arXiv,sound negative answers,60,YES
+C_crossref_sound negative answers,term,C,Partial indexing,Crossref,sound negative answers,60,YES
+C_openalex_sound negative answers,term,C,Partial indexing,OpenAlex,sound negative answers,60,YES
+C_arxiv_absence certificates,term,C,Partial indexing,arXiv,absence certificates,60,YES
+C_crossref_absence certificates,term,C,Partial indexing,Crossref,absence certificates,60,YES
+C_openalex_absence certificates,term,C,Partial indexing,OpenAlex,absence certificates,60,YES
+C_arxiv_non-reachability certificates,term,C,Partial indexing,arXiv,non-reachability certificates,60,YES
+C_crossref_non-reachability certificates,term,C,Partial indexing,Crossref,non-reachability certificates,60,YES
+C_openalex_non-reachability certificates,term,C,Partial indexing,OpenAlex,non-reachability certificates,60,YES
+C_arxiv_reachability filters,term,C,Partial indexing,arXiv,reachability filters,60,YES
+C_crossref_reachability filters,term,C,Partial indexing,Crossref,reachability filters,60,YES
+C_openalex_reachability filters,term,C,Partial indexing,OpenAlex,reachability filters,60,YES
+C_arxiv_three-valued reachability,term,C,Partial indexing,arXiv,three-valued reachability,60,YES
+C_crossref_three-valued reachability,term,C,Partial indexing,Crossref,three-valued reachability,60,YES
+C_openalex_three-valued reachability,term,C,Partial indexing,OpenAlex,three-valued reachability,60,YES
+C_arxiv_conservative approximation reachability,term,C,Partial indexing,arXiv,conservative approximation reachability,60,YES
+C_crossref_conservative approximation reachability,term,C,Partial indexing,Crossref,conservative approximation reachability,60,YES
+C_openalex_conservative approximation reachability,term,C,Partial indexing,OpenAlex,conservative approximation reachability,60,YES
+C_arxiv_negative query processing,term,C,Partial indexing,arXiv,negative query processing,60,YES
+C_crossref_negative query processing,term,C,Partial indexing,Crossref,negative query processing,60,YES
+C_openalex_negative query processing,term,C,Partial indexing,OpenAlex,negative query processing,60,YES
+C_arxiv_false negative free reachability index,term,C,Partial indexing,arXiv,false negative free reachability index,60,YES
+C_crossref_false negative free reachability index,term,C,Partial indexing,Crossref,false negative free reachability index,60,YES
+C_openalex_false negative free reachability index,term,C,Partial indexing,OpenAlex,false negative free reachability index,60,YES
+D_arxiv_incremental graph algorithms,term,D,Incremental algorithms,arXiv,incremental graph algorithms,60,YES
+D_crossref_incremental graph algorithms,term,D,Incremental algorithms,Crossref,incremental graph algorithms,60,YES
+D_openalex_incremental graph algorithms,term,D,Incremental algorithms,OpenAlex,incremental graph algorithms,60,YES
+D_arxiv_amortised graph algorithms,term,D,Incremental algorithms,arXiv,amortised graph algorithms,60,YES
+D_crossref_amortised graph algorithms,term,D,Incremental algorithms,Crossref,amortised graph algorithms,60,YES
+D_openalex_amortised graph algorithms,term,D,Incremental algorithms,OpenAlex,amortised graph algorithms,60,YES
+D_arxiv_dynamic graph indexing,term,D,Incremental algorithms,arXiv,dynamic graph indexing,60,YES
+D_crossref_dynamic graph indexing,term,D,Incremental algorithms,Crossref,dynamic graph indexing,60,YES
+D_openalex_dynamic graph indexing,term,D,Incremental algorithms,OpenAlex,dynamic graph indexing,60,YES
+D_arxiv_worklist algorithms,term,D,Incremental algorithms,arXiv,worklist algorithms,60,YES
+D_crossref_worklist algorithms,term,D,Incremental algorithms,Crossref,worklist algorithms,60,YES
+D_openalex_worklist algorithms,term,D,Incremental algorithms,OpenAlex,worklist algorithms,60,YES
+D_arxiv_incremental fixpoint computation,term,D,Incremental algorithms,arXiv,incremental fixpoint computation,60,YES
+D_crossref_incremental fixpoint computation,term,D,Incremental algorithms,Crossref,incremental fixpoint computation,60,YES
+D_openalex_incremental fixpoint computation,term,D,Incremental algorithms,OpenAlex,incremental fixpoint computation,60,YES
+D_arxiv_incremental view maintenance,term,D,Incremental algorithms,arXiv,incremental view maintenance,60,YES
+D_crossref_incremental view maintenance,term,D,Incremental algorithms,Crossref,incremental view maintenance,60,YES
+D_openalex_incremental view maintenance,term,D,Incremental algorithms,OpenAlex,incremental view maintenance,60,YES
+D_arxiv_dynamic Datalog,term,D,Incremental algorithms,arXiv,dynamic Datalog,60,YES
+D_crossref_dynamic Datalog,term,D,Incremental algorithms,Crossref,dynamic Datalog,60,YES
+D_openalex_dynamic Datalog,term,D,Incremental algorithms,OpenAlex,dynamic Datalog,60,YES
+D_arxiv_differential dataflow,term,D,Incremental algorithms,arXiv,differential dataflow,60,YES
+D_crossref_differential dataflow,term,D,Incremental algorithms,Crossref,differential dataflow,60,YES
+D_openalex_differential dataflow,term,D,Incremental algorithms,OpenAlex,differential dataflow,60,YES
+D_arxiv_monotone graph algorithms,term,D,Incremental algorithms,arXiv,monotone graph algorithms,60,YES
+D_crossref_monotone graph algorithms,term,D,Incremental algorithms,Crossref,monotone graph algorithms,60,YES
+D_openalex_monotone graph algorithms,term,D,Incremental algorithms,OpenAlex,monotone graph algorithms,60,YES
+D_arxiv_incremental transitive closure maintenan,term,D,Incremental algorithms,arXiv,incremental transitive closure maintenance,60,YES
+D_crossref_incremental transitive closure maintenan,term,D,Incremental algorithms,Crossref,incremental transitive closure maintenance,60,YES
+D_openalex_incremental transitive closure maintenan,term,D,Incremental algorithms,OpenAlex,incremental transitive closure maintenance,60,YES
+D_arxiv_append-only graph index,term,D,Incremental algorithms,arXiv,append-only graph index,60,YES
+D_crossref_append-only graph index,term,D,Incremental algorithms,Crossref,append-only graph index,60,YES
+D_openalex_append-only graph index,term,D,Incremental algorithms,OpenAlex,append-only graph index,60,YES
+D_arxiv_streaming graph algorithms,term,D,Incremental algorithms,arXiv,streaming graph algorithms,60,YES
+D_crossref_streaming graph algorithms,term,D,Incremental algorithms,Crossref,streaming graph algorithms,60,YES
+D_openalex_streaming graph algorithms,term,D,Incremental algorithms,OpenAlex,streaming graph algorithms,60,YES
+E_arxiv_AI agent security,term,E,AI Security,arXiv,AI agent security,60,YES
+E_crossref_AI agent security,term,E,AI Security,Crossref,AI agent security,60,YES
+E_openalex_AI agent security,term,E,AI Security,OpenAlex,AI agent security,60,YES
+E_arxiv_LLM agent security,term,E,AI Security,arXiv,LLM agent security,60,YES
+E_crossref_LLM agent security,term,E,AI Security,Crossref,LLM agent security,60,YES
+E_openalex_LLM agent security,term,E,AI Security,OpenAlex,LLM agent security,60,YES
+E_arxiv_agentic AI security,term,E,AI Security,arXiv,agentic AI security,60,YES
+E_crossref_agentic AI security,term,E,AI Security,Crossref,agentic AI security,60,YES
+E_openalex_agentic AI security,term,E,AI Security,OpenAlex,agentic AI security,60,YES
+E_arxiv_autonomous agent security,term,E,AI Security,arXiv,autonomous agent security,60,YES
+E_crossref_autonomous agent security,term,E,AI Security,Crossref,autonomous agent security,60,YES
+E_openalex_autonomous agent security,term,E,AI Security,OpenAlex,autonomous agent security,60,YES
+E_arxiv_runtime security monitoring,term,E,AI Security,arXiv,runtime security monitoring,60,YES
+E_crossref_runtime security monitoring,term,E,AI Security,Crossref,runtime security monitoring,60,YES
+E_openalex_runtime security monitoring,term,E,AI Security,OpenAlex,runtime security monitoring,60,YES
+E_arxiv_information flow control LLM,term,E,AI Security,arXiv,information flow control LLM,60,YES
+E_crossref_information flow control LLM,term,E,AI Security,Crossref,information flow control LLM,60,YES
+E_openalex_information flow control LLM,term,E,AI Security,OpenAlex,information flow control LLM,60,YES
+E_arxiv_agent information flow,term,E,AI Security,arXiv,agent information flow,60,YES
+E_crossref_agent information flow,term,E,AI Security,Crossref,agent information flow,60,YES
+E_openalex_agent information flow,term,E,AI Security,OpenAlex,agent information flow,60,YES
+E_arxiv_taint analysis LLM agent,term,E,AI Security,arXiv,taint analysis LLM agent,60,YES
+E_crossref_taint analysis LLM agent,term,E,AI Security,Crossref,taint analysis LLM agent,60,YES
+E_openalex_taint analysis LLM agent,term,E,AI Security,OpenAlex,taint analysis LLM agent,60,YES
+E_arxiv_dynamic taint tracking,term,E,AI Security,arXiv,dynamic taint tracking,60,YES
+E_crossref_dynamic taint tracking,term,E,AI Security,Crossref,dynamic taint tracking,60,YES
+E_openalex_dynamic taint tracking,term,E,AI Security,OpenAlex,dynamic taint tracking,60,YES
+E_arxiv_prompt injection defense,term,E,AI Security,arXiv,prompt injection defense,60,YES
+E_crossref_prompt injection defense,term,E,AI Security,Crossref,prompt injection defense,60,YES
+E_openalex_prompt injection defense,term,E,AI Security,OpenAlex,prompt injection defense,60,YES
+E_arxiv_indirect prompt injection,term,E,AI Security,arXiv,indirect prompt injection,60,YES
+E_crossref_indirect prompt injection,term,E,AI Security,Crossref,indirect prompt injection,60,YES
+E_openalex_indirect prompt injection,term,E,AI Security,OpenAlex,indirect prompt injection,60,YES
+E_arxiv_tool-use security,term,E,AI Security,arXiv,tool-use security,60,YES
+E_crossref_tool-use security,term,E,AI Security,Crossref,tool-use security,60,YES
+E_openalex_tool-use security,term,E,AI Security,OpenAlex,tool-use security,60,YES
+E_arxiv_policy enforcement agent,term,E,AI Security,arXiv,policy enforcement agent,60,YES
+E_crossref_policy enforcement agent,term,E,AI Security,Crossref,policy enforcement agent,60,YES
+E_openalex_policy enforcement agent,term,E,AI Security,OpenAlex,policy enforcement agent,60,YES
+E_arxiv_runtime verification LLM agent,term,E,AI Security,arXiv,runtime verification LLM agent,60,YES
+E_crossref_runtime verification LLM agent,term,E,AI Security,Crossref,runtime verification LLM agent,60,YES
+E_openalex_runtime verification LLM agent,term,E,AI Security,OpenAlex,runtime verification LLM agent,60,YES
+E_arxiv_agent trace security,term,E,AI Security,arXiv,agent trace security,60,YES
+E_crossref_agent trace security,term,E,AI Security,Crossref,agent trace security,60,YES
+E_openalex_agent trace security,term,E,AI Security,OpenAlex,agent trace security,60,YES
+F_arxiv_AI agent provenance,term,F,Provenance,arXiv,AI agent provenance,60,YES
+F_crossref_AI agent provenance,term,F,Provenance,Crossref,AI agent provenance,60,YES
+F_openalex_AI agent provenance,term,F,Provenance,OpenAlex,AI agent provenance,60,YES
+F_arxiv_agent execution traces,term,F,Provenance,arXiv,agent execution traces,60,YES
+F_crossref_agent execution traces,term,F,Provenance,Crossref,agent execution traces,60,YES
+F_openalex_agent execution traces,term,F,Provenance,OpenAlex,agent execution traces,60,YES
+F_arxiv_provenance DAG,term,F,Provenance,arXiv,provenance DAG,60,YES
+F_crossref_provenance DAG,term,F,Provenance,Crossref,provenance DAG,60,YES
+F_openalex_provenance DAG,term,F,Provenance,OpenAlex,provenance DAG,60,YES
+F_arxiv_causal provenance graph,term,F,Provenance,arXiv,causal provenance graph,60,YES
+F_crossref_causal provenance graph,term,F,Provenance,Crossref,causal provenance graph,60,YES
+F_openalex_causal provenance graph,term,F,Provenance,OpenAlex,causal provenance graph,60,YES
+F_arxiv_data dependency graph,term,F,Provenance,arXiv,data dependency graph,60,YES
+F_crossref_data dependency graph,term,F,Provenance,Crossref,data dependency graph,60,YES
+F_openalex_data dependency graph,term,F,Provenance,OpenAlex,data dependency graph,60,YES
+F_arxiv_information flow graph,term,F,Provenance,arXiv,information flow graph,60,YES
+F_crossref_information flow graph,term,F,Provenance,Crossref,information flow graph,60,YES
+F_openalex_information flow graph,term,F,Provenance,OpenAlex,information flow graph,0,NO
+F_arxiv_program dependence graph,term,F,Provenance,arXiv,program dependence graph,60,YES
+F_crossref_program dependence graph,term,F,Provenance,Crossref,program dependence graph,60,YES
+F_openalex_program dependence graph,term,F,Provenance,OpenAlex,program dependence graph,0,NO
+F_arxiv_data lineage security,term,F,Provenance,arXiv,data lineage security,60,YES
+F_crossref_data lineage security,term,F,Provenance,Crossref,data lineage security,60,YES
+F_openalex_data lineage security,term,F,Provenance,OpenAlex,data lineage security,0,NO
+F_arxiv_security provenance,term,F,Provenance,arXiv,security provenance,60,YES
+F_crossref_security provenance,term,F,Provenance,Crossref,security provenance,60,YES
+F_openalex_security provenance,term,F,Provenance,OpenAlex,security provenance,0,NO
+F_arxiv_attack provenance,term,F,Provenance,arXiv,attack provenance,60,YES
+F_crossref_attack provenance,term,F,Provenance,Crossref,attack provenance,60,YES
+F_openalex_attack provenance,term,F,Provenance,OpenAlex,attack provenance,0,NO
+F_arxiv_provenance-based intrusion detection,term,F,Provenance,arXiv,provenance-based intrusion detection,60,YES
+F_crossref_provenance-based intrusion detection,term,F,Provenance,Crossref,provenance-based intrusion detection,60,YES
+F_openalex_provenance-based intrusion detection,term,F,Provenance,OpenAlex,provenance-based intrusion detection,0,NO
+F_arxiv_tool call dependency graph,term,F,Provenance,arXiv,tool call dependency graph,60,YES
+F_crossref_tool call dependency graph,term,F,Provenance,Crossref,tool call dependency graph,60,YES
+F_openalex_tool call dependency graph,term,F,Provenance,OpenAlex,tool call dependency graph,0,NO
+G_arxiv_abstract interpretation,term,G,Mathematical foundations,arXiv,abstract interpretation,60,YES
+G_crossref_abstract interpretation,term,G,Mathematical foundations,Crossref,abstract interpretation,60,YES
+G_openalex_abstract interpretation,term,G,Mathematical foundations,OpenAlex,abstract interpretation,0,NO
+G_arxiv_sound over-approximation,term,G,Mathematical foundations,arXiv,sound over-approximation,60,YES
+G_crossref_sound over-approximation,term,G,Mathematical foundations,Crossref,sound over-approximation,60,YES
+G_openalex_sound over-approximation,term,G,Mathematical foundations,OpenAlex,sound over-approximation,0,NO
+G_arxiv_fixed-point theory monotone,term,G,Mathematical foundations,arXiv,fixed-point theory monotone,60,YES
+G_crossref_fixed-point theory monotone,term,G,Mathematical foundations,Crossref,fixed-point theory monotone,60,YES
+G_openalex_fixed-point theory monotone,term,G,Mathematical foundations,OpenAlex,fixed-point theory monotone,0,NO
+G_arxiv_monotone frameworks dataflow,term,G,Mathematical foundations,arXiv,monotone frameworks dataflow,60,YES
+G_crossref_monotone frameworks dataflow,term,G,Mathematical foundations,Crossref,monotone frameworks dataflow,60,YES
+G_openalex_monotone frameworks dataflow,term,G,Mathematical foundations,OpenAlex,monotone frameworks dataflow,0,NO
+G_arxiv_data-flow analysis soundness,term,G,Mathematical foundations,arXiv,data-flow analysis soundness,60,YES
+G_crossref_data-flow analysis soundness,term,G,Mathematical foundations,Crossref,data-flow analysis soundness,60,YES
+G_openalex_data-flow analysis soundness,term,G,Mathematical foundations,OpenAlex,data-flow analysis soundness,0,NO
+G_arxiv_formal verification reachability,term,G,Mathematical foundations,arXiv,formal verification reachability,60,YES
+G_crossref_formal verification reachability,term,G,Mathematical foundations,Crossref,formal verification reachability,60,YES
+G_openalex_formal verification reachability,term,G,Mathematical foundations,OpenAlex,formal verification reachability,0,NO
+G_arxiv_lattice-based information flow,term,G,Mathematical foundations,arXiv,lattice-based information flow,60,YES
+G_crossref_lattice-based information flow,term,G,Mathematical foundations,Crossref,lattice-based information flow,60,YES
+G_openalex_lattice-based information flow,term,G,Mathematical foundations,OpenAlex,lattice-based information flow,0,NO
+G_arxiv_graph partitioning reachability,term,G,Mathematical foundations,arXiv,graph partitioning reachability,60,YES
+G_crossref_graph partitioning reachability,term,G,Mathematical foundations,Crossref,graph partitioning reachability,60,YES
+G_openalex_graph partitioning reachability,term,G,Mathematical foundations,OpenAlex,graph partitioning reachability,0,NO
+G_arxiv_space-time trade-off graph algorithm,term,G,Mathematical foundations,arXiv,space-time trade-off graph algorithm,60,YES
+G_crossref_space-time trade-off graph algorithm,term,G,Mathematical foundations,Crossref,space-time trade-off graph algorithm,60,YES
+G_openalex_space-time trade-off graph algorithm,term,G,Mathematical foundations,OpenAlex,space-time trade-off graph algorithm,0,NO
+G_arxiv_cell-probe lower bounds,term,G,Mathematical foundations,arXiv,cell-probe lower bounds,60,YES
+G_crossref_cell-probe lower bounds,term,G,Mathematical foundations,Crossref,cell-probe lower bounds,60,YES
+G_openalex_cell-probe lower bounds,term,G,Mathematical foundations,OpenAlex,cell-probe lower bounds,0,NO
+G_arxiv_streaming graph algorithms lower bound,term,G,Mathematical foundations,arXiv,streaming graph algorithms lower bound,60,YES
+G_crossref_streaming graph algorithms lower bound,term,G,Mathematical foundations,Crossref,streaming graph algorithms lower bound,60,YES
+G_openalex_streaming graph algorithms lower bound,term,G,Mathematical foundations,OpenAlex,streaming graph algorithms lower bound,0,NO
+G_arxiv_parameterized complexity graph,term,G,Mathematical foundations,arXiv,parameterized complexity graph,60,YES
+G_crossref_parameterized complexity graph,term,G,Mathematical foundations,Crossref,parameterized complexity graph,60,YES
+G_openalex_parameterized complexity graph,term,G,Mathematical foundations,OpenAlex,parameterized complexity graph,0,NO
+G_arxiv_antichain lattice boolean,term,G,Mathematical foundations,arXiv,antichain lattice boolean,60,YES
+G_crossref_antichain lattice boolean,term,G,Mathematical foundations,Crossref,antichain lattice boolean,60,YES
+G_openalex_antichain lattice boolean,term,G,Mathematical foundations,OpenAlex,antichain lattice boolean,0,NO
+G_arxiv_hitting set reduction,term,G,Mathematical foundations,arXiv,hitting set reduction,60,YES
+G_crossref_hitting set reduction,term,G,Mathematical foundations,Crossref,hitting set reduction,60,YES
+G_openalex_hitting set reduction,term,G,Mathematical foundations,OpenAlex,hitting set reduction,0,NO
+E_zenodo_AI agent security,term,E,AI Security,Zenodo,AI agent security,0,NO
+E_europepmc_AI agent security,term,E,AI Security,EuropePMC,AI agent security,60,YES
+E_github_AI agent security,term,E,AI Security,GitHub,AI agent security,60,YES
+E_zenodo_LLM agent security,term,E,AI Security,Zenodo,LLM agent security,0,NO
+E_europepmc_LLM agent security,term,E,AI Security,EuropePMC,LLM agent security,60,YES
+E_github_LLM agent security,term,E,AI Security,GitHub,LLM agent security,60,YES
+E_zenodo_agentic AI security,term,E,AI Security,Zenodo,agentic AI security,0,NO
+E_europepmc_agentic AI security,term,E,AI Security,EuropePMC,agentic AI security,60,YES
+E_github_agentic AI security,term,E,AI Security,GitHub,agentic AI security,60,YES
+E_zenodo_autonomous agent security,term,E,AI Security,Zenodo,autonomous agent security,0,NO
+E_europepmc_autonomous agent security,term,E,AI Security,EuropePMC,autonomous agent security,60,YES
+E_github_autonomous agent security,term,E,AI Security,GitHub,autonomous agent security,60,YES
+E_zenodo_runtime security monitoring,term,E,AI Security,Zenodo,runtime security monitoring,0,NO
+E_europepmc_runtime security monitoring,term,E,AI Security,EuropePMC,runtime security monitoring,60,YES
+E_github_runtime security monitoring,term,E,AI Security,GitHub,runtime security monitoring,60,YES
+E_zenodo_information flow control LLM,term,E,AI Security,Zenodo,information flow control LLM,0,NO
+E_europepmc_information flow control LLM,term,E,AI Security,EuropePMC,information flow control LLM,60,YES
+E_github_information flow control LLM,term,E,AI Security,GitHub,information flow control LLM,21,YES
+E_zenodo_agent information flow,term,E,AI Security,Zenodo,agent information flow,0,NO
+E_europepmc_agent information flow,term,E,AI Security,EuropePMC,agent information flow,60,YES
+E_github_agent information flow,term,E,AI Security,GitHub,agent information flow,60,YES
+E_zenodo_taint analysis LLM agent,term,E,AI Security,Zenodo,taint analysis LLM agent,0,NO
+E_europepmc_taint analysis LLM agent,term,E,AI Security,EuropePMC,taint analysis LLM agent,6,YES
+E_github_taint analysis LLM agent,term,E,AI Security,GitHub,taint analysis LLM agent,11,YES
+F_zenodo_AI agent provenance,term,F,Provenance,Zenodo,AI agent provenance,0,NO
+F_europepmc_AI agent provenance,term,F,Provenance,EuropePMC,AI agent provenance,60,YES
+F_github_AI agent provenance,term,F,Provenance,GitHub,AI agent provenance,60,YES
+F_zenodo_agent execution traces,term,F,Provenance,Zenodo,agent execution traces,0,NO
+F_europepmc_agent execution traces,term,F,Provenance,EuropePMC,agent execution traces,60,YES
+F_github_agent execution traces,term,F,Provenance,GitHub,agent execution traces,60,YES
+F_zenodo_provenance DAG,term,F,Provenance,Zenodo,provenance DAG,0,NO
+F_europepmc_provenance DAG,term,F,Provenance,EuropePMC,provenance DAG,60,YES
+F_github_provenance DAG,term,F,Provenance,GitHub,provenance DAG,60,YES
+F_zenodo_causal provenance graph,term,F,Provenance,Zenodo,causal provenance graph,0,NO
+F_europepmc_causal provenance graph,term,F,Provenance,EuropePMC,causal provenance graph,60,YES
+F_github_causal provenance graph,term,F,Provenance,GitHub,causal provenance graph,19,YES
+F_zenodo_data dependency graph,term,F,Provenance,Zenodo,data dependency graph,0,NO
+F_europepmc_data dependency graph,term,F,Provenance,EuropePMC,data dependency graph,60,YES
+F_github_data dependency graph,term,F,Provenance,GitHub,data dependency graph,60,YES
+F_zenodo_information flow graph,term,F,Provenance,Zenodo,information flow graph,0,NO
+F_europepmc_information flow graph,term,F,Provenance,EuropePMC,information flow graph,60,YES
+F_github_information flow graph,term,F,Provenance,GitHub,information flow graph,60,YES
+F_zenodo_program dependence graph,term,F,Provenance,Zenodo,program dependence graph,0,NO
+F_europepmc_program dependence graph,term,F,Provenance,EuropePMC,program dependence graph,60,YES
+F_github_program dependence graph,term,F,Provenance,GitHub,program dependence graph,47,YES
+F_zenodo_data lineage security,term,F,Provenance,Zenodo,data lineage security,0,NO
+F_europepmc_data lineage security,term,F,Provenance,EuropePMC,data lineage security,60,YES
+F_github_data lineage security,term,F,Provenance,GitHub,data lineage security,30,YES
+A_zbmath_graph reachability,term,A,Reachability,zbMATH,graph reachability,0,NO
+A_zbmath_dynamic reachability,term,A,Reachability,zbMATH,dynamic reachability,0,NO
+A_zbmath_incremental reachability,term,A,Reachability,zbMATH,incremental reachability,0,NO
+A_zbmath_decremental reachability,term,A,Reachability,zbMATH,decremental reachability,0,NO
+A_zbmath_fully dynamic reachability,term,A,Reachability,zbMATH,fully dynamic reachability,0,NO
+A_zbmath_directed acyclic graph reachability,term,A,Reachability,zbMATH,directed acyclic graph reachability,0,NO
+A_zbmath_transitive closure,term,A,Reachability,zbMATH,transitive closure,0,NO
+A_zbmath_dynamic transitive closure,term,A,Reachability,zbMATH,dynamic transitive closure,0,NO
+A_zbmath_reachability oracle,term,A,Reachability,zbMATH,reachability oracle,0,NO
+A_zbmath_reachability indexing,term,A,Reachability,zbMATH,reachability indexing,0,NO
+G_zbmath_abstract interpretation,term,G,Mathematical foundations,zbMATH,abstract interpretation,0,NO
+G_zbmath_sound over-approximation,term,G,Mathematical foundations,zbMATH,sound over-approximation,0,NO
+G_zbmath_fixed-point theory monotone,term,G,Mathematical foundations,zbMATH,fixed-point theory monotone,0,NO
+G_zbmath_monotone frameworks dataflow,term,G,Mathematical foundations,zbMATH,monotone frameworks dataflow,0,NO
+G_zbmath_data-flow analysis soundness,term,G,Mathematical foundations,zbMATH,data-flow analysis soundness,0,NO
+G_zbmath_formal verification reachability,term,G,Mathematical foundations,zbMATH,formal verification reachability,0,NO
+G_zbmath_lattice-based information flow,term,G,Mathematical foundations,zbMATH,lattice-based information flow,0,NO
+G_zbmath_graph partitioning reachability,term,G,Mathematical foundations,zbMATH,graph partitioning reachability,0,NO
+G_zbmath_space-time trade-off graph algorithm,term,G,Mathematical foundations,zbMATH,space-time trade-off graph algorithm,0,NO
+G_zbmath_cell-probe lower bounds,term,G,Mathematical foundations,zbMATH,cell-probe lower bounds,0,NO
+BQ01_arxiv,boolean,A+B,BOOLEAN,arXiv,"(""label-constrained reachability"" OR ""path-constrained reachability"") AND (""dynamic"" OR ""incremental"") AND (""index"" OR ""oracle"")",0,NO
+BQ01_crossref,boolean,A+B,BOOLEAN,Crossref,"(""label-constrained reachability"" OR ""path-constrained reachability"") AND (""dynamic"" OR ""incremental"") AND (""index"" OR ""oracle"")",60,YES
+BQ01_openalex,boolean,A+B,BOOLEAN,OpenAlex,"(""label-constrained reachability"" OR ""path-constrained reachability"") AND (""dynamic"" OR ""incremental"") AND (""index"" OR ""oracle"")",0,NO
+BQ02_arxiv,boolean,A+C,BOOLEAN,arXiv,"(""reachability index"" OR ""reachability filter"") AND (""sound negative"" OR ""one-sided error"" OR ""absence certificate"")",0,NO
+BQ02_crossref,boolean,A+C,BOOLEAN,Crossref,"(""reachability index"" OR ""reachability filter"") AND (""sound negative"" OR ""one-sided error"" OR ""absence certificate"")",60,YES
+BQ02_openalex,boolean,A+C,BOOLEAN,OpenAlex,"(""reachability index"" OR ""reachability filter"") AND (""sound negative"" OR ""one-sided error"" OR ""absence certificate"")",0,NO
+BQ03_arxiv,boolean,E+F,BOOLEAN,arXiv,"(""AI agent"" OR ""LLM agent"") AND (""information flow"" OR ""taint analysis"" OR ""provenance"")",0,NO
+BQ03_crossref,boolean,E+F,BOOLEAN,Crossref,"(""AI agent"" OR ""LLM agent"") AND (""information flow"" OR ""taint analysis"" OR ""provenance"")",60,YES
+BQ03_openalex,boolean,E+F,BOOLEAN,OpenAlex,"(""AI agent"" OR ""LLM agent"") AND (""information flow"" OR ""taint analysis"" OR ""provenance"")",0,NO
+BQ04_arxiv,boolean,A+C+D,BOOLEAN,arXiv,"(""incremental reachability"" OR ""dynamic transitive closure"") AND (""memory budget"" OR ""partial index"" OR ""bounded space"")",0,NO
+BQ04_crossref,boolean,A+C+D,BOOLEAN,Crossref,"(""incremental reachability"" OR ""dynamic transitive closure"") AND (""memory budget"" OR ""partial index"" OR ""bounded space"")",60,YES
+BQ04_openalex,boolean,A+C+D,BOOLEAN,OpenAlex,"(""incremental reachability"" OR ""dynamic transitive closure"") AND (""memory budget"" OR ""partial index"" OR ""bounded space"")",0,NO
+BQ05_arxiv,boolean,B+D,BOOLEAN,arXiv,"(""label constrained"" OR ""path constrained"") AND (""incremental"" OR ""fully dynamic"") AND (""partial"" OR ""sound"")",1,YES
+BQ05_crossref,boolean,B+D,BOOLEAN,Crossref,"(""label constrained"" OR ""path constrained"") AND (""incremental"" OR ""fully dynamic"") AND (""partial"" OR ""sound"")",60,YES
+BQ05_openalex,boolean,B+D,BOOLEAN,OpenAlex,"(""label constrained"" OR ""path constrained"") AND (""incremental"" OR ""fully dynamic"") AND (""partial"" OR ""sound"")",0,NO
+BQ06_arxiv,boolean,C+G,BOOLEAN,arXiv,"(""sound over-approximation"" OR ""monotone framework"") AND (""absence"" OR ""non-reachability"") AND (""certificate"" OR ""index"")",0,NO
+BQ06_crossref,boolean,C+G,BOOLEAN,Crossref,"(""sound over-approximation"" OR ""monotone framework"") AND (""absence"" OR ""non-reachability"") AND (""certificate"" OR ""index"")",60,YES
+BQ06_openalex,boolean,C+G,BOOLEAN,OpenAlex,"(""sound over-approximation"" OR ""monotone framework"") AND (""absence"" OR ""non-reachability"") AND (""certificate"" OR ""index"")",0,NO
+BQ07_arxiv,boolean,E+C,BOOLEAN,arXiv,"(""runtime monitoring"" OR ""policy enforcement"") AND (""LLM agent"" OR ""tool call"") AND (""certified"" OR ""sound"" OR ""guarantee"")",0,NO
+BQ07_crossref,boolean,E+C,BOOLEAN,Crossref,"(""runtime monitoring"" OR ""policy enforcement"") AND (""LLM agent"" OR ""tool call"") AND (""certified"" OR ""sound"" OR ""guarantee"")",60,YES
+BQ07_openalex,boolean,E+C,BOOLEAN,OpenAlex,"(""runtime monitoring"" OR ""policy enforcement"") AND (""LLM agent"" OR ""tool call"") AND (""certified"" OR ""sound"" OR ""guarantee"")",0,NO
+BQ08_arxiv,boolean,A+B+G,BOOLEAN,arXiv,"(""path constrained reachability"" OR ""label constrained"") AND (""partial index"" OR ""bounded space"") AND (""lower bound"" OR ""trade-off"")",0,NO
+BQ08_crossref,boolean,A+B+G,BOOLEAN,Crossref,"(""path constrained reachability"" OR ""label constrained"") AND (""partial index"" OR ""bounded space"") AND (""lower bound"" OR ""trade-off"")",60,YES
+BQ08_openalex,boolean,A+B+G,BOOLEAN,OpenAlex,"(""path constrained reachability"" OR ""label constrained"") AND (""partial index"" OR ""bounded space"") AND (""lower bound"" OR ""trade-off"")",0,NO
+BQ09_arxiv,boolean,D+G,BOOLEAN,arXiv,"(""incremental"" OR ""dynamic"") AND (""fixpoint"" OR ""worklist"") AND (""label"" OR ""provenance"")",0,NO
+BQ09_crossref,boolean,D+G,BOOLEAN,Crossref,"(""incremental"" OR ""dynamic"") AND (""fixpoint"" OR ""worklist"") AND (""label"" OR ""provenance"")",60,YES
+BQ09_openalex,boolean,D+G,BOOLEAN,OpenAlex,"(""incremental"" OR ""dynamic"") AND (""fixpoint"" OR ""worklist"") AND (""label"" OR ""provenance"")",0,NO
+BQ10_arxiv,boolean,F+E,BOOLEAN,arXiv,"(""provenance graph"" OR ""dependency graph"") AND (""agent"" OR ""LLM"") AND (""runtime"" OR ""monitoring"" OR ""security"")",0,NO
+BQ10_crossref,boolean,F+E,BOOLEAN,Crossref,"(""provenance graph"" OR ""dependency graph"") AND (""agent"" OR ""LLM"") AND (""runtime"" OR ""monitoring"" OR ""security"")",60,YES
+BQ10_openalex,boolean,F+E,BOOLEAN,OpenAlex,"(""provenance graph"" OR ""dependency graph"") AND (""agent"" OR ""LLM"") AND (""runtime"" OR ""monitoring"" OR ""security"")",0,NO
+BQ11_arxiv,boolean,A+D+G,BOOLEAN,arXiv,"(""reachability"" OR ""transitive closure"") AND (""streaming"" OR ""amortised"") AND (""lower bound"" OR ""space"")",0,NO
+BQ11_crossref,boolean,A+D+G,BOOLEAN,Crossref,"(""reachability"" OR ""transitive closure"") AND (""streaming"" OR ""amortised"") AND (""lower bound"" OR ""space"")",60,YES
+BQ11_openalex,boolean,A+D+G,BOOLEAN,OpenAlex,"(""reachability"" OR ""transitive closure"") AND (""streaming"" OR ""amortised"") AND (""lower bound"" OR ""space"")",0,NO
+BQ12_arxiv,boolean,C+E,BOOLEAN,arXiv,"(""absence certificate"" OR ""certified absence"" OR ""sound negative"") AND (""security"" OR ""taint"" OR ""access control"")",0,NO
+BQ12_crossref,boolean,C+E,BOOLEAN,Crossref,"(""absence certificate"" OR ""certified absence"" OR ""sound negative"") AND (""security"" OR ""taint"" OR ""access control"")",60,YES
+BQ12_openalex,boolean,C+E,BOOLEAN,OpenAlex,"(""absence certificate"" OR ""certified absence"" OR ""sound negative"") AND (""security"" OR ""taint"" OR ""access control"")",0,NO
+DS_huggingface_agent execution trace,dataset,D,DATASET,HuggingFace,agent execution trace,1,YES
+DS_zenodo_agent execution trace,dataset,D,DATASET,Zenodo,agent execution trace,0,NO
+DS_github_agent execution trace,dataset,D,DATASET,GitHub,agent execution trace,60,YES
+DS_huggingface_llm tool use trajectory,dataset,D,DATASET,HuggingFace,llm tool use trajectory,0,NO
+DS_zenodo_llm tool use trajectory,dataset,D,DATASET,Zenodo,llm tool use trajectory,0,NO
+DS_github_llm tool use trajectory,dataset,D,DATASET,GitHub,llm tool use trajectory,40,YES
+DS_huggingface_taint analysis benchmark,dataset,D,DATASET,HuggingFace,taint analysis benchmark,0,NO
+DS_zenodo_taint analysis benchmark,dataset,D,DATASET,Zenodo,taint analysis benchmark,0,NO
+DS_github_taint analysis benchmark,dataset,D,DATASET,GitHub,taint analysis benchmark,14,YES
+DS_huggingface_provenance graph dataset,dataset,D,DATASET,HuggingFace,provenance graph dataset,0,NO
+DS_zenodo_provenance graph dataset,dataset,D,DATASET,Zenodo,provenance graph dataset,0,NO
+DS_github_provenance graph dataset,dataset,D,DATASET,GitHub,provenance graph dataset,22,YES
+DS_huggingface_agent security benchmark,dataset,D,DATASET,HuggingFace,agent security benchmark,4,YES
+DS_zenodo_agent security benchmark,dataset,D,DATASET,Zenodo,agent security benchmark,0,NO
+DS_github_agent security benchmark,dataset,D,DATASET,GitHub,agent security benchmark,60,YES
+DS_huggingface_prompt injection benchmark,dataset,D,DATASET,HuggingFace,prompt injection benchmark,6,YES
+DS_zenodo_prompt injection benchmark,dataset,D,DATASET,Zenodo,prompt injection benchmark,0,NO
+DS_github_prompt injection benchmark,dataset,D,DATASET,GitHub,prompt injection benchmark,60,YES
+DS_huggingface_information flow dataset,dataset,D,DATASET,HuggingFace,information flow dataset,0,NO
+DS_zenodo_information flow dataset,dataset,D,DATASET,Zenodo,information flow dataset,0,NO
+DS_github_information flow dataset,dataset,D,DATASET,GitHub,information flow dataset,60,YES
+DS_huggingface_causal dependency graph,dataset,D,DATASET,HuggingFace,causal dependency graph,1,YES
+DS_zenodo_causal dependency graph,dataset,D,DATASET,Zenodo,causal dependency graph,0,NO
+DS_github_causal dependency graph,dataset,D,DATASET,GitHub,causal dependency graph,28,YES

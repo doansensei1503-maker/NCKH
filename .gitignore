@@ -186,6 +186,12 @@ AI_SECURITY_RESEARCH_2027/_tools/pool.json
 # Local scratch and audit working notes.
 AI_SECURITY_RESEARCH_2027/**/_scratch_*.md
 *.log
+*.err
+
+# Audit tool caches -- mirrors of public open datasets, re-fetchable via
+# _tools/audit/fetch_scimago_mirror.py. Kept out of the repository so the
+# committed artefacts remain the research output, not the tool's scratch.
+AI_SECURITY_RESEARCH_2027/_tools/audit/_cache/
 
 # ---------------------------------------------------------------------------
 # Secrets scanner output -- reports may quote credential-shaped strings.
