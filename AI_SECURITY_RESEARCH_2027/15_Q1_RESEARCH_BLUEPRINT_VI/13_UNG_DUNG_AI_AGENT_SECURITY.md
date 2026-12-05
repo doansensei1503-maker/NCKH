@@ -204,6 +204,16 @@ Truy vấn: *"Có đường đi nào từ nguồn `pii` đến sink `write_file`
 >
 > **Hai câu hỏi này khác nhau**, và chỉ câu thứ nhất nằm trong phạm vi đề tài.
 >
+> **Đính chính Phase 51.** Vì Mô hình A là ngữ nghĩa **bao hàm**, câu hỏi thực tế của đề tài là
+> *"có đường đi nào mà **mọi** nhãn đều được phép không?"*. Khi **không** có đường đi như vậy,
+> đề tài **chứng nhận** (suy ra âm tính) — và việc chứng nhận đó dựa trên **biến tóm tắt tối thiểu**
+> \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) (antichain **tối thiểu**), không phải tóm tắt siêu
+> xấp xỉ (tối đa). Với Mô hình B/taint, ngược lại, chỉ cần **một** nhãn
+> `tainted` xuất hiện là đủ — đó là câu hỏi dễ hơn nhiều, và **không** phải bài toán của đề tài.
+>
+> Vì vậy bài báo **phải** phân biệt hai câu hỏi trên, và **không** được dùng kết quả của TTP
+> (dương tính giả, không chứng nhận) để nói rằng đề tài này "đã giải quyết" taint-tracking.
+>
 > Tuy nhiên — và đây là điểm đáng chú ý — với chính sách \(S = \mathcal{L} \setminus \{\texttt{tainted}\}\),
 > câu hỏi Mô hình A *"có đường đi chỉ dùng nhãn không phải `tainted` không?"* là câu hỏi **hữu ích**
 > trong giám sát: nó tìm ra các luồng **sạch** — những luồng mà ta có thể cho phép đi qua.

@@ -1,4 +1,4 @@
-# EXECUTION STATUS — BỘ KHUNG Q1 (Phase 33–50)
+# EXECUTION STATUS — BỘ KHUNG Q1 (Phase 33–51)
 
 > **Cập nhật:** 05/12/2026
 > **Ngôn ngữ:** tiếng Việt.
@@ -43,8 +43,9 @@
 | — | `FINAL_Q1_RESEARCH_BLUEPRINT_VI.md` | **HOÀN THÀNH** | 360 | Phase 48 — tài liệu tổng hợp chính |
 | — | `README.md` | **HOÀN THÀNH** | 149 | Phase 48 — hướng dẫn đọc theo vai trò |
 | — | `EXECUTION_STATUS_VI.md` | **HOÀN THÀNH** | — | Tài liệu này |
+| — | `SEMANTIC_CONSISTENCY_AUDIT.md` | **HOÀN THÀNH** | 587 | **Phase 51** — kiểm toán mâu thuẫn Model A/B; bảng so sánh 12 tiêu chí; phân tích antichain; quyết định + điều kiện |
 
-**Tổng: 25/25 file — 6.582 dòng, ≈601 KB.**
+**Tổng: 26 file — ≈6.9k dòng.** (Con số dòng của 25 file gốc giữ nguyên ở bảng trên.)
 
 ---
 
@@ -70,6 +71,7 @@
 | **48** | Tạo bộ khung chính thức | **HOÀN THÀNH** — 25/25 file |
 | **49** | Giới hạn vai trò của AI | **ÁP DỤNG xuyên suốt** — nhãn trạng thái 7 loại trong `20_...` §0; ranh giới trong `19_...` |
 | **50** | Kiểm tra, bàn giao, đồng bộ GitHub | **HOÀN THÀNH** — xem §6 |
+| **51** | **Kiểm toán & sửa mâu thuẫn ngữ nghĩa Model A / Model B** | **HOÀN THÀNH** — `SEMANTIC_CONSISTENCY_AUDIT.md`; đồng bộ `01_`, `02_`, `03_`, `05_`, `07_`, `09_`, `12_`, `FINAL_`, `README_`, file này. Xem §3.1 và §7 |
 
 ---
 
@@ -77,7 +79,7 @@
 
 | # | Quyết định | Chọn | Lý do |
 |---|---|---|---|
-| Q-1 | Ngữ nghĩa ràng buộc nhãn | **Mô hình A** (`Λ(π) ⊆ S`) | Cơ chế antichain chỉ hoạt động với mô hình A. Có tiền lệ mạnh |
+| Q-1 | Ngữ nghĩa ràng buộc nhãn | **Mô hình A** (`Λ(π) ⊆ S`) | **Sửa theo Phase 51:** lý do cũ ("chỉ Mô hình A dùng được antichain") là **sai** — Mô hình B cũng dùng được antichain theo chiều tối thiểu (0/5000 sai). Lý do đúng: **NP-completeness** của Mô hình B + **tính độc lập chính sách (P10)** + tiền lệ mạnh. Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §6.2 |
 | Q-2 | Mô hình cập nhật | **U1: vertex-append theo thứ tự tôpô** (U2 = mở rộng tùy chọn) | Khớp provenance agent, khớp SEA 2025, giữ bất biến tóm tắt |
 | Q-3 | Trục tối ưu | **Tỉ lệ chứng nhận dưới ngân sách bộ nhớ** | Biến "sub-quadratic" mơ hồ thành đại lượng tối ưu hoá đo được |
 | Q-4 | Số RQ | **3** | RQ5 cũ hạ thành điều kiện bác bỏ của RQ1; RQ4 cũ thành phép đo của RQ2 |
@@ -88,6 +90,9 @@
 | Q-9 | Cấu trúc định lý trong bài | **T1 + T4 là định lý; T2, T3 xuống cấp bổ đề** | Theo khuyến nghị R1-8 |
 | Q-10 | Hệ thống xếp hạng dùng để báo cáo quartile | **SCImago 2025, ghi rõ hệ thống** | SJR ≠ JCR ≠ CiteScore; không được ghi "JCR quartile" |
 | Q-11 | Trạng thái tổng thể | **CONDITIONAL GO** | Phụ thuộc G2 — đọc 4 bài quyết định trước 23/01/2027 |
+| **Q-12** | **Biến tóm tắt cho âm tính sound** | **Một biến duy nhất**: \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) — antichain **tối thiểu**, dùng cho **cả hai** chiều | **Phase 51 (vòng 2–3).** Tóm tắt siêu xấp xỉ (tối đa) **không** suy ra được phép dương tính — sai **1 809/3 412 (53,02 %)** mẫu. Tóm tắt **tối thiểu**: **0 sai** ở cả hai chiều (dương 0/3 412, âm 0/2 224). Toàn bộ P1–P8, T1, E-1..E-12 đã được viết lại theo thiết kế **một** biến |
+| **Q-13** | **Chứng nhận âm tính dựa trên biến nào** | **Cùng một biến**: \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) | **Phase 51 (vòng 3).** T1 (và P2, P4) dựa trên **một** biến tối thiểu, dùng cho **cả hai** chiều. Nhánh dự phòng: biến **upward-closed** đơn nhất \(S^{\uparrow}\) (tra cứu \(O(1)\) nhưng đánh đổi bộ nhớ cấp số mờ) |
+| **Q-14** | **Tuyên bố "Model B không dùng được antichain"** | **REFUTED CLAIM** | **Phase 51.** Bị bác bỏ bằng kiểm chứng trực tiếp (0/5000 sai). Không được lặp lại trong bài báo |
 
 ---
 
@@ -100,6 +105,9 @@
 | **T3** | Kỹ thuật phân tích của SEA 2025 chuyển được nguyên vẹn sang trường hợp có nhãn | Trung bình–cao | `07_...` §5.7 |
 | **P5** | Không tồn tại `FRESH` đạt cả ba yêu cầu | Trung bình | `07_...` §2 (P5) |
 | **P2** | Join không bảo toàn siêu xấp xỉ → T1 không chứng minh được | Trung bình | `07_...` §2 (P2) |
+| **P2-51** | **Join trên tóm tắt tối thiểu không bảo toàn bao hàm** (522/20 000 vi phạm) nhưng **vẫn** bảo toàn âm tính sound (0/20 000 sai) | Trung bình | `07_...` §2 (P2⁻); `SEMANTIC_CONSISTENCY_AUDIT.md` §2.4 |
+| **F-04** | **Dùng nhầm biến tóm tắt** — lập luận âm tính sound (hoặc dương tính) trên tóm tắt **tối đa** | **Cao** (đã xảy ra trong bản nháp) | `07_...` §1 (D-4), §2; `03_...` §1.5; `05_...` H1-a |
+| **NP-51** | Mô hình B (không rút gọn) là **NP-complete** trên DAG → củng cố lựa chọn Mô hình A | — | `SEMANTIC_CONSISTENCY_AUDIT.md` §6.2 |
 | **R-N-01** | Mô hình A quá dễ → bài toán suy biến | Cao | `17_...` §2; Q-7 |
 | **R-N-02** | Mô hình U1 quá dễ → chỉ là tính lại closure | Trung bình | `17_...` §2 |
 | **R-N-05** | Đóng góp bị thu nhỏ quá | Trung bình | `17_...` §2; Q-8 |
@@ -133,7 +141,7 @@ Tóm tắt — chi tiết ở `19_CONG_VIEC_TAC_GIA_PHAI_TU_NGHIEN_CU.md`.
 
 | # | Hạng mục | Phương pháp | Trạng thái |
 |---|---|---|---|
-| 1 | Tính nhất quán toán học | Đối chiếu Model A/B, U1/U2 giữa `02_`, `03_`, `07_`, `12_`, `13_` | ✅ |
+| 1 | Tính nhất quán toán học | Đối chiếu Model A/B, U1/U2 giữa `02_`, `03_`, `07_`, `12_`, `13_` | ✅ — **Phase 51 đã kiểm toán lại và sửa 6 lỗi** (xem §3.1); quét tự động `phase51_final_scan.py`: **0 lỗi, 0 cảnh báo** trên 25 file |
 | 2 | Tính nhất quán phạm vi | IN/OUT OF SCOPE trong `02_` khớp `03_`, `13_`, `17_` | ✅ |
 | 3 | Tính nhất quán giữa các RQ | RQ1–RQ3 trong `04_` khớp `05_`, `17_` §6, `18_` §3.2 | ✅ |
 | 4 | Định nghĩa soundness | `03_` §4 + `07_` T1 + `08_` §2 — cùng một phát biểu | ✅ |
@@ -176,3 +184,18 @@ Tóm tắt — chi tiết ở `19_CONG_VIEC_TAC_GIA_PHAI_TU_NGHIEN_CU.md`.
 |---|---|
 | 05/12/2026 | **Lần 1.** Tạo. Hoàn thành Phase 33–37. 5/25 file. 6 quyết định đã chốt. 5 rủi ro lớn đã xác định. |
 | 05/12/2026 | **Lần 2.** Hoàn thành Phase 38–50. **25/25 file** (6.582 dòng, ≈601 KB). 11 quyết định đã chốt (thêm Q-7..Q-11). 10 rủi ro lớn. 9 tiêu chí giết K1–K9 + 8 cổng G1–G8. 24 điều kiện khắc phục từ phản biện 3 reviewer. Trạng thái: **CONDITIONAL GO**. |
+| 05/12/2026 | **Lần 3 — Phase 51: Kiểm toán & sửa mâu thuẫn ngữ nghĩa Model A / Model B.** Tạo `SEMANTIC_CONSISTENCY_AUDIT.md`. Phát hiện **4 lỗi** ngữ nghĩa mức định nghĩa (xem §3.1) và sửa tại `01_`, `02_`, `03_`, `05_`, `07_`, `09_`, `12_`, `FINAL_`, `README_`. Thêm **Q-12..Q-14**. Tách toàn bộ chuỗi bổ đề theo chiều \(+\)/\(-\). Bác bỏ tuyên bố *"Model B không dùng được antichain"*. Trạng thái vẫn: **CONDITIONAL GO**. |
+| 05/12/2026 | **Lần 4 — Phase 51 (vòng cuối): khép kín 2 lỗi còn lại + quét tự động.** (i) **M-5/E-6**: mã giả oracle A trong `12_` trả TRUE cho đường đi rỗng → sửa thành đếm số cạnh \(k\), chỉ TRUE khi \(k\ge 1\); **OC-3** đổi thành \(s=t\Rightarrow\) FALSE, thêm **OC-3b**. (ii) Xác nhận lại toàn bộ số liệu bằng `phase51_verify_v2.py` (không đổi). (iii) Viết và chạy `phase51_final_scan.py` — quét 25 file: bảng, công thức Model B gán nhầm nhãn, `PROVEN` không chứng minh, hai biến \(S^+\)/\(S^-\), số liệu cũ, quy ước đường đi rỗng, mã giả oracle → **0 lỗi, 0 cảnh báo**. §3.1 nâng từ **4** lỗi lên **6**. Trạng thái vẫn: **CONDITIONAL GO**. |
+
+---
+
+## 3.1. Sáu lỗi ngữ nghĩa tìm được trong Phase 51
+
+| # | Lỗi | Nơi | Sửa bằng |
+|---|---|---|---|
+| **E-1** | §1.4 dùng công thức **Mô hình B** (\(P\subseteq\Lambda(\pi)\)) nhưng gọi là "Mô hình A" | `03_...` §1.4 | Viết lại theo \(\Lambda(\pi)\subseteq P\); thêm §1.5 |
+| **E-2** | Bảng Singleton / Conjunctive mô tả nhãn **bắt buộc** phải xuất hiện | `03_...` §1.4, `02_...` §2 | Sửa thành "tập nhãn **được phép**" |
+| **E-3** | D-3 (và P1–P8, T1, E-1..E-12) dùng ngữ nghĩa **Mô hình B**; tóm tắt **siêu xấp xỉ** bị lấy làm cơ sở của âm tính sound | `07_...` | **Đã sửa (vòng 3)**: D-4 là **một** biến tối thiểu; P1–P8 viết lại trên biến đó; T1 dựa trên \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) |
+| **E-4** | Tuyên bố *"Mô hình B không biểu diễn được bằng antichain"* | `01_...`, `02_...`, `03_...` | **REFUTED CLAIM** — bằng chứng trực tiếp (0/5000 sai) |
+| **E-5** | **Quy ước đường đi rỗng** chưa chốt: đường đi rỗng có \(\Lambda=\emptyset\subseteq S\) cho **mọi** \(S\) → **không tồn tại** truy vấn âm → âm tính sound **vô nghĩa** (kiểm chứng: 0/6 000 truy vấn âm khi bao gồm đường đi rỗng) | `07_...`, `03_...` §1.5, `12_...` | **Đã sửa (vòng 2)**: chốt \(\mathcal{F}[v]\) chỉ gồm đường đi **≥ 1 cạnh**; ghi **E-9..E-12** trong `07_` |
+| **E-6** | **Mã giả oracle A** trả TRUE cho đường đi rỗng (`if v == t: return TRUE`) → vi phạm quy ước, và phá vỡ tính độc lập của oracle A/B (OC-1) | `12_...` §1.2, §1.4 | **Đã sửa (vòng cuối)**: oracle A đếm số cạnh \(k\), chỉ TRUE khi \(k\ge 1\); **OC-3** sửa thành \(s=t\Rightarrow\) FALSE; thêm **OC-3b** |

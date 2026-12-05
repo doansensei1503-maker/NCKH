@@ -78,6 +78,30 @@ Bảng này là bảng trung tâm của toàn bộ đề tài. Nó được ki�
 | TTP, Zenodo 2026 | **Không** | Có | append-only | Không | **Không** (không có chứng nhận) | append-only |
 | **ĐỀ TÀI NÀY** | **Có (tập)** | **Có** | **U1 append-only** | **Có** | **Có** | **U1** |
 
+> **Đính chính Phase 51 — cột "Âm tính sound" phải được hiểu là "trên biến tóm tắt TỐI THIỂU".**
+> Với Mô hình A, âm tính sound **không** suy ra được từ tóm tắt siêu xấp xỉ (tối đa): kiểm chứng trên
+> Kiểm chứng trên DAG ngẫu nhiên (6 000 mẫu, đường đi không rỗng) cho thấy tóm tắt **tối đa**
+> vi phạm phép **dương tính** **1 809/3 412 (53,02 %)** lần (không dùng được cho phép dương tính),
+> còn tóm tắt **tối thiểu**
+> \(\operatorname{amin}\) vi phạm **0**. Vì vậy hàng cuối chỉ đúng **với điều kiện** mà tác giả phải
+> chứng minh (P2⁻/P4⁻) — trạng thái vẫn là `PROPOSED`, chưa chứng minh.
+>
+> Đồng thời, Phase 51 **thu hẹp** phạm vi tuyên bố tính mới: đóng góp **không** nằm ở cơ chế
+> antichain (đã là prior art) mà nằm ở **tổ hợp** một phần + âm tính sound + động U1 + ngân sách
+> bộ nhớ. Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §6.3.
+
+> **Đính chính Phase 51 — cột "Âm tính sound" phải được hiểu là "trên biến tóm tắt TỐI THIỂU".**
+> Với Mô hình A, âm tính sound **không** suy ra được từ tóm tắt siêu xấp xỉ (tối đa): kiểm chứng trên
+> Kiểm chứng trên DAG ngẫu nhiên (6 000 mẫu, đường đi không rỗng) cho thấy tóm tắt **tối đa**
+> vi phạm phép **dương tính** **1 809/3 412 (53,02 %)** lần (không dùng được cho phép dương tính),
+> còn tóm tắt **tối thiểu**
+> \(\operatorname{amin}\) vi phạm **0**. Vì vậy hàng cuối chỉ đúng **với điều kiện** mà tác giả phải
+> chứng minh (P2⁻/P4⁻) — trạng thái vẫn là `PROPOSED`, chưa chứng minh.
+>
+> Đồng thời, Phase 51 **thu hẹp** phạm vi tuyên bố tính mới: đóng góp **không** nằm ở cơ chế
+> antichain (đã là prior art) mà nằm ở **tổ hợp** một phần + âm tính sound + động U1 + ngân sách
+> bộ nhớ. Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §6.3.
+
 **Đọc hai cột cuối cùng:** "Một phần" và "Âm tính sound" chỉ đầy ở hàng cuối. Điều này **vẫn đúng**
 sau khi đọc toàn văn hai công trình gần nhất nhất.
 

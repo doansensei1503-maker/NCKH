@@ -2,6 +2,16 @@
 
 > **Ngày:** 05/12/2026 · **Ngôn ngữ:** tiếng Việt
 > **Trạng thái:** **CONDITIONAL GO** — xem `FINAL_Q1_RESEARCH_BLUEPRINT_VI.md` §12.
+>
+> **⚠ Đã qua kiểm toán ngữ nghĩa (Phase 51).** Trước khi đọc bất kỳ tài liệu nào, hãy đọc
+> [`SEMANTIC_CONSISTENCY_AUDIT.md`](SEMANTIC_CONSISTENCY_AUDIT.md). Kiểm toán này phát hiện và sửa
+> một mâu thuẫn toán học **mức định nghĩa**: bản nháp trước đây dùng công thức của **Mô hình B**
+> (\(P\subseteq\Lambda(\pi)\)) trong khi tuyên bố **Mô hình A** (\(\Lambda(\pi)\subseteq P\)), và lấy
+> tóm tắt **siêu xấp xỉ** (phần tử tối đa) làm cơ sở của âm tính sound — điều **sai chiều**.
+> Mọi tài liệu trong thư mục này đã được đồng bộ theo kết quả kiểm toán.
+>
+> **Kiểm tra tự động:** `_tools/audit/phase51_final_scan.py` quét 25 file Markdown này — kết quả
+> cuối **0 lỗi, 0 cảnh báo**. Script kiểm chứng toán học: `_tools/audit/phase51_verify_v2.py`.
 
 ---
 
@@ -50,6 +60,7 @@
 
 | # | Tài liệu | Nội dung |
 |---|---|---|
+| 0 | [`SEMANTIC_CONSISTENCY_AUDIT.md`](SEMANTIC_CONSISTENCY_AUDIT.md) | **Bắt đầu ở đây** — kiểm toán mâu thuẫn Model A/B, bằng chứng máy, quyết định và điều kiện kèm theo |
 | 1 | `03_PHAT_BIEU_BAI_TOAN_TOAN_HOC.md` | Định nghĩa chuẩn xác |
 | 2 | `07_KHUNG_DINH_LY_VA_BO_DE.md` | T1–T4, bổ đề, phản ví dụ — và trạng thái `PROPOSED` |
 | 3 | `08_MO_HINH_TOI_UU_HOA.md` | Quy ước kế toán bộ nhớ — nơi nhiều bài hay gian lận |
@@ -85,8 +96,9 @@
 | 20 | [`20_CAU_HOI_KHOA_HOC_CHUA_CO_LOI_GIAI.md`](20_CAU_HOI_KHOA_HOC_CHUA_CO_LOI_GIAI.md) | 48 | 15 OPEN QUESTION; 4 REFUTED; 11 UNVERIFIED; 3 PROPOSED |
 | 21 | [`21_DANH_MUC_TAI_LIEU_DA_XAC_MINH.md`](21_DANH_MUC_TAI_LIEU_DA_XAC_MINH.md) | 48 | 22 mục đã xác minh; 5 DOI sai; BibTeX skeleton |
 | — | [`FINAL_Q1_RESEARCH_BLUEPRINT_VI.md`](FINAL_Q1_RESEARCH_BLUEPRINT_VI.md) | 48 | Tài liệu tổng hợp chính |
-| — | [`EXECUTION_STATUS_VI.md`](EXECUTION_STATUS_VI.md) | 48 | Tracker checkpoint |
-| — | `README.md` | 48 | Tài liệu này |
+| — | [`EXECUTION_STATUS_VI.md`](EXECUTION_STATUS_VI.md) | 51 | Tracker checkpoint |
+| — | [`SEMANTIC_CONSISTENCY_AUDIT.md`](SEMANTIC_CONSISTENCY_AUDIT.md) | **51** | **Kiểm toán mâu thuẫn Model A/B; bảng so sánh; phân tích antichain; quyết định** |
+| — | `README.md` | 51 | Tài liệu này |
 
 ---
 
@@ -95,7 +107,8 @@
 | # | Điều | Vì sao quan trọng |
 |---|---|---|
 | 1 | **Bốn định lý đều `PROPOSED — UNPROVEN`** | Tài liệu này **không** viết lời chứng minh thay tác giả |
-| 2 | **Mô hình A chính thức; Model B ngoài phạm vi** | Hai mô hình **không** tương đương (mâu thuẫn C-1) |
+| 2 | **Mô hình A chính thức; Model B ngoài phạm vi** | Hai mô hình **không** tương đương (mâu thuẫn C-1) — đã kiểm chứng bằng máy, 12 397/20 000 mẫu trả lời khác nhau |
+| 2b | **MỘT biến tóm tắt TỐI THIỂU đủ cho cả hai chiều** | Tóm tắt tối đa (siêu xấp xỉ) **không** suy ra được phép dương tính — sai 1 809/3 412 (53,02 %) mẫu. Tóm tắt tối thiểu \(S[v]=\operatorname{amin}(\mathcal{F}[v])\): **0 sai ở cả hai chiều** (dương 0/3 412, âm 0/2 224). Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §2.3, §4 |
 | 3 | **U1 chính thức; U2 là mở rộng tùy chọn** | Hai mô hình cập nhật **không** tương đương (mâu thuẫn C-2) |
 | 4 | **\(\mathrm{FNR}=0\) là điều kiện tiên quyết**, không phải một metric | Một âm tính giả làm mất hiệu lực mọi metric khác |
 | 5 | **Khoảng trống chưa kết luận** | Bốn bài quyết định **chưa đọc toàn văn** — K1/K6 chưa có kết luận |

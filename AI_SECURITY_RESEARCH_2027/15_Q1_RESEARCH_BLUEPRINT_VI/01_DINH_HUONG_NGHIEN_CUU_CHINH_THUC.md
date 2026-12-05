@@ -170,24 +170,51 @@ Nhưng khung cũ cũng nói các chính sách kiểu *"flow must carry both `pii
 
 **Vì sao điều này quan trọng đến mức thay đổi bài toán:**
 
-1. Mô hình A là **đơn điệu** theo tập nhãn: nếu một đường đi thỏa chính sách \(P\), thì mọi tập nhãn
-   \(P' \supseteq P\) cũng thỏa. Điều này cho phép dùng **antichain** (tập phần tử tối đa) làm biểu
-   diễn ngắn gọn — và đó là cơ chế cốt lõi của mọi chỉ mục sound-partial.
-2. Mô hình B **không cho phép** biểu diễn bằng antichain một cách trực tiếp, vì "chứa đủ nhãn" không
-   đóng thành một hình thức đơn điệu theo tập nhãn của đường đi.
-3. TTP (Byrd 2026) và các công trình taint-tracking dùng **ngữ nghĩa kiểu B** (một đường đi có
+1. Mô hình A là **đơn điệu** theo tập nhãn **được phép**: nếu một đường đi thỏa tập nhãn được phép
+   \(P\), thì mọi tập nhãn được phép \(P' \supseteq P\) cũng thỏa. Điều này cho phép dùng
+   **antichain** (tập phần tử tối đa) làm biểu diễn ngắn gọn.
+2. TTP (Byrd 2026) và các công trình taint-tracking dùng **ngữ nghĩa kiểu B** (một đường đi có
    mang nhãn `tainted` hay không), vì "taint" là một *sự kiện hiện diện*, không phải một *loại trừ*.
+
+> **⚠ Đính chính Phase 51 — mục (2) của bản nháp trước đây đã bị gỡ.**
+> Bản nháp ghi: *"Mô hình B **không cho phép** biểu diễn bằng antichain một cách trực tiếp, vì
+> 'chứa đủ nhãn' không đóng thành một hình thức đơn điệu theo tập nhãn của đường đi."*
+>
+> **Điều này sai.** Kiểm chứng trực tiếp bằng máy cho thấy Mô hình B **cũng** biểu diễn được
+> bằng antichain, theo chiều **tối thiểu** (đảo của chiều tối đa):
+>
+> | Phép kiểm tra trên Mô hình B | Kết quả trên 5000 mẫu ngẫu nhiên |
+> |---|---|
+> | Tóm tắt \(=\operatorname{amax}\{\Lambda(\pi):P\subseteq\Lambda(\pi)\}\), kiểm tra "\(P\subseteq A\)" | **0 sai** |
+> | Tóm tắt \(=\operatorname{amin}\{\Lambda(\pi):P\subseteq\Lambda(\pi)\}\), suy ra âm tính | **0 sai** |
+> | Kiểm tra với **hai** tập \(P_1,P_2\) khác nhau trên cùng tóm tắt | **0 sai** |
+>
+> Mối liên hệ giữa hai mô hình là **đối xứng theo phép đảo tập nhãn**: Mô hình B với tập bắt buộc
+> \(P\) và tập cấm \(\mathcal{F}\) tương đương Mô hình A trên bảng chữ cái
+> \(\mathcal{L}'=\mathcal{L}\setminus\mathcal{F}\) với tập được phép \(S=\mathcal{L}'\setminus P\).
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §4.3.
 
 **Xử lý.** Xem `03_PHAT_BIEU_BAI_TOAN_TOAN_HOC.md` §2. Ở đây chỉ ghi nhận mâu thuẫn và hướng xử lý:
 
 > **Mô hình A được chọn làm mô hình chính** — vì (i) nó có tiền lệ mạnh (DLCR, Chen & Singh,
-> Landmark) nên phản hồi reviewer sẽ quen thuộc; (ii) nó là duy nhất trong hai mô hình mà cơ chế
-> antichain — tức là **chính là cơ chế của chỉ mục sound-partial** — hoạt động; (iii) mô hình B phải
-> được phân tích riêng và không nằm trong phạm vi nghiên cứu chính.
+> Landmark) nên phản hồi reviewer sẽ quen thuộc; (ii) **Mô hình B (không rút gọn) là NP-complete
+> trên DAG** — bản rút gọn của nó thì **trùng** Mô hình A, nên không tồn tại phiên bản nào vừa
+> khác vừa dễ hơn; (iii) **Mô hình A giữ được tính độc lập chính sách (P10)** — tóm tắt của Mô
+> hình B buộc phải lưu tập nhãn **đã qua** nên phụ thuộc \(P\), phá vỡ P10 và làm mất câu trả lời
+> cho "policy drift"; (iv) mô hình B phải được phân tích riêng và không nằm trong phạm vi
+> nghiên cứu chính.
 >
 > **Điều kiện:** lựa chọn này chỉ được giữ nếu tính mới được xác nhận ở Phase 39. Nếu mô hình A
 > đã có chỉ mục partial sound-negative trong tài liệu chưa đọc, phải chuyển sang mô hình B **với
 > lý do khoa học được ghi lại**, không phải vì tiện triển khai.
+>
+> **Điều kiện bổ sung do Phase 51 đặt ra:** Mô hình A chỉ được giữ **với điều kiện** âm tính
+> sound được chứng minh trên **biến tóm tắt tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\)
+> (biến **duy nhất**, dùng cho **cả hai** chiều), chứ không phải trên tóm tắt
+> siêu xấp xỉ. Bản nháp trước đây lấy tóm tắt siêu xấp xỉ làm cơ sở của T1 — điều đó **sai
+> chiều**. Kiểm chứng trên DAG ngẫu nhiên (6 000 mẫu, đường đi không rỗng) cho thấy tóm tắt
+> **tối đa** vi phạm phép **dương tính** ở **1 809/3 412** trường hợp (53,02 %). Tóm tắt
+> **tối thiểu** vi phạm **0** ở cả hai chiều. Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §2.3.
 
 ---
 

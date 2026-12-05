@@ -118,6 +118,14 @@ Nhưng phải phân rã đúng:
 Danh sách này là **ràng buộc bắt buộc**, không phải gợi ý. Bản gốc ở
 `NOVELTY_VERIFICATION_REPORT.md` §7 đã cấm một số mục; bộ khung mới cấm thêm.
 
+> **⚠ Đính chính Phase 51 — bổ sung một tuyên bố cấm.**
+>
+> | # | Tuyên bố bị cấm | Vì sao |
+> |---|---|---|
+> | **N-17** | *"Việc dùng antichain tối thiểu (\(\operatorname{amin}\)) để chứng nhận âm tính sound là đóng góp mới"* | Đây là **kỹ thuật chuẩn hoá** đã biết (đảo chiều của antichain tối đa), không phải phát minh. Bài báo **phải** nói rõ đây là **chuẩn hoá kỹ thuật**, và tính mới phải nằm ở **tổ hợp** (một phần + âm tính sound + động U1 + ngân sách bộ nhớ), **không** nằm ở cơ chế antichain |
+>
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §6.3.
+
 ### 3.1. Cấm tuyên bố về tính mới
 
 | # | Tuyên bố cấm | Vì sao |

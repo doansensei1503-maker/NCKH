@@ -34,7 +34,7 @@ Tài liệu này đóng vai trò phòng ngừa ba kiểu từ chối đầu.
 | **Nhãn** | Nhãn **trên cạnh**, tập hữu hạn \(\mathcal{L}\), \(\sigma = |\mathcal{L}|\) | Không phải nhãn đỉnh |
 | **Cập nhật** | **U1**: chèn đỉnh mới \(v\) theo thứ tự tôpô, kèm các cạnh đi vào \(v\) từ đỉnh đã tồn tại | Không xóa; **nhãn không bao giờ đổi** |
 | **Truy vấn** | \(Q = (s, t, \mathcal{P})\) — khả đạt từ \(s\) tới \(t\) với ràng buộc nhãn | |
-| **Ngữ nghĩa ràng buộc** | **Mô hình A**: \(\Lambda(\pi) \subseteq S\) | Xem §2 |
+| **Ngữ nghĩa ràng buộc** | **Mô hình A**: \(\Lambda(\pi) \subseteq S\) — mọi nhãn trên đường đi phải thuộc tập nhãn **được phép** | Xem §2 |
 | **Loại chỉ mục** | **Một phần** (partial) — có thể trả `UNKNOWN` | |
 | **Bảo đảm** | **Âm tính sound**: \(I(Q)=\mathsf{FALSE} \Rightarrow\) không có đường đi thỏa | \(\mathrm{FNR}=0\) |
 | **Ràng buộc tài nguyên** | Ngân sách bộ nhớ \(B\) (bit) là **tham số tối ưu cứng** | |
@@ -44,8 +44,8 @@ Tài liệu này đóng vai trò phòng ngừa ba kiểu từ chối đầu.
 
 | Họ | Định nghĩa | Đơn điệu? | Trạng thái |
 |---|---|---|---|
-| **Singleton** | \(\mathcal{P} = \{\{l_1\},\dots,\{l_k\}\}\) | ✓ | **Chính** |
-| **Conjunctive** | \(\mathcal{P} = \{\{l_1,\dots,l_k\}\}\) — một tập bắt buộc duy nhất | ✓ | **Chính** |
+| **Singleton** | \(\mathcal{P} = \{\{l_1\},\dots,\{l_k\}\}\) — mỗi tập nhãn được phép là một nhãn đơn lẻ | ✓ | **Chính** |
+| **Conjunctive** | \(\mathcal{P} = \{\{l_1,\dots,l_k\}\}\) — một tập nhãn **được phép** duy nhất | ✓ | **Chính** |
 | **Monotone** | \(\mathcal{P}\) đóng dưới phép hợp | ✓ | **Chính** |
 | **Regular** | Thỏa bằng automaton trên **chuỗi** nhãn | ✗ (khác họ) | **Ngoài phạm vi** |
 
@@ -85,8 +85,8 @@ Tám sản phẩm được thiết kế ở `14_SAN_PHAM_DONG_GOP_CONG_DONG.md`.
 | | **Mô hình A** (`Λ(π) ⊆ S`) | **Mô hình B** (`P ⊆ Λ(π)`, có nhãn cấm) |
 |---|---|---|
 | Phát biểu | Mọi nhãn trên đường đi phải **thuộc** tập được phép | Đường đi phải **chứa đủ** tập nhãn bắt buộc |
-| Tính đơn điệu theo tập nhãn đường đi | **Có** | **Không** |
-| Biểu diễn bằng antichain | **Được** | Không trực tiếp |
+| Tính đơn điệu theo tập nhãn **được phép** | **Có** (0/2000 vi phạm) | **Không** (279/2000 vi phạm) |
+| Biểu diễn bằng antichain | **Được** — **một** antichain **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\), dùng cho **cả hai** chiều (phép kiểm tra bao hàm ngược \(\exists\,x\subseteq S\)) | **Được** — theo chiều **đảo** (0/5000 sai). Tuyên bố "không trực tiếp" của bản nháp cũ là **sai** |
 | Cơ sở tương đương | DLCR, Chen & Singh, Landmark | Họ "path contains" / path-constrained reachability |
 | Gắn với | "chỉ được dùng nhãn đã phép" | "luồng này có mang nhãn `pii` không" |
 
@@ -96,9 +96,15 @@ Tám sản phẩm được thiết kế ở `14_SAN_PHAM_DONG_GOP_CONG_DONG.md`.
 
 | # | Lý do | Loại lý do |
 |---|---|---|
-| 1 | Là mô hình **duy nhất** mà cơ chế antichain — tức cơ chế của chỉ mục sound-partial — hoạt động | **Cấu trúc** (không phải tiện lợi) |
-| 2 | Có tiền lệ mạnh → reviewer hiểu ngay, so sánh trực tiếp được | Thực tiễn |
-| 3 | Khả thi trong 1.950 giờ với một tác giả, toán học yếu | Thực tiễn |
+| 1 | **Mô hình B (không rút gọn) là NP-complete trên DAG** — bản rút gọn thì **trùng** Mô hình A, nên không tồn tại phiên bản nào vừa khác vừa dễ hơn | **Cấu trúc** (không phải tiện lợi) |
+| 2 | **Mô hình A giữ được tính độc lập chính sách (P10)** — tóm tắt Mô hình B phải lưu tập nhãn **đã qua** nên phụ thuộc \(P\), phá vỡ P10 và mất câu trả lời cho "policy drift" | **Cấu trúc** |
+| 3 | Có tiền lệ mạnh → reviewer hiểu ngay, so sánh trực tiếp được | Thực tiễn |
+| 4 | Khả thi trong 1.950 giờ với một tác giả, toán học yếu | Thực tiễn |
+
+> **Đính chính Phase 51.** Bản nháp trước đây nêu lý do (1) là *"là mô hình duy nhất mà cơ chế
+> antichain hoạt động"*. Kiểm chứng trực tiếp bằng máy cho thấy Mô hình B **cũng** dùng được
+> antichain theo chiều tối thiểu (0/5000 sai). Lý do đúng là **NP-completeness** (mục 1) và
+> **tính độc lập chính sách** (mục 2). Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §4.3 và §6.2.
 
 ### 2.3. Điều kiện ràng buộc lựa chọn
 

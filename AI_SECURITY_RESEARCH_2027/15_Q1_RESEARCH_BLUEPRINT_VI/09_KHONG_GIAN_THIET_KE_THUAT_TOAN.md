@@ -42,6 +42,13 @@ các đỉnh còn lại, không lưu gì; khi truy vấn chạm vào chúng, dù
 \((t, \Lambda(\pi))\) với \(\Lambda(\pi)\) là tập nhãn của một đường đi thỏa từ \(s\) tới \(t\), đã chuẩn
 hoá thành antichain.
 
+> **Đính chính Phase 51 (vòng 3).** Hướng A vốn chỉ nêu **một** antichain cho mỗi nguồn. Theo
+> `07_...` D-4 và `03_...` §1.5, chỉ cần lưu **một** antichain **tối thiểu**
+> \(S[v]=\operatorname{amin}(\mathcal{F}[v])\), dùng cho **cả hai** chiều: trả `TRUE` khi
+> \(\exists\,x\in S[s]\) với \(x\subseteq S\), chứng nhận `FALSE` khi không có phần tử nào
+> \(\subseteq S\). Vì vậy chi phí bộ nhớ **không** phải nhân đôi cho phần antichain.
+> (Tóm tắt **tối đa** thì **không** dùng được cho phép dương tính — xem `SEMANTIC_CONSISTENCY_AUDIT.md` §4.)
+
 #### Tiền lệ khoa học
 
 | Công trình | Quan hệ |
@@ -92,8 +99,8 @@ hoá thành antichain.
 |---|---|
 | Mô hình đồ thị U1 | **Khó** — cập nhật đắt, và `FRESH` khó |
 | Ràng buộc tập nhãn (Mô hình A) | **Tốt** — antichain tự nhiên |
-| Ngân sách bộ nhớ | **Khó** — \(|S_{\text{src}}| \cdot n\) nhân lên nhanh |
-| Có thể đạt âm tính sound | **Có** — với tóm tắt chính xác |
+| Ngân sách bộ nhớ | **Khó** — \(|S_{\text{src}}| \cdot n\) nhân lên nhanh (hệ số 1 — thiết kế **một** biến tối thiểu) |
+| Có thể đạt âm tính sound | **Có** — với biến tóm tắt **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\), **và** biến này cũng cho phép dương tính. Tóm tắt **tối đa** không cho cả hai |
 | Có thể đạt `FRESH` rẻ | **Khó** |
 
 ---
@@ -111,11 +118,26 @@ không có đường đi thỏa → có thể trả `FALSE`.
 
 #### Cấu trúc cụ thể (minh hoạ)
 
-Mỗi đỉnh \(v\) mang một antichain \(S[v] \subseteq 2^{\mathcal{L}}\). Cập nhật:
+Mỗi đỉnh \(v\) mang **một** antichain **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v]) \subseteq 2^{\mathcal{L}}\).
+Phép kiểm tra là **bao hàm ngược** \(\exists\,x\in S[s]\) với \(x\subseteq S\):
+đúng → trả `TRUE`; không có phần tử nào \(\subseteq S\) → trả `FALSE` (âm tính sound).
+Phép join là \(\sqcup\) trên antichain tối thiểu.
 
 ```
-S[v] ← antichain_normalise( ⨆_{u ∈ parents(v)} contribute(S[u], λ(u,v)) )
+S⁺[v] ← amax_normalise( ⨆⁺_{u ∈ parents(v)} contribute⁺(S⁺[u], λ(u,v)) )
+S⁻[v] ← amin_normalise( ⨆⁻_{u ∈ parents(v)} contribute⁻(S⁻[u], λ(u,v)) )
 ```
+
+> **Đính chính Phase 51.** Bản nháp trước đây dùng **một** antichain \(S[v]\) cho cả hai chiều. Điều đó
+> **sai** về mặt toán học: \(\operatorname{amax}\) bảo toàn tính siêu xấp xỉ (dương tính) nhưng
+> **không** bảo toàn âm tính sound. Phép join trên antichain tối thiểu \(\sqcup^{-}\) là một phép
+> **khác** và cần được chứng minh riêng (P2⁻).
+>
+> Kiểm chứng: join trên tóm tắt tối thiểu vi phạm quan hệ bao hàm ở **522/20 000** mẫu
+> (vi phạm **bao hàm**, **không** phải vi phạm soundness), nhưng
+> **âm tính sound vẫn được bảo toàn tuyệt đối** (**0/20 000** sai). Nói cách khác: join \(\sqcup^{-}\)
+> **không** bảo toàn bao hàm, nhưng **có** bảo toàn đúng thứ mà T1 cần. Xem
+> `SEMANTIC_CONSISTENCY_AUDIT.md` §2.4.
 
 #### Tiền lệ khoa học
 
@@ -511,6 +533,7 @@ Cột "Rủi ro soundness" đánh giá **mức độ khó chứng minh được 
 |---|---|---|---|
 | **SD-1** | Tồn tại `FRESH` với chi phí \(O(1)\) hay \(O(\mathrm{polylog}\,n)\) không? | RQ1, tất cả hướng | **OPEN QUESTION — rủi ro lớn nhất** |
 | **SD-2** | Nén theo hướng siêu xấp xỉ có cho phép truy vấn "tập nhãn bao hàm \(P\)" trong \(O(\sigma)\) không? | Hướng C | OPEN QUESTION |
+| **SD-2′** | *(mới, Phase 51)* Có thể nén **đồng thời** hai biến \(S^{+}\) và \(S^{-}\) xuống một biểu diễn duy nhất mà vẫn giữ âm tính sound, mà không tăng bộ nhớ so với việc lưu hai biến riêng? | Hướng C | **ĐÃ TRẢ LỜI (Phase 51, vòng 3)** — **Có**, và còn mạnh hơn: **một** antichain tối thiểu là đủ cho **cả hai** chiều. Bổ đề tương đương: \(\exists\,p\in\mathcal{F}[v],\ p\subseteq S \iff \exists\,x\in\operatorname{amin}(\mathcal{F}[v]),\ x\subseteq S\). Xem `07_` D-4 |
 | **SD-3** | Quan hệ chi phối trên tập nhãn có bảo đảm D-2 (thay thế tóm tắt bị loại bỏ) không? | Hướng D | OPEN QUESTION — có thể là một bổ đề thú vị |
 | **SD-4** | Điều kiện phát hiện ảnh hưởng F-1 có rẻ hơn tính lại không? | Hướng F | OPEN QUESTION |
 | **SD-5** | Có thể dùng **chính sách** làm tham số cấu hình thay vì kích thước antichain? | Hướng E | OPEN QUESTION — thú vị vì chính sách thay đổi ít |

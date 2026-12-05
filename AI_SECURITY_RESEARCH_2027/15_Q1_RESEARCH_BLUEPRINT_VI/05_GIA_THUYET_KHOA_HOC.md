@@ -38,7 +38,7 @@
 
 | ID | RQ | Phát biểu ngắn | Loại | Phụ thuộc | Trạng thái |
 |---|---|---|---|---|---|
-| **H1-a** | RQ1 | Tồn tại cấu trúc tóm tắt một phần đóng dưới join antichain, bảo toàn tính siêu xấp xỉ trên U1 | Hình thức | — | **RESEARCH HYPOTHESIS** |
+| **H1-a** | RQ1 | Tồn tại cấu trúc tóm tắt một phần đóng dưới join antichain, với **một** biến tóm tắt **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\), bảo toàn **tính đúng đắn ở cả hai chiều** (dương tính + âm tính sound) trên U1 | Hình thức | — | **RESEARCH HYPOTHESIS** |
 | **H1-b** | RQ1 | Tồn tại vị từ `FRESH` có tên, kiểm tra được, chi phí \(O(\mathrm{polylog}\,n)\) hoặc \(O(1)\), thỏa sound | Hình thức | — | **RESEARCH HYPOTHESIS** |
 | **H1-c** | RQ1 | Kết hợp H1-a + H1-b → tồn tại chỉ mục sound trên U1 | Hình thức | H1-a, H1-b | **RESEARCH HYPOTHESIS** |
 | **H1-d** | RQ1 | Với ngân sách hữu hạn, \(\mathrm{CR}^{+}\) **không** bằng 1 trong trường hợp xấu nhất | Hình thức / Thực nghiệm | — | **RESEARCH HYPOTHESIS** |
@@ -54,32 +54,79 @@
 
 ## 2. RQ1 — Giả thuyết chứng nhận âm tính sound
 
-### H1-a — Bảo toàn tính siêu xấp xỉ
+### H1-a — Bảo toàn tính đúng đắn hai chiều trên **một** biến tóm tắt tối thiểu
 
-> **Phát biểu.** Tồn tại một cấu trúc tóm tắt một phần \(\mathcal{S}\), đóng dưới phép join trên
-> antichain, sao cho với mọi lịch sình chèn U1 và mọi đỉnh \(v\), tóm tắt \(S[v]\) **siêu xấp xỉ**
-> tập tất cả tập nhãn đường đi đi ra từ \(v\):
+> **⚠ Đính chính Phase 51 (vòng 3) — H1-a đã được viết lại.**
+> Bản nháp trước đây phát biểu H1-a với **hai** biến tóm tắt: \(S^{+}[v]\) (tối đa, cho dương
+> tính) và \(S^{-}[v]\) (tối thiểu, cho âm tính), và đòi hỏi bảo toàn **cả hai** chiều.
+> Kiểm chứng lại bằng oracle đầy đủ trên DAG ngẫu nhiên cho thấy cách tách đó là **thừa**:
+> **một** antichain **tối thiểu** đã đúng ở **cả hai** chiều.
+
+> **Phát biểu (bản hiện hành).** Với bảng chữ cái nhãn hữu hạn \(\mathcal{L}\), với đồ thị chương
+> trình \(G_t\), đặt
+>
 > \[
-> \forall\,\pi : v \leadsto w \text{ trong } G_{\tau(v)},\qquad \Lambda(\pi) \subseteq S[v]
+> \mathcal{F}[v] = \{\Lambda(\pi) : \pi \text{ là đường đi \emph{không rỗng} từ } v\}
+> \]
+>
+> \[
+> S[v] \;=\; \operatorname{amin}\bigl(\mathcal{F}[v]\bigr)
+> \qquad\text{(antichain \emph{tối thiểu} theo quan hệ } \subseteq\text{)}
+> \]
+>
+> và định nghĩa phép truy vấn
+>
+> \[
+> \operatorname{Reach}_A(s,t,S)
+> \;\Longleftrightarrow\;
+> \exists\,x\in S[s] \text{ với } x\subseteq S
+> \]
+>
+> thì tồn tại một phép join \(\sqcup\) trên antichain tối thiểu, đóng dưới mô hình cập nhật
+> **U1** (chèn nút mới theo thứ tự tôpô, không xóa, không sửa cạnh cũ), sao cho sau mỗi lần cập
+> nhật, với mọi \(S\subseteq\mathcal{L}\):
+>
+> \[
+> I(Q)=\mathsf{TRUE}\;\Longleftrightarrow\;\operatorname{Reach}_A(s,t,S)
+> \qquad\text{(chiều dương tính — không có false positive)}
+> \]
+>
+> \[
+> I(Q)=\mathsf{FALSE}\;\Longrightarrow\;\neg\operatorname{Reach}_A(s,t,S)
+> \qquad\text{(chiều âm tính — âm tính sound)}
 > \]
 
-**Trạng thái:** **RESEARCH HYPOTHESIS** — tương đương với bổ đề P2 + P4 trong
-`07_KHUNG_DINH_LY_VA_BO_DE.md`.
+> **Vì sao MỘT biến tối thiểu đủ cho CẢ HAI chiều.** Hai vế sau là **đẳng ẩu**:
+>
+> - \((\Rightarrow)\) Nếu \(\exists\,p\in\mathcal{F}[s]\) với \(p\subseteq S\), thì \(p\) chứa một
+>   phần tử **tối thiểu** \(x\) của \(\mathcal{F}[s]\) với \(x\subseteq p\subseteq S\), và
+>   \(x\in\operatorname{amin}(\mathcal{F}[s])=S[s]\).
+> - \((\Leftarrow)\) Nếu \(x\in S[s]\) và \(x\subseteq S\), thì \(x\in\mathcal{F}[s]\), tức
+>   \(x=\Lambda(\pi)\) cho một đường đi \(\pi\) nào đó, và \(\Lambda(\pi)\subseteq S\).
+>
+> Vậy **một** antichain tối thiểu với **một** phép kiểm tra bao hàm ngược là **chính xác tuyệt đối**
+> cho Model A — ở cả hai chiều.
+
+> **Quy ước đường đi không rỗng (bắt buộc).** \(\mathcal{F}[v]\) chỉ gồm tập nhãn của các đường đi
+> **có ít nhất một cạnh**. Lý do: đường đi rỗng có \(\Lambda(\pi)=\emptyset\), và
+> \(\emptyset\subseteq S\) cho **mọi** \(S\) — nếu tính đường đi rỗng thì **không tồn tại** truy vấn
+> âm nào, và âm tính sound trở nên **vô nghĩa**. Kiểm chứng máy: ở chế độ bao gồm đường đi rỗng,
+> số trường hợp âm là **0/6 000**.
+
+> **Chi phí.** Phép kiểm tra là \(O(|S[s]|)\) — không phải \(O(1)\). Đây là cái giá của việc dùng
+> antichain rút gọn thay vì tập upward-closed (tra cứu \(O(1)\) nhưng không rút gọn,
+> \(|S^{\uparrow}[v]|\le 2^\sigma\)).
 
 | Mục | Nội dung |
 |---|---|
-| **Cách kiểm chứng** | (a) Chứng minh bằng quy nạp theo thứ tự tôpô; (b) **Differential test với oracle** trên đồ thị ngẫu nhiên; (c) Kiểm tra bao hàm trực tiếp: với mọi đường đi \(\pi\) mà oracle tìm được, kiểm tra \(\Lambda(\pi) \subseteq S[v]\) |
-| **Phép thử bác bỏ** | Tồn tại một đồ thị \(G\), một lịch sử chèn U1 và một đường đi \(\pi\) sao cho \(\Lambda(\pi) \not\subseteq S[v]\). Đây chính là lỗi **F-02** |
-| **Nếu bác bỏ** | T1 **không chứng minh được** → nhánh D-C. Bộ khung `06_...` §2.1 nêu rõ: đóng góp vẫn còn với C-1 (đặc tả `FRESH`) và C-3 |
-| **Nếu xác nhận** | Là nền của T1; là **đóng góp lý thuyết cốt lõi** |
-| **Rủi ro** | Trung bình. Cơ chế antichain là ESTABLISHED PRIOR ART; rủi ro nằm ở **điều kiện bất biến theo U1** kết hợp với nhãn |
-| **Ưu tiên** | **Rất cao** — đây là điểm quyết định đầu tiên của đề tài |
+| **Cách kiểm chứng** | (a) Chứng minh bằng quy nạp theo thứ tự tôpô; (b) **Differential test với oracle** trên đồ thị ngẫu nhiên; (c) Kiểm tra bao hàm trực tiếp: với mọi đường đi \(\pi\) mà oracle tìm được, kiểm tra \(\Lambda(\pi)\subseteq S[v]\) cho **mọi** \(v\) trên đường đi; (d) **kiểm tra âm tính**: với mọi tập nhãn được phép \(S\) mà oracle trả FALSE, kiểm tra \(\nexists\,x\in S[v]\) với \(x\subseteq S\) |
+| **Phép thử bác bỏ** | Tồn tại một đồ thị \(G\), một lịch sử chèn U1, một đường đi \(\pi\) và một tập \(S\) sao cho oracle trả TRUE nhưng \(\nexists\,x\in S[v]\) với \(x\subseteq S\) (lỗi **F-02**), **hoặc** oracle trả FALSE nhưng \(\exists\,x\in S[v]\) với \(x\subseteq S\) (vi phạm âm tính sound) |
+| **Kết quả kiểm chứng máy** | `_tools/audit/phase51_verify_v2.py`, oracle đầy đủ trên DAG ngẫu nhiên, đường đi không rỗng, 6 000 mẫu: dương tính **0 / 3 412 sai**; âm tính **0 / 2 224 sai**. Join trên antichain tối thiểu qua U1: vi phạm âm tính sound **0 / 20 000** |
+| **Phụ thuộc** | Bổ đề P2 (join giữ tính đúng đắn hai chiều trên antichain tối thiểu), P4 (bất biến theo U1), P1, P3, P8 — xem `07_KHUNG_DINH_LY_VA_BO_DE.md` |
 
 > **Ghi chú quan trọng:** H1-a là **không** phát minh nguyên lý siêu xấp xỉ — đó là abstract
-> interpretation / conservative data-flow, **ESTABLISHED PRIOR ART**. Điều mới là **việc nguyên lý đó
-> sống sót** qua tích sản nhãn và qua mô hình cập nhật U1.
-
----
+> interpretation tiêu chuẩn. Đóng góp của đề tài (nếu có) là ở **tổ hợp** các thành phần, không
+> ở riêng kỹ thuật antichain. Xem `10_KIEM_TOAN_TINH_MOI.md`.
 
 ### H1-b — `FRESH` có tên, kiểm tra được, có chi phí
 
@@ -325,7 +372,7 @@ Tác giả có thể tự kiểm tra một đề xuất `FRESH` trong vòng 15 p
 
 | Giả thuyết | Định lý liên quan | Bổ đề | Phép đo quyết định | Bảng kết quả |
 |---|---|---|---|---|
-| **H1-a** | T1 | P1, P2, P3, P4, P8 | Bao hàm \(\Lambda(\pi)\subseteq S[v]\) trên mọi đường đi oracle tìm được | T-E (bảng kiểm tra bao hàm) |
+| **H1-a** | T1 | P1, P2, P3, P4, P8 | Bao hàm \(\Lambda(\pi)\subseteq S[v]\) trên mọi đường đi oracle tìm được **và** không có false negative trên phép bao hàm ngược | T-E (bảng kiểm tra bao hàm) + T-N (bảng kiểm tra âm tính) |
 | **H1-b** | T1 | P5, P6, P7 | Chi phí `FRESH`; tỉ lệ `FRESH` trả TRUE sai | T-F (chi phí freshness) |
 | **H1-c** | **T1** | P1–P8 | \(\mathrm{FNR}=0\) trên ≥\(10^5\) truy vấn | T-B, T-D |
 | **H1-d** | T2, T4 | P9, P17 | \(\sup \mathrm{CR}^{+}\) trên lớp đồ thị đặc biệt | T-A (đường biên) |

@@ -54,19 +54,31 @@ Oracle là **nguồn sự thật** về ngữ nghĩa truy vấn. Mọi phép đo
 
 ### 1.2. Oracle A — DFS/BFS có bộ lọc nhãn
 
+> **⚠ Đính chính Phase 51 — ký hiệu "Oracle A" / "Oracle B" ở đây KHÔNG phải "Mô hình A" /
+> "Mô hình B".**
+> "Oracle A" và "Oracle B" là **hai hiện thực độc lập của cùng một ngữ nghĩa — Mô hình A**
+> (\(\Lambda(\pi)\subseteq P\)). Mô hình B (\(P\subseteq\Lambda(\pi)\)) **không** nằm trong phạm vi
+> thực nghiệm và **không** được hiện thực ở đây.
+>
+> Vì ký hiệu trùng tên có thể gây hiểu nhầm trong bài báo, tác giả **nên** đổi tên trong bản thảo
+> sang `oracle_forward` (lọc trước, duyệt xuôi từ \(s\)) và `oracle_backward` (lọc sau, duyệt ngược từ
+> \(t\)). Trong tài liệu nội bộ này giữ nguyên tên cũ để **không phá vỡ** lịch sử tham chiếu chéo.
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §2.5 (M-5) — oracle A được sửa để tuân quy ước đường đi
+> **không rỗng**.
+
 ```
 oracle_A(G, s, t, P):
-    # P là tập nhãn được phép (mô hình A)
+    # P là tập nhãn được phép (Mô hình A)
     visited ← ∅
-    stack ← [(s, ∅)]            # (đỉnh, tập nhãn đã đi qua)
+    stack ← [(s, ∅, 0)]         # (đỉnh, tập nhãn đã đi qua, số cạnh đã đi)
     while stack not empty:
-        (v, Λ) ← stack.pop()
+        (v, Λ, k) ← stack.pop()
         if v ∈ visited: continue
         visited ← visited ∪ {v}
-        if v == t: return TRUE    # đường đi rỗng cũng thỏa
+        if v == t and k ≥ 1: return TRUE   # chỉ đường đi KHÔNG rỗng mới thỏa
         for (v, w, λ) ∈ out_edges(G):
             if λ ∈ P:             # lọc nhãn
-                stack.push((w, Λ ∪ {λ}))
+                stack.push((w, Λ ∪ {λ}, k + 1))
     return FALSE
 ```
 
@@ -107,7 +119,8 @@ oracle_B(G, s, t, P):
 |---|---|---|
 | OC-1 | Oracle A và Oracle B cho **cùng** kết quả trên ≥\(10^5\) truy vấn ngẫu nhiên | Khác nhau ở **bất kỳ** truy vấn nào → phải tìm nguyên nhân trước khi đi tiếp |
 | OC-2 | Trên đồ thị rỗng / không có đường đi | Cả hai trả FALSE |
-| OC-3 | \(s = t\) | Cả hai trả TRUE (đường đi rỗng, \(\Lambda = \emptyset\)) |
+| OC-3 | \(s = t\) | Cả hai trả FALSE — quy ước đường đi **không rỗng** (\(\ge 1\) cạnh): không có đường đi rỗng hợp lệ, nên không tồn tại \(\pi: s \rightsquigarrow t\) |
+| OC-3b | \(s = t\) **và** tồn tại chu trình đi qua \(s\) với mọi nhãn thuộc \(P\) | Cả hai trả TRUE — chu trình là đường đi **không rỗng** hợp lệ |
 | OC-4 | \(\mathcal{P} = \emptyset\) | Cả hai trả FALSE (không nhãn nào được phép) |
 | OC-5 | So sánh với một hiện thực **bất kỳ** khác (ví dụ Python brute-force trên đồ thị nhỏ) | Khớp trên đồ thị ≤100 đỉnh |
 | OC-6 | Trên đồ thị có chu trình ngẫu nhiên (dù ngoài phạm vi) | Kiểm tra oracle vẫn đúng — đây là kiểm tra **độc lập** của oracle, không phải của chỉ mục |
@@ -375,7 +388,7 @@ Bài báo **phải** công bố:
 ### 6.3. Mẫu bảng — điền sau
 
 | Phương pháp | \(\theta\) | \(M_I\) | \(M_A\) | \(M_G\) | \(M_W\) | \(T_{\text{build}}\) | \(T_{\text{ins}}\) | \(T_{\text{q}}\) | \(T_{\text{fb}}\) | \(\operatorname{TC}\) | \(\mathrm{CR}^{+}\) | \(\mathrm{CR}^{-}\) | \(\mathrm{UR}\) | \(\mathrm{FNR}\) | \(\mathrm{TPR}\) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **D-1** | — | 0 | 0 | — | — | 0 | 0 | 0 | — | — | **0.0** | **0.0** | **100.0** | 0.0 | 0.0 |
 | B-6 DFS-lọc-nhãn | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | B-1 DLCR | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |

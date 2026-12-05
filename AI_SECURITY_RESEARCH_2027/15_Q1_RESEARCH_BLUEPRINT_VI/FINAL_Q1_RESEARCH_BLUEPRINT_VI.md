@@ -67,8 +67,40 @@
 | 1 | **Model A** | Mọi nhãn trên đường đi phải thuộc tập nhãn được phép: \(\Lambda(\pi) \subseteq S\) | ✅ **CHÍNH THỨC** |
 | 2 | **Model B** | Đường đi phải chứa đủ tập nhãn bắt buộc: \(P \subseteq \Lambda(\pi)\) | ❌ **NGOÀI PHẠM VI** |
 
-> **Mâu thuẫn C-1 đã được giải quyết:** hai mô hình **không** tương đương. Model B yêu cầu theo dõi
-> *tập* nhãn đã đi qua — khó hơn nhiều. Xem `02_...` và `03_...`.
+> **Mâu thuẫn C-1 đã được giải quyết:** hai mô hình **không** tương đương — kiểm chứng trên
+> 20 000 bộ ngẫu nhiên cho thấy chúng trả lời **khác nhau** ở 12 397 trường hợp. Model B yêu cầu
+> theo dõi *tập* nhãn đã đi qua — khó hơn nhiều. Xem `02_...`, `03_...` và
+> `SEMANTIC_CONSISTENCY_AUDIT.md`.
+
+> **⚠ Đính chính Phase 51 — lý do chọn Mô hình A đã được xác lập lại, và kèm theo một điều kiện.**
+>
+> **(i) Lý do cũ đã bị gỡ.** Bản nháp trước đây nêu: *"Mô hình A là mô hình **duy nhất** mà cơ
+> chế antichain hoạt động"*. Điều này **sai**: Mô hình B **cũng** biểu diễn được bằng antichain,
+> theo chiều **tối thiểu** (kiểm chứng: 0/5000 sai cho cả dương tính lẫn âm tính). Tuyên bố
+> *"Model B không dùng được antichain"* là **REFUTED CLAIM**.
+>
+> **(ii) Lý do mới — có bằng chứng.** Mô hình A được giữ vì:
+>
+> | # | Lý do | Loại | Bằng chứng |
+> |---|---|---|---|
+> | 1 | Mô hình B (không rút gọn) là **NP-complete** trên DAG; bản rút gọn thì **trùng** Mô hình A | Cấu trúc | Giảm từ bài toán "path contains" (NP-complete) |
+> | 2 | Mô hình A giữ được **tính độc lập chính sách (P10)**; Mô hình B buộc lưu tập nhãn **đã qua** nên phụ thuộc \(\mathcal{P}\) | Cấu trúc | Phá vỡ P10 → mất câu trả lời "policy drift" |
+> | 3 | Có tiền lệ mạnh (DLCR, Chen & Singh, Landmark) | Thực tiễn | `10_KIEM_TOAN_TINH_MOI.md` §3 |
+>
+> **(iii) Điều kiện kèm theo (quan trọng).** Mô hình A chỉ được giữ **với điều kiện** âm tính sound
+> được chứng minh trên **biến tóm tắt tối thiểu** \(S[v] = \operatorname{amin}(\mathcal{F}[v])\) —
+> **một biến duy nhất**, dùng cho **cả hai** chiều — chứ **không** phải trên tóm tắt siêu xấp xỉ
+> \(S^{+}[v] = \operatorname{amax}(\mathcal{F}[v])\).
+>
+> Lý do: tóm tắt tối đa **không** suy ra được phép dương tính — kiểm chứng trên DAG ngẫu nhiên
+> (6 000 mẫu, đường đi không rỗng) cho thấy nó vi phạm phép **dương tính** ở **1 809/3 412 (53,02 %)** mẫu.
+> Tóm tắt **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) — **một biến duy nhất** — vi phạm
+> **0** ở **cả hai** chiều. Toàn bộ T1–T4, P1–P17, E-1..E-12 đã được đồng bộ;
+> bổ đề và phản ví dụ trong `07_...` đã được viết lại theo biến tối thiểu này.
+>
+> **Trạng thái quyết định:** **CONDITIONAL GO** — lý do chọn Mô hình A đã vững, nhưng tính khả thi
+> của T1 **phụ thuộc** vào việc chứng minh được chuỗi P2/P4 trên \(S[v]=\operatorname{amin}(\mathcal{F}[v])\).
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §6–§7.
 
 ### 2.4. Mô hình cập nhật
 
@@ -456,8 +488,9 @@
 | 21 | `20_CAU_HOI_KHOA_HOC_CHUA_CO_LOI_GIAI.md` | 48 | 15 OPEN QUESTION; 4 REFUTED; 11 UNVERIFIED; 3 PROPOSED |
 | 22 | `21_DANH_MUC_TAI_LIEU_DA_XAC_MINH.md` | 48 | 22 mục đã xác minh; 5 DOI sai; BibTeX skeleton |
 | 23 | `FINAL_Q1_RESEARCH_BLUEPRINT_VI.md` | 48 | Tài liệu này |
-| 24 | `EXECUTION_STATUS_VI.md` | 48 | Tracker checkpoint |
-| 25 | `README.md` | 48 | Hướng dẫn đọc |
+| 24 | `EXECUTION_STATUS_VI.md` | 51 | Tracker checkpoint |
+| 25 | `README.md` | 51 | Hướng dẫn đọc |
+| 26 | `SEMANTIC_CONSISTENCY_AUDIT.md` | **51** | **Kiểm toán mâu thuẫn Model A/B; bảng so sánh 12 tiêu chí; phân tích antichain; quyết định + điều kiện** |
 
 ---
 

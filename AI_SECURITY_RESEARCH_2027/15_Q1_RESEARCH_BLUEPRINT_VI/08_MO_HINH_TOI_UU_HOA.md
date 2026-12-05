@@ -221,7 +221,7 @@ Bảng này là **yêu cầu bắt buộc** cho phần thực nghiệm.
 | # | Thiết kế tầm thường | Cơ chế | Cách phát hiện | Hành động bắt buộc |
 |---|---|---|---|---|
 | **D-1** | Chỉ mục luôn trả `UNKNOWN` | Không lưu gì | \(\mathrm{CR}^{+}=0\), \(M\approx 0\), \(\operatorname{TC}\) chỉ bằng DFS | **Đưa vào MỌI bảng kết quả như một dòng cơ sở** |
-| **D-2** | Chỉ mục trả `FALSE` sai | Không kiểm tra siêu xấp xỉ | Vi phạm soundness | **Differential test**; \(\mathrm{FNR}\) phải = 0 |
+| **D-2** | Chỉ mục trả `FALSE` sai | Dùng **nhầm biến tóm tắt** — lập luận âm tính sound trên tóm tắt **tối đa** (siêu xấp xỉ) thay vì **tối thiểu** | Vi phạm soundness | **Differential test**; \(\mathrm{FNR}\) phải = 0. Kiểm chứng Phase 51: tóm tắt tối đa vi phạm phép **dương tính** ở **1 809/3 412 (53,02 %)** mẫu; tóm tắt **tối thiểu** sai **0** ở **cả hai** chiều (dương 0/3 412, âm 0/2 224) |
 | **D-3** | Ghi nhớ đáp án tập truy vấn đánh giá | Cache | Truy vấn lại trả đúng | Bằng chứng: **thứ tự xây dựng** — chỉ mục phải được xây **trước** khi workload đánh giá biết. Công bố thứ tự |
 | **D-4** | Dùng bộ nhớ ngoài ngân sách | Bộ nhớ ẩn | Không công bố \(M_A\) | Công bố **mọi** thành phần §1.1 |
 | **D-5** | Chi phí xây dựng/cập nhật quá lớn | Không tính | Báo cáo \(\sum T_q\) | Báo cáo **TC** đầy đủ |

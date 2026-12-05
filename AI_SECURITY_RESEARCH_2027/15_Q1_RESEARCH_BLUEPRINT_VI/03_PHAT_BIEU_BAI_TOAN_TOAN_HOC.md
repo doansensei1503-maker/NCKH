@@ -83,12 +83,21 @@ T1 không? Tài liệu này **không** khẳng định là có thể.
 
 ### 1.4 Chính sách
 
-Một **chính sách** là một tập các tập nhãn được phép: \(\mathcal{P} \subseteq 2^{\mathcal{L}}\).
+Một **chính sách** là một tập các tập nhãn **được phép**: \(\mathcal{P} \subseteq 2^{\mathcal{L}}\).
+
+> **Quy ước ký hiệu — làm rõ hướng của quan hệ bao hàm.**
+> Trong toàn bộ bộ khung này, \(P \in \mathcal{P}\) luôn là một tập nhãn **được phép**.
+> Đường đi \(\pi\) **thỏa** chính sách khi **mọi** nhãn trên đường đi đều thuộc \(P\):
+> \[
+> \Lambda(\pi) \subseteq P
+> \]
+> Đây là **Mô hình A**. Chiều của quan hệ bao hàm là **hướng lên** theo \(\subseteq\): tập nhãn
+> được phép càng rộng thì càng dễ thỏa. Xem §1.5 để đối chiếu với Mô hình B.
 
 Với mô hình A, một đường đi \(\pi\) **thỏa** \(\mathcal{P}\) nếu:
 
 \[
-\operatorname{sat}_{\mathcal{P}}(\pi) \;\iff\; \exists\, P \in \mathcal{P} \;\; P \subseteq \Lambda(\pi)
+\operatorname{sat}_{\mathcal{P}}(\pi) \;\iff\; \exists\, P \in \mathcal{P} \;\; \Lambda(\pi) \subseteq P
 \]
 
 trong đó \(\Lambda(\pi) \subseteq \mathcal{L}\) là **tập nhãn** của đường đi (không phải chuỗi; xem §2).
@@ -96,29 +105,134 @@ trong đó \(\Lambda(\pi) \subseteq \mathcal{L}\) là **tập nhãn** của đư
 **Tính đơn điệu — điều kiện tiên quyết của cơ chế:**
 
 \[
-P \subseteq Q \;\Longrightarrow\; \bigl(\operatorname{sat}_{\mathcal{P}}(\pi) \Rightarrow \operatorname{sat}_{\{Q\}}(\pi)\bigr)
+P \subseteq Q \;\Longrightarrow\; \bigl(\operatorname{sat}_{\{P\}}(\pi) \Rightarrow \operatorname{sat}_{\{Q\}}(\pi)\bigr)
 \]
 
-Tức là nếu một đường đi thỏa chính sách \(P\), thì nó thỏa mọi chính sách chứa \(P\). Hệ quả: tập các
-đường đi thỏa là **đơn điệu theo tập nhãn**, và do đó có thể biểu diễn bằng một **antichain** (tập các
-phần tử tối đa) — mỗi đường đi bị thay bằng một tập nhãn "tối đa".
+Tức là nếu một đường đi thỏa tập nhãn được phép \(P\), thì nó thỏa **mọi** tập nhãn được phép
+chứa \(P\). Hệ quả: tập các đường đi thỏa là **đơn điệu theo tập nhãn**, và do đó có thể biểu
+diễn bằng một **antichain** — mỗi đường đi bị thay bằng một tập nhãn "tối đa".
 
-> **Đây là tính chất duy nhất giữ bài toán trong phạm vi nghiên cứu chính.** Mọi định lý về tính
-> soundness của chỉ mục sẽ dựa vào đây. Xem `07_KHUNG_DINH_LY_VA_BO_DE.md`.
+> **Đính chính (Phase 51).** Bản nháp trước đây viết công thức \(P \subseteq \Lambda(\pi)\) và gọi
+> đó là "Mô hình A" — **sai**. \(P \subseteq \Lambda(\pi)\) là ngữ nghĩa **Mô hình B** (§1.5),
+> nghĩa là đường đi phải **chứa đủ** tập nhãn bắt buộc. Hai mô hình **không tương đương**:
+> kiểm chứng trên 20 000 bộ ngẫu nhiên cho thấy chúng trả lời **khác nhau** ở 12 397 trường hợp.
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §1.2.
+
+> **Đính chính (Phase 51) — về antichain.** Bản nháp trước đây nêu "Model B không biểu diễn được
+> bằng antichain" như một lý do cấu trúc để chọn Mô hình A. Điều đó **không đúng** — Mô hình B
+> cũng dùng được antichain, theo chiều **tối thiểu** (kiểm chứng: 0/5000 sai). Lý do thật để
+> chọn Mô hình A là **độ khó NP-complete** của Mô hình B trên DAG. Xem §8.3 và
+> `SEMANTIC_CONSISTENCY_AUDIT.md` §4.3.
+
+> **Tính chất này không tự nó dựng nên âm tính sound.** Việc "đơn điệu theo tập nhãn" là điều
+> kiện **cần** để có antichain, nhưng để **suy ra** âm tính sound cần thêm một điều kiện khác —
+> xem §1.5.
 
 **Họ chính sách được xét (theo độ khó tăng dần):**
 
 | Họ | Định nghĩa | Đơn điệu? | Phạm vi |
 |---|---|---|---|
-| **Singleton** | \(\mathcal{P} = \{\{l_1\},\dots,\{l_k\}\}\) — mỗi nhãn bắt buộc phải xuất hiện | Có | Chính |
-| **Conjunctive** | \(\mathcal{P} = \{\{l_1,\dots,l_k\}\}\) — một tập bắt buộc duy nhất | Có | Chính |
+| **Singleton** | \(\mathcal{P} = \{\{l_1\},\dots,\{l_k\}\}\) — mỗi tập nhãn được phép là một nhãn đơn lẻ; đường đi thỏa nếu **mọi** nhãn của nó thuộc một trong các tập đó | Có | Chính |
+| **Conjunctive** | \(\mathcal{P} = \{\{l_1,\dots,l_k\}\}\) — một tập nhãn được phép duy nhất; đường đi thỏa nếu **mọi** nhãn của nó thuộc tập đó | Có | Chính |
 | **Monotone** | \(\mathcal{P}\) đóng dưới phép hợp: \(P,Q\in\mathcal{P}\Rightarrow P\cup Q\in\mathcal{P}\) | Có | Chính |
 | **Regular** | Thỏa bằng **automaton thường trên chuỗi nhãn** | **Không** theo nghĩa trên | **Ngoài phạm vi** — chỉ đặc trưng hóa |
+
+> **Đính chính (Phase 51).** Bản nháp trước đây mô tả Singleton và Conjunctive bằng ngôn ngữ
+> **Mô hình B** — "mỗi nhãn **bắt buộc** phải xuất hiện", "một tập **bắt buộc** duy nhất".
+> Với Mô hình A, nhãn trong tập là nhãn **được phép** (điều kiện **cần**); nhãn **ngoài** tập là
+> nhãn bị **loại** (điều kiện **bị loại**). Hai cách mô tả này **không tương đương**:
+> xem `SEMANTIC_CONSISTENCY_AUDIT.md` §2.1.
 
 > **Điểm phân biệt then chốt:** mô hình A dùng **tập nhãn** (`Λ(π)`), nên `Regular` — vốn ràng buộc
 > **thứ tự** — không thuộc cùng họ. RLC (ICDE 2023) nằm ở phía bên kia: nó ràng buộc **nối chuỗi**
 > nhãn (Kleene-plus), và chính vì vậy tác giả RLC nói rõ các chỉ mục LCR **không áp dụng được** cho
 > RLC. Đây là **ESTABLISHED PRIOR ART** (Zhang et al. 2023, §II).
+
+---
+
+## 1.5 Biến tóm tắt — điều kiện cần cho âm tính sound
+
+> **Mục thêm trong Phase 51.** Mục này ghi lại phát hiện quan trọng nhất của kiểm toán
+> ngữ nghĩa, vì nó quyết định tính khả thi của T1.
+
+### 1.5.1 Vì sao đơn điệu là chưa đủ
+
+§1.4 cho thấy tập đường đi thỏa là **đơn điệu**, nên có thể biểu diễn bằng antichain. Nhưng
+âm tính sound (§2.2) đòi hỏi suy ra **"không có đường đi thỏa"** — đây là **chiều ngược** với
+chiều bảo hàm mà antichain theo phần tử **tối đa** cung cấp.
+
+Cụ thể, với một tóm tắt \(\mathcal{S}[v]\) lưu các tập nhãn đường đi:
+
+| Cách kiểm tra âm tính | Điều kiện | Biến tóm tắt nào làm đúng? |
+|---|---|---|
+| **(A)** So sánh trực tiếp | \(S \notin \mathcal{S}[v]\Rightarrow\) không có đường đi thỏa \(S\) | Chỉ biến **upward-closed** hoặc tóm tắt **không rút gọn** |
+| **(B)** So sánh bao hàm | \(\nexists\,A\in\mathcal{S}[v]\) với \(A\subseteq S\Rightarrow\) không có đường đi thỏa \(S\) | Biến **tối thiểu** (`amin`) |
+
+> **Kiểm chứng máy (oracle đầy đủ trên DAG ngẫu nhiên, đường đi không rỗng, 6 000 mẫu;
+> script `_tools/audit/phase51_verify_v2.py`):**
+>
+> | Biến tóm tắt | (A) sai ở chiều âm | (B) sai ở chiều âm | (B) sai ở chiều **dương** |
+> |---|---|---|---|
+> | **tối đa** (`amax`) | **0** | **0** | **1 809 / 3 412 (53,02 %)** |
+> | **tối thiểu** (`amin`) | **0** | **0** | **0 / 3 412** |
+> | **upward-closed** | **0** | **0** | **0 / 3 412** |
+>
+> *(Bản nháp đầu tiên của Phase 51 ghi con số 3 281 / 5 282 / 5 238 — **sai**, vì mẫu ngẫu nhiên
+> không bảo đảm có trường hợp âm; con số đúng là số ở bảng trên.)*
+>
+> **Kết luận:** tóm tắt **tối đa** — mà bản nháp trước đây dùng làm cơ sở duy nhất cho T1 —
+> **không suy ra được phép dương tính**. Đồng thời, phép **thành viên** (A) trên antichain
+> tối thiểu cũng **không** dùng được cho phép dương tính.
+
+### 1.5.2 Định nghĩa mới — MỘT biến tóm tắt
+
+> **Quy ước quan trọng (Phase 51, vòng 2).** \(\mathcal{F}[v]\) chỉ gồm tập nhãn của các đường đi
+> **có ít nhất một cạnh** (tức đường đi **không rỗng**). Lý do: đường đi rỗng có
+> \(\Lambda(\pi)=\emptyset\), và \(\emptyset\subseteq S\) cho **mọi** \(S\) → nếu tính đường đi rỗng
+> thì **không tồn tại** truy vấn âm nào → âm tính sound trở nên **vô nghĩa**. Kiểm chứng máy:
+> ở chế độ bao gồm đường đi rỗng, số trường hợp âm là **0/6 000**. Xem `07_` E-1, E-9, E-10.
+
+Với \(\mathcal{F}[v] = \{\Lambda(\pi) : \pi \text{ là đường đi không rỗng từ } v\}\), định nghĩa:
+
+\[
+S[v] \;=\; \operatorname{amin}\bigl(\mathcal{F}[v]\bigr)
+\qquad\text{(antichain tối thiểu — phần tử tối thiểu theo quan hệ } \subseteq\text{)}
+\]
+
+**Phép kiểm tra duy nhất — bao hàm ngược:**
+
+\[
+\operatorname{Reach}_A(s,t,S)
+\;\Longleftrightarrow\;
+\exists\,x\in S[s] \text{ với } x\subseteq S
+\]
+
+| Chiều | Phép kiểm tra | Kết quả kiểm chứng | Chi phí |
+|---|---|---|---|
+| **Dương tính** — "có đường đi thỏa?" | \(\exists\,x\in S[s]\) với \(x\subseteq S\) | **đúng 100 %** (3 412/3 412) | \(O(\lvert S[s]\rvert)\) |
+| **Âm tính** — "chắc chắn không có?" | \(\nexists\,x\in S[s]\) với \(x\subseteq S\) | **đúng 100 %** (0/2 224 sai) | \(O(\lvert S[s]\rvert)\) |
+
+> **Vì sao MỘT biến tối thiểu đủ cho CẢ HAI chiều?** Vì hai vế sau là **đẳng ẩu**:
+>
+> - \((\Rightarrow)\) Nếu \(\exists\,p\in\mathcal{F}[s]\) với \(p\subseteq S\), thì \(p\) chứa một
+>   phần tử **tối thiểu** \(x\) của \(\mathcal{F}[s]\) với \(x\subseteq p\subseteq S\), và
+>   \(x\in\operatorname{amin}(\mathcal{F}[s])=S[s]\).
+> - \((\Leftarrow)\) Nếu \(x\in S[s]\) và \(x\subseteq S\), thì \(x\in\mathcal{F}[s]\), tức \(x=\Lambda(\pi)\)
+>   cho một đường đi \(\pi\) nào đó, và \(\Lambda(\pi)\subseteq S\).
+>
+> Vậy **một** antichain tối thiểu với **một** phép kiểm tra bao hàm ngược là **chính xác tuyệt đối**
+> cho cả hai chiều. Tóm tắt **tối đa** thì **không** — nó loại mất các tập nhãn nhỏ hơn, nên
+> không phát hiện được đường đi thỏa.
+
+**Phương án thay thế:** một biến **upward-closed** duy nhất
+\[
+S^{\uparrow}[v] = \{C\subseteq\mathcal{L} : \exists\,A\in\mathcal{F}[v],\ A\subseteq C\}
+\]
+cho phép cả hai chiều với phép kiểm tra **thành viên** \(S\in S^{\uparrow}[v]\) — cũng chính xác
+tuyệt đối — nhưng \(\lvert S^{\uparrow}[v]\rvert\le 2^\sigma\) là **không rút gọn**. Xem
+`SEMANTIC_CONSISTENCY_AUDIT.md` §9 (Q1) để biết quyết định còn bỏ ngỏ.
+> **Trạng thái:** đây là **PROPOSED DESIGN**. Việc chọn giữa hai phương án thuộc quyền quyết
+> định của tác giả và ảnh hưởng trực tiếp đến hằng số \(\kappa\) trong T2.
 
 ---
 
@@ -385,21 +499,40 @@ sách nghịch đảo.)
 | **Độ khó toán học** | Trung bình. Quy về truy vấn khả đạt với ràng buộc tập nhãn; có thuật toán \(O(|V|^2)\) và các biến thể | **Khó hơn đáng kể.** Bản tổng quát của "path contains" — liên quan đến **đường đi chứa mẫu**, với đường đi đơn giản là **NP-complete**. Cần tránh cạm bẫy này bằng việc cấm nhãn |
 | **Tính mới** | **Đã có tiền lệ dày** — DLCR, Chen & Singh, Landmark, P2H+. Không có tính mới ở tầng bài toán; tính mới phải nằm ở **tổ hợp** (một phần + âm tính sound + động + ngân sách bộ nhớ) | **Ít tiền lệ hơn trong ngữ nghĩa index**. Đây là nơi tính mới **có thể** nằm — nhưng cũng là nơi rủi ro cao nhất |
 | **Trùng lặp với nghiên cứu trước** | Cao ở tầng bài toán. Phải **không** tuyên bố mới ở tầng này | Thấp hơn. Nhưng phải đối chiếu với toàn bộ họ "path-constrained reachability" |
-| **Khả năng chứng minh** | **Cao** — cơ chế antichain hoạt động, tính đơn điệu rõ ràng, có bổ đề sẵn có (P1–P5 trong khung cũ) | **Thấp hơn** — phải xử lý thêm tính không đơn điệu; antichain không còn biểu diễn trực tiếp |
+| **Khả năng chứng minh** | **Cao** — có tính đơn điệu rõ ràng; cơ chế antichain hoạt động theo **chiều tối thiểu**, và **một** biến tóm tắt đủ cho **cả hai** chiều (dương tính *và* âm tính sound) — xem §1.5 | **Cao hơn so với nhận định cũ** — Mô hình B **cũng** dùng được antichain, theo chiều **tối thiểu** (kiểm chứng: 0/5000 sai). Nhưng tóm tắt phải phụ thuộc \(P\) → phá vỡ P10 |
 | **Khả năng triển khai** | Cao | Trung bình — cần cơ chế xử lý đường đi chứa mẫu |
 | **Giá trị ứng dụng AI Security** | Trung bình — "chỉ được dùng nhãn đã phép" là chính sách thực tế | **Cao hơn** — "luồng này có mang nhãn `pii` không" là câu hỏi taint-tracking thực tế (TTP dùng ngữ nghĩa kiểu B) |
 | **Khả thi trong 1.950 giờ** | **Cao** — có oracle, có harness, có prototype | **Thấp hơn** — phải xây lại cơ chế tóm tắt từ đầu |
 
+> **Đính chính (Phase 51) — hai dòng "khả năng chứng minh" và "trùng lặp".**
+> Bản nháp trước đây ghi Mô hình B là "không biểu diễn được bằng antichain một cách trực tiếp".
+> Kiểm chứng trực tiếp bằng máy cho thấy điều đó **sai**: với tóm tắt
+> \(\operatorname{amax}\{\Lambda(\pi) : P\subseteq\Lambda(\pi)\}\), phép kiểm tra "\(P\subseteq A\)"
+> cho **0/5000** sai; với tóm tắt \(\operatorname{amin}\{\Lambda(\pi): P\subseteq\Lambda(\pi)\}\),
+> phép suy ra âm tính cho **0/5000** sai.
+> Mối liên hệ giữa hai mô hình là **đối xứng theo phép đảo tập nhãn** — Mô hình B với tập bắt
+> buộc \(P\) và tập cấm \(\mathcal{F}\) tương đương Mô hình A trên bảng chữ cái
+> \(\mathcal{L}'=\mathcal{L}\setminus\mathcal{F}\) với tập được phép \(S=\mathcal{L}'\setminus P\).
+> Xem `SEMANTIC_CONSISTENCY_AUDIT.md` §4.3.
+
 ### 8.3 Kết luận — chọn A, nhưng có điều kiện
 
-> **Mô hình A được chọn.** Ba lý do:
+> **Mô hình A được chọn.** Lý do theo thứ tự sức nặng:
 >
-> 1. **Cơ chế antichain — tức cơ chế của chỉ mục sound-partial — chỉ hoạt động với mô hình A.**
->    Mô hình B không đơn điệu theo tập nhãn của đường đi, nên không biểu diễn được bằng tập phần
->    tử tối đa. Đây không phải lý do tiện lợi — đây là lý do *cấu trúc*.
-> 2. **Reviewer sẽ hiểu ngay.** DLCR, Chen & Singh, Landmark đều dùng mô hình A, nên so sánh được
+> 1. **Mô hình B (không rút gọn) là NP-complete trên DAG.** Bản "đường đi chứa đủ tập nhãn" là
+>    bài toán *path-contains*, đã công bố là NP-complete cho đường đi đơn giản trên DAG
+>    (Zhang et al. 2023 §III — **ESTABLISHED PRIOR ART**, đã trích ở §1.1). Bản rút gọn của
+>    Mô hình B — bỏ điều kiện nhãn cấm — thì **trùng** Mô hình A. Như vậy **không** tồn tại
+>    phiên bản nào của Mô hình B vừa **khác** Mô hình A vừa **dễ** hơn. Đây không phải lý do
+>    tiện lợi — đây là lý do *cấu trúc*.
+> 2. **Mô hình A giữ được tính độc lập chính sách (P10).** Tóm tắt của Mô hình A chỉ phụ thuộc
+>    tập nhãn đường đi. Mô hình B buộc phải lưu tập nhãn **đã qua** — tức phải theo dõi *đường đi*,
+>    không chỉ *tập nhãn* — nên tóm tắt trở nên **phụ thuộc \(P\)**. Điều này phá vỡ trực tiếp
+>    P10 và làm mất câu trả lời cho "policy drift". Đây là lý do *cấu trúc* thứ hai, và **chưa**
+>    từng được nêu trong bộ khung trước đây.
+> 3. **Reviewer sẽ hiểu ngay.** DLCR, Chen & Singh, Landmark đều dùng mô hình A, nên so sánh được
 >    trực tiếp. Mô hình B sẽ đòi reviewer phải học thêm một định nghĩa trước khi đánh giá.
-> 3. **Khả thi trong 1.950 giờ** với một tác giả, toán học yếu.
+> 4. **Khả thi trong 1.950 giờ** với một tác giả, toán học yếu.
 >
 > **Điều kiện bắt buộc:** lựa chọn này **được ràng buộc bởi kết quả Phase 39**. Nếu Phase 39
 > phát hiện một chỉ mục partial sound-negative cho LCR động trong mô hình A — tức khoảng trống đã
@@ -407,6 +540,16 @@ sách nghịch đảo.)
 >
 > **Không được** chọn mô hình B chỉ vì "thú vị hơn" hoặc "gần ứng dụng hơn", và **không được** ở lại
 > mô hình A chỉ vì đã bắt đầu. Tiêu chí là: **mô hình nào còn chứa khoảng trống sau Phase 39?**
+
+> **Điều kiện bổ sung do Phase 51 đặt ra:** Mô hình A chỉ được giữ **với điều kiện** âm tính
+> sound được chứng minh trên **tóm tắt tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) (xem §1.5),
+> chứ không phải trên tóm tắt siêu xấp xỉ. Nếu không chứng minh được, nhánh dự phòng là chuyển sang
+> biến **upward-closed** đơn nhất — đánh đổi bộ nhớ. Xem `17_RUI_RO_VA_GO_NO_GO.md` (nhánh RB-1.x).
+>
+> **Đính chính Phase 51 (vòng 2) — điều kiện được nới lỏng.** Vòng 1 của kiểm toán yêu cầu
+> *hai* biến tóm tắt. Kiểm chứng lại cho thấy **một** biến tối thiểu là **đủ** cho cả hai chiều
+> (xem §1.5.2) — nên điều kiện hiện tại là: âm tính sound phải được chứng minh trên
+> \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) **và** quy ước đường đi không rỗng phải được chốt.
 
 ### 8.4 Hệ quả phải nói rõ trong bài báo
 
@@ -426,7 +569,8 @@ Bài báo **phải** có một đoạn tường minh nói rằng:
 > chu trình với tập nhãn hữu hạn \(\mathcal{L}\), \(|\mathcal{L}|=\sigma\), và một ngân sách bộ nhớ
 > \(B\) (bit), xây dựng một chỉ mục \(I\) trên \(G_t\) sao cho: (i) với mọi truy vấn
 > \(Q=(s,t,\mathcal{P})\), nếu \(I(Q)=\mathsf{FALSE}\) thì không tồn tại đường đi \(s\leadsto t\) trong
-> \(G_t\) nào thỏa \(\mathcal{P}\) theo nghĩa \(P\subseteq\Lambda(\pi)\); (ii) \(\operatorname{mem}(I)\le B\);
+> \(G_t\) nào thỏa \(\mathcal{P}\) theo nghĩa \(\Lambda(\pi)\subseteq P\) với \(P\in\mathcal{P}\);
+> (ii) \(\operatorname{mem}(I)\le B\);
 > (iii) tối đa hoá \(\mathrm{CR}^+(I)\), tỉ lệ chứng nhận âm trên các truy vấn thực sự không thỏa.
 >
 > **Ba mô hình cập nhật phải phân biệt:** \(U1\) (vertex-append theo thứ tự tôpô) là mô hình chính;

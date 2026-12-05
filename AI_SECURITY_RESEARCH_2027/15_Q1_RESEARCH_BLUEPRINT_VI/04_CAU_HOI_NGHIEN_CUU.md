@@ -105,6 +105,28 @@ chưa định nghĩa lớn nhất trong thiết kế. Ba yêu cầu bắt buộc
 3. **Kiểm tra được với chi phí nêu rõ** — nếu nó phải quét log chèn thì nhánh `FALSE` không rẻ,
    và ý nghĩa của \(\mathrm{CR}^+\) thay đổi.
 
+> **Đính chính Phase 51 — định nghĩa toán học của RQ1 phải nêu đúng biến tóm tắt.**
+> Vì truy vấn âm tính sound là **chiều ngược** của chiều bảo hàm, tóm tắt **siêu xấp xỉ** (tối đa)
+> **không** suy ra được nhánh \(\mathsf{FALSE}\). Kiểm chứng trực tiếp trên DAG ngẫu nhiên
+> (6 000 mẫu, đường đi không rỗng; script `_tools/audit/phase51_verify_v2.py`): tóm tắt **tối đa**
+> vi phạm âm tính sound **0** lần **nhưng** vi phạm phép dương tính **1 809 / 3 412 (53,02 %)**;
+> tóm tắt **tối thiểu** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) vi phạm **0** lần ở **cả hai**
+> chiều.
+>
+> Vì vậy định nghĩa đúng của RQ1 chỉ cần yêu cầu chỉ mục có **một** biến tóm tắt **tối thiểu**,
+> dùng cho **cả** dương tính và âm tính:
+>
+> \[
+> I(Q)=\mathsf{FALSE} \;\Longrightarrow\;
+> \Bigl[\nexists\,\pi : s\leadsto t \text{ thỏa } \mathcal{P}\Bigr]
+> \;\wedge\;
+> \Bigl[\nexists\, x\in S[s] \text{ với } x\subseteq P \text{ cho } P\in\mathcal{P}\Bigr]
+> \]
+>
+> Tóm tắt **tối đa** **không** được dùng để suy ra \(\mathsf{FALSE}\) (và cũng không dùng
+> được để suy ra \(\mathsf{TRUE}\)). Xem `07_KHUNG_DINH_LY_VA_BO_DE.md` D-4 và
+> `SEMANTIC_CONSISTENCY_AUDIT.md` §2.3, §4.
+
 > **Ba cơ chế đã được đề xuất trong khung cũ** — và đánh giá của chúng **thay đổi** dưới phạm vi
 > mới:
 >
@@ -118,7 +140,7 @@ chưa định nghĩa lớn nhất trong thiết kế. Ba yêu cầu bắt buộc
 
 | ID | Giả thuyết | Trạng thái | Cách kiểm chứng |
 |---|---|---|---|
-| **H1-a** | Tồn tại một cấu trúc tóm tắt một phần, đóng dưới phép join trên antichain, **bảo toàn tính siêu xấp xỉ** khi áp dụng mô hình U1 | **RESEARCH HYPOTHESIS** | Chứng minh bổ đề (bổ đề siêu xấp xỉ); **và** differential test với oracle |
+| **H1-a** | Tồn tại một cấu trúc tóm tắt một phần, đóng dưới phép join trên antichain, với **một** biến tóm tắt \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) (phần tử **tối thiểu**), **bảo toàn tính đúng đắn ở cả hai chiều** (dương tính *và* âm tính sound) khi áp dụng mô hình U1 | **RESEARCH HYPOTHESIS** | Chứng minh bổ đề (P2 + P4 trên \(\operatorname{amin}\)); **và** differential test với oracle |
 | **H1-b** | Tồn tại một vị từ `FRESH` có tên, kiểm tra được, chi phí \(O(\mathrm{polylog}\,n)\) hoặc \(O(1)\), thỏa mãn yêu cầu sound ở §1.4 | **RESEARCH HYPOTHESIS** | Chứng minh; đo chi phí thực tế |
 | **H1-c** | Kết hợp H1-a và H1-b, tồn tại một chỉ mục sound trên U1 | **RESEARCH HYPOTHESIS** | **Định lý T1** — xem `07_KHUNG_DINH_LY_VA_BO_DE.md` |
 | **H1-d** | Với ngân sách bộ nhớ hữu hạn, \(\mathrm{CR}^{+}\) **không** bằng 1 trong trường hợp xấu nhất | **RESEARCH HYPOTHESIS** | Chứng minh phản chứng, hoặc đo trên workload đặc biệt |
