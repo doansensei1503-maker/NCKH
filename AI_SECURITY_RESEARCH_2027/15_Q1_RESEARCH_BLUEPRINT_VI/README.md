@@ -1,4 +1,4 @@
-# BỘ KHUNG NGHIÊN CỨU Q1 — SARC / APEX
+﻿# BỘ KHUNG NGHIÊN CỨU Q1 — SARC / APEX
 
 > **Ngày:** 05/12/2026 · **Ngôn ngữ:** tiếng Việt
 > **Trạng thái:** **CONDITIONAL GO** — xem `FINAL_Q1_RESEARCH_BLUEPRINT_VI.md` §12.
@@ -10,8 +10,30 @@
 > tóm tắt **siêu xấp xỉ** (phần tử tối đa) làm cơ sở của âm tính sound — điều **sai chiều**.
 > Mọi tài liệu trong thư mục này đã được đồng bộ theo kết quả kiểm toán.
 >
-> **Kiểm tra tự động:** `_tools/audit/phase51_final_scan.py` quét 25 file Markdown này — kết quả
-> cuối **0 lỗi, 0 cảnh báo**. Script kiểm chứng toán học: `_tools/audit/phase51_verify_v2.py`.
+> **Kiểm tra tự động:** `_tools/audit/phase51_final_scan.py` quét các file Markdown trong thư mục này —
+> kết quả cuối **0 lỗi, 0 cảnh báo**. Script kiểm chứng toán học: `_tools/audit/phase51_verify_v2.py`.
+>
+> **⚠ Đã qua kiểm toán tính nhất quán + khóa lý thuyết (Phase 52).** Sau Phase 51, khung đã qua
+> **hai vòng kiểm tra bổ sung** — xem [`PHASE52_CONSISTENCY_REPORT.md`](PHASE52_CONSISTENCY_REPORT.md):
+>
+> | Tài liệu | Nội dung |
+> |---|---|
+> | [`PHASE52_AUTHOR_DECISION_REGISTER.md`](PHASE52_AUTHOR_DECISION_REGISTER.md) | Sổ đăng ký **Q1–Q8** — 8 quyết định phụ thuộc tác giả, **tất cả đang `PENDING`** (Phase 52 không tự ý chốt) |
+> | [`PHASE52_FORMAL_DEFINITIONS_VI.md`](PHASE52_FORMAL_DEFINITIONS_VI.md) | **16 định nghĩa đã khóa** (D52-0..D52-16): Model A, \(\mathcal{F}[v]\), `amin`, policy-independent, U1, positive/negative query, non-empty path, negative certificate, soundness |
+> | [`PHASE52_PROOF_OBLIGATIONS.md`](PHASE52_PROOF_OBLIGATIONS.md) | Phân rã **T1–T4** + **P1–P17** thành nghĩa vụ chứng minh (giả thiết, kết luận, bổ đề, trường hợp biên, phản ví dụ, phần đã/chưa chứng minh) |
+> | [`PHASE52_COUNTEREXAMPLES.md`](PHASE52_COUNTEREXAMPLES.md) | **CE-1..CE-9** (4 đã dựng bằng máy, 5 còn phải dựng) + **CEA-1..CEA-6** + **CT-1..CT-6** (bẫy kiểm chứng) |
+> | [`PHASE52_CONSISTENCY_REPORT.md`](PHASE52_CONSISTENCY_REPORT.md) | Kiểm tra **6 lớp nhất quán** + bảng **7 lỗi** đã sửa |
+> | [`PHASE52_NEXT_ACTIONS.md`](PHASE52_NEXT_ACTIONS.md) | Lộ trình hành động ≈ 193 giờ cho Giai đoạn 1–4 |
+>
+> **Kết quả kiểm tra tự động (Phase 52):** `phase52_consistency_scan.py` quét **31 file**,
+> 13 820 dòng, 686 bảng — **6 lớp nhất quán** (mô hình A/B · biểu diễn tối thiểu/tối đa ·
+> soundness/completeness · quy ước đường đi không rỗng · hữu hạn→tổng quát · novelty) — kết quả
+> **0 lỗi, 0 cảnh báo**.
+> Script kiểm chứng toán học `phase52_verify.py`: **23/23 PASS**.
+>
+> **Trạng thái lý thuyết sau Phase 52:** **`PROVED = 0`** — **chưa** định lý nào được chứng minh.
+> Khung đã **sẵn sàng để chứng minh** và **sẵn sàng để quyết định**, nhưng **chưa** được chứng minh
+> và **chưa** có quyết định nào được tác giả duyệt. Xem `PHASE52_PROOF_OBLIGATIONS.md` §11.
 
 ---
 
@@ -98,7 +120,13 @@
 | — | [`FINAL_Q1_RESEARCH_BLUEPRINT_VI.md`](FINAL_Q1_RESEARCH_BLUEPRINT_VI.md) | 48 | Tài liệu tổng hợp chính |
 | — | [`EXECUTION_STATUS_VI.md`](EXECUTION_STATUS_VI.md) | 51 | Tracker checkpoint |
 | — | [`SEMANTIC_CONSISTENCY_AUDIT.md`](SEMANTIC_CONSISTENCY_AUDIT.md) | **51** | **Kiểm toán mâu thuẫn Model A/B; bảng so sánh; phân tích antichain; quyết định** |
-| — | `README.md` | 51 | Tài liệu này |
+| — | [`PHASE52_AUTHOR_DECISION_REGISTER.md`](PHASE52_AUTHOR_DECISION_REGISTER.md) | **52** | **Sổ đăng ký Q1–Q8 — tất cả `PENDING`** |
+| — | [`PHASE52_FORMAL_DEFINITIONS_VI.md`](PHASE52_FORMAL_DEFINITIONS_VI.md) | **52** | **16 định nghĩa đã khóa (D52-0..D52-16)** |
+| — | [`PHASE52_PROOF_OBLIGATIONS.md`](PHASE52_PROOF_OBLIGATIONS.md) | **52** | **P1–P17, T1–T4; `PROVED = 0`** |
+| — | [`PHASE52_COUNTEREXAMPLES.md`](PHASE52_COUNTEREXAMPLES.md) | **52** | **CE-1..CE-9, CEA-1..CEA-6, CT-1..CT-6** |
+| — | [`PHASE52_CONSISTENCY_REPORT.md`](PHASE52_CONSISTENCY_REPORT.md) | **52** | **6 lớp nhất quán; 7 lỗi đã sửa** |
+| — | [`PHASE52_NEXT_ACTIONS.md`](PHASE52_NEXT_ACTIONS.md) | **52** | **Lộ trình hành động ≈ 193 giờ** |
+| — | `README.md` | 52 | Tài liệu này |
 
 ---
 

@@ -124,20 +124,39 @@ Phép kiểm tra là **bao hàm ngược** \(\exists\,x\in S[s]\) với \(x\subs
 Phép join là \(\sqcup\) trên antichain tối thiểu.
 
 ```
-S⁺[v] ← amax_normalise( ⨆⁺_{u ∈ parents(v)} contribute⁺(S⁺[u], λ(u,v)) )
-S⁻[v] ← amin_normalise( ⨆⁻_{u ∈ parents(v)} contribute⁻(S⁻[u], λ(u,v)) )
+S[v] ← amin_normalise( ⨆_{u ∈ parents(v)} contribute(S[u], λ(u,v)) )
 ```
+
+Trong đó `contribute(S[u], λ)` = \(\operatorname{amin}\{x\cup\{\lambda\}: x\in S[u]\}\) và
+`⨆` là phép join trên antichain **tối thiểu**: \(\operatorname{amin}\{a\cup b : a\in A, b\in B\}\).
+Toàn bộ biểu diễn dùng **một** biến duy nhất \(S[v]\) cho **cả hai** chiều.
 
 > **Đính chính Phase 51.** Bản nháp trước đây dùng **một** antichain \(S[v]\) cho cả hai chiều. Điều đó
 > **sai** về mặt toán học: \(\operatorname{amax}\) bảo toàn tính siêu xấp xỉ (dương tính) nhưng
-> **không** bảo toàn âm tính sound. Phép join trên antichain tối thiểu \(\sqcup^{-}\) là một phép
-> **khác** và cần được chứng minh riêng (P2⁻).
+> **không** bảo toàn âm tính sound. Phép join trên antichain tối thiểu \(\sqcup\) là một phép
+> **khác** và cần được chứng minh riêng (PO52-P2).
+>
+> **Đính chính Phase 52 (vòng 1).** Bản nháp vòng trước của mục này vẫn còn **mã hai biến**
+> (một biến "tối đa" cho dương tính, một biến "tối thiểu" cho âm tính),
+> kèm hai hàm `amax_normalise` / `amin_normalise` và hai ký hiệu join \(\sqcup^{+}\) / \(\sqcup^{-}\).
+> Mã đó **mâu thuẫn** với chính đoạn "Cấu trúc cụ thể" ngay phía trên
+> (một biến tối thiểu) và với `07_...` D-4. Phase 52 **xoá** mã hai biến, thay bằng mã một biến
+> ở trên, và **chuẩn hoá** ký hiệu join thành \(\sqcup\) (không phân biệt chiều).
+>
+> Lý do xoá: (i) `SEMANTIC_CONSISTENCY_AUDIT.md` §2.4 đã chứng minh **một** antichain tối thiểu
+> là đủ cho **cả hai** chiều, nhờ đẳng ẫu
+> \(\exists\,p\in\mathcal{F}[v],\ p\subseteq S \iff \exists\,x\in\operatorname{amin}(\mathcal{F}[v]),\ x\subseteq S\);
+> (ii) giữ hai biến sẽ **nhân đôi** chi phí bộ nhớ — trái với `07_` D-4 và `03_...` §1.5;
+> (iii) mã `amax_normalise` gợi ý dùng tóm tắt **tối đa**, mà tóm tắt tối đa **không** dùng được
+> cho phép dương tính — xem `PHASE52_COUNTEREXAMPLES.md` CE-4.
 >
 > Kiểm chứng: join trên tóm tắt tối thiểu vi phạm quan hệ bao hàm ở **522/20 000** mẫu
 > (vi phạm **bao hàm**, **không** phải vi phạm soundness), nhưng
-> **âm tính sound vẫn được bảo toàn tuyệt đối** (**0/20 000** sai). Nói cách khác: join \(\sqcup^{-}\)
+> **âm tính sound vẫn được bảo toàn tuyệt đối** (**0/20 000** sai). Số liệu này được
+> **xác nhận lại** ở Phase 52 với tập mẫu lớn hơn: **0/160 000** sai
+> (`phase52_verify.py` PO52-P2a/b). Nói cách khác: join \(\sqcup\)
 > **không** bảo toàn bao hàm, nhưng **có** bảo toàn đúng thứ mà T1 cần. Xem
-> `SEMANTIC_CONSISTENCY_AUDIT.md` §2.4.
+> `SEMANTIC_CONSISTENCY_AUDIT.md` §2.4 và `PHASE52_PROOF_OBLIGATIONS.md` PO52-P2.
 
 #### Tiền lệ khoa học
 

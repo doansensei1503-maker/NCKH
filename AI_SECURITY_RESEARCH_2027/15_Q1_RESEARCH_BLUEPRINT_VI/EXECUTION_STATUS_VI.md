@@ -1,4 +1,4 @@
-# EXECUTION STATUS — BỘ KHUNG Q1 (Phase 33–51)
+﻿# EXECUTION STATUS — BỘ KHUNG Q1 (Phase 33–51)
 
 > **Cập nhật:** 05/12/2026
 > **Ngôn ngữ:** tiếng Việt.
@@ -72,6 +72,7 @@
 | **49** | Giới hạn vai trò của AI | **ÁP DỤNG xuyên suốt** — nhãn trạng thái 7 loại trong `20_...` §0; ranh giới trong `19_...` |
 | **50** | Kiểm tra, bàn giao, đồng bộ GitHub | **HOÀN THÀNH** — xem §6 |
 | **51** | **Kiểm toán & sửa mâu thuẫn ngữ nghĩa Model A / Model B** | **HOÀN THÀNH** — `SEMANTIC_CONSISTENCY_AUDIT.md`; đồng bộ `01_`, `02_`, `03_`, `05_`, `07_`, `09_`, `12_`, `FINAL_`, `README_`, file này. Xem §3.1 và §7 |
+| **52** | **Quyết định tác giả & khóa lý thuyết** | **HOÀN THÀNH** — 6 tài liệu `PHASE52_*`; `phase52_verify.py` **23/23 PASS**; `phase52_consistency_scan.py` **0 lỗi / 0 cảnh báo** trên 31 file. **`PROVED = 0`**, Q1–Q8 tất cả `PENDING`. Xem §3.2 và §7 |
 
 ---
 
@@ -96,6 +97,42 @@
 
 ---
 
+### 3.2. Quyết định **chờ tác giả** — Phase 52 (tất cả `PENDING`)
+
+> **Nguyên tắc:** Phase 52 **không** tự ý chốt bất kỳ quyết định nào. Tám quyết định dưới đây phụ
+> thuộc **tác giả**; mỗi quyết định có đủ 9 cột (nội dung, lựa chọn, bằng chứng ủng hộ, bằng chứng
+> phản đối, hệ quả toán học, hệ quả thuật toán, hệ quả thực nghiệm, khuyến nghị, trạng thái)
+> trong [`PHASE52_AUTHOR_DECISION_REGISTER.md`](PHASE52_AUTHOR_DECISION_REGISTER.md).
+
+| Mã | Câu hỏi | Khuyến nghị kỹ thuật | Trạng thái |
+|---|---|---|---|
+| **Q-1** | Biến tóm tắt: một biến tối thiểu hay hai biến? | **(a) một biến** \(S[v]=\operatorname{amin}(\mathcal{F}[v])\) | **`PENDING`** |
+| **Q-2** | Phạm vi T1: chính sách cố định hay động? | (a) cố định cho T1 | **`PENDING`** |
+| **Q-3** | Giữ U1 hay mở rộng sang U2? | (a) giữ U1 | **`PENDING`** |
+| **Q-4** | Phạm vi âm tính: Model A hay cả Model B? | (a) Model A | **`PENDING`** |
+| **Q-5** | `FRESH` kiểm tra theo chiều nào? | (a) **cả hai chiều** | **`PENDING`** |
+| **Q-6** | Ngân sách giờ cho việc sửa khung | (a) không tính vào 1.950 giờ, nhưng phải nêu | **`PENDING`** |
+| **Q-7** | Thực hiện KC-1 (đối chiếu BFL) sớm? | (a) **có**, tháng 1 | **`PENDING`** |
+| **Q-8** | Quy ước đường đi không rỗng | (a) **≥ 1 cạnh**; \(s=t\) là truy vấn riêng | **`PENDING`** |
+
+#### 3.2.1. Trạng thái lý thuyết sau Phase 52
+
+| Hạng mục | Số lượng | Ghi chú |
+|---|---|---|
+| Định nghĩa đã khóa | 16 (D52-0..D52-16) | `PHASE52_FORMAL_DEFINITIONS_VI.md` |
+| Nghĩa vụ chứng minh đã phân rã | 21 (P1–P17, T1–T4) | `PHASE52_PROOF_OBLIGATIONS.md` |
+| **Định lý ở trạng thái `PROVED`** | **0** | Không định lý nào được đánh dấu |
+| Phát biểu kiểm chứng bằng máy | 23 — **23/23 PASS** | `phase52_verify.py` |
+| Phản ví dụ đã dựng / còn phải dựng | 16 / **5** (CE-5..CE-9) | `PHASE52_COUNTEREXAMPLES.md` |
+| Lỗi nhất quán đã sửa | 7 (ERR-52-01..07) | `PHASE52_CONSISTENCY_REPORT.md` §4 |
+| Quét tự động | 2 scanner — 31 file, 13 820 dòng, 686 bảng | **0 lỗi, 0 cảnh báo** |
+
+> **Kết luận:** khung đã **sẵn sàng để chứng minh** và **sẵn sàng để quyết định**, nhưng **chưa**
+> được chứng minh và **chưa** có quyết định nào được tác giả duyệt.
+> Trạng thái tổng thể **giữ nguyên: CONDITIONAL GO**.
+
+---
+
 ## 4. Rủi ro lớn đã xác định
 
 | # | Rủi ro | Mức | Nơi xử lý |
@@ -113,6 +150,10 @@
 | **R-N-05** | Đóng góp bị thu nhỏ quá | Trung bình | `17_...` §2; Q-8 |
 | **R-N-06** | Tài liệu cũ (11_, 14_) mâu thuẫn với khung mới | Cao | `17_...` §2; `README.md` §2 |
 | **R-N-07** | Số liệu quartile SJR bị hiểu là JCR | Trung bình | `15_...` §0, §2.3 |
+| **P5-52** | **PO52-P5 (`FRESH`) chưa có lập luận nào** — điều kiện sound thật + điều kiện chi phí + điều kiện policy-relative | **Cao** | `PHASE52_PROOF_OBLIGATIONS.md` §6; `PHASE52_NEXT_ACTIONS.md` NA-6 |
+| **T3-52** | Phát biểu T3 trong `07_` §5.1 dùng **chiều bảo hàm** (bảo toàn bao hàm) thay vì điều kiện **âm tính sound** → không thể chứng minh từ PO52-P2 | **Trung bình** | `PHASE52_PROOF_OBLIGATIONS.md` §9; `PHASE52_CONSISTENCY_REPORT.md` ERR-52-07; NA-8 |
+| **B1-52** | 6 trường hợp biên B1–B6 của PO52-EQ1 **chưa** kiểm chứng máy | Trung bình | `PHASE52_PROOF_OBLIGATIONS.md` §2.5; NA-4 |
+| **CE-52** | 5 phản ví dụ (CE-5..CE-9) **chưa dựng** → T2/T3/T4 chỉ là **giả thuyết cần kiểm chứng** | **Cao** | `PHASE52_COUNTEREXAMPLES.md` §5; NA-13 |
 
 ---
 
@@ -186,6 +227,7 @@ Tóm tắt — chi tiết ở `19_CONG_VIEC_TAC_GIA_PHAI_TU_NGHIEN_CU.md`.
 | 05/12/2026 | **Lần 2.** Hoàn thành Phase 38–50. **25/25 file** (6.582 dòng, ≈601 KB). 11 quyết định đã chốt (thêm Q-7..Q-11). 10 rủi ro lớn. 9 tiêu chí giết K1–K9 + 8 cổng G1–G8. 24 điều kiện khắc phục từ phản biện 3 reviewer. Trạng thái: **CONDITIONAL GO**. |
 | 05/12/2026 | **Lần 3 — Phase 51: Kiểm toán & sửa mâu thuẫn ngữ nghĩa Model A / Model B.** Tạo `SEMANTIC_CONSISTENCY_AUDIT.md`. Phát hiện **4 lỗi** ngữ nghĩa mức định nghĩa (xem §3.1) và sửa tại `01_`, `02_`, `03_`, `05_`, `07_`, `09_`, `12_`, `FINAL_`, `README_`. Thêm **Q-12..Q-14**. Tách toàn bộ chuỗi bổ đề theo chiều \(+\)/\(-\). Bác bỏ tuyên bố *"Model B không dùng được antichain"*. Trạng thái vẫn: **CONDITIONAL GO**. |
 | 05/12/2026 | **Lần 4 — Phase 51 (vòng cuối): khép kín 2 lỗi còn lại + quét tự động.** (i) **M-5/E-6**: mã giả oracle A trong `12_` trả TRUE cho đường đi rỗng → sửa thành đếm số cạnh \(k\), chỉ TRUE khi \(k\ge 1\); **OC-3** đổi thành \(s=t\Rightarrow\) FALSE, thêm **OC-3b**. (ii) Xác nhận lại toàn bộ số liệu bằng `phase51_verify_v2.py` (không đổi). (iii) Viết và chạy `phase51_final_scan.py` — quét 25 file: bảng, công thức Model B gán nhầm nhãn, `PROVEN` không chứng minh, hai biến \(S^+\)/\(S^-\), số liệu cũ, quy ước đường đi rỗng, mã giả oracle → **0 lỗi, 0 cảnh báo**. §3.1 nâng từ **4** lỗi lên **6**. Trạng thái vẫn: **CONDITIONAL GO**. |
+| 05/12/2026 | **Lần 5 — Phase 52: Quyết định tác giả & khóa lý thuyết.** Tạo **6 tài liệu** `PHASE52_*`: (1) `AUTHOR_DECISION_REGISTER` — sổ đăng ký **Q1–Q8**, 9 cột, **tất cả `PENDING`** (không tự ý chốt); (2) `FORMAL_DEFINITIONS_VI` — **16 định nghĩa** D52-0..D52-16 (Model A, \(\mathcal{F}[v]\), `amin`, policy-independent, U1, positive/negative query, non-empty path, negative certificate, soundness); (3) `PROOF_OBLIGATIONS` — phân rã **T1–T4** + **P1–P17** kèm đồ thị phụ thuộc, 21 nghĩa vụ, **mỗi nghĩa vụ tách "đã chứng minh / chưa chứng minh"**; (4) `COUNTEREXAMPLES` — **CE-1..CE-9** (4 đã dựng bằng máy, 5 còn phải dựng) + **CEA-1..CEA-6** + **CT-1..CT-6** (bẫy kiểm chứng); (5) `CONSISTENCY_REPORT` — **6 lớp** C1–C6 + **7 lỗi** ERR-52-01..07; (6) `NEXT_ACTIONS` — lộ trình ≈ **193 giờ**. Viết `phase52_verify.py` (**23/23 PASS**) và `phase52_consistency_scan.py` (quét **31 file**, 13 820 dòng, 686 bảng → **0 lỗi, 0 cảnh báo**). Sửa `09_` §1.2 — **xoá mã hai biến** \(S^+\)/\(S^-\) còn sót (ERR-52-02). **`PROVED = 0`; Q1–Q8 tất cả `PENDING`.** Trạng thái vẫn: **CONDITIONAL GO**. |
 
 ---
 
@@ -199,3 +241,19 @@ Tóm tắt — chi tiết ở `19_CONG_VIEC_TAC_GIA_PHAI_TU_NGHIEN_CU.md`.
 | **E-4** | Tuyên bố *"Mô hình B không biểu diễn được bằng antichain"* | `01_...`, `02_...`, `03_...` | **REFUTED CLAIM** — bằng chứng trực tiếp (0/5000 sai) |
 | **E-5** | **Quy ước đường đi rỗng** chưa chốt: đường đi rỗng có \(\Lambda=\emptyset\subseteq S\) cho **mọi** \(S\) → **không tồn tại** truy vấn âm → âm tính sound **vô nghĩa** (kiểm chứng: 0/6 000 truy vấn âm khi bao gồm đường đi rỗng) | `07_...`, `03_...` §1.5, `12_...` | **Đã sửa (vòng 2)**: chốt \(\mathcal{F}[v]\) chỉ gồm đường đi **≥ 1 cạnh**; ghi **E-9..E-12** trong `07_` |
 | **E-6** | **Mã giả oracle A** trả TRUE cho đường đi rỗng (`if v == t: return TRUE`) → vi phạm quy ước, và phá vỡ tính độc lập của oracle A/B (OC-1) | `12_...` §1.2, §1.4 | **Đã sửa (vòng cuối)**: oracle A đếm số cạnh \(k\), chỉ TRUE khi \(k\ge 1\); **OC-3** sửa thành \(s=t\Rightarrow\) FALSE; thêm **OC-3b** |
+
+---
+
+## 3.3. Bảy lỗi nhất quán tìm được trong Phase 52
+
+> Chi tiết đầy đủ (vị trí, lớp lỗi, cách sửa, căn cứ): [`PHASE52_CONSISTENCY_REPORT.md`](PHASE52_CONSISTENCY_REPORT.md) §4.
+
+| Mã | Lỗi | Nơi | Sửa bằng |
+|---|---|---|---|
+| **ERR-52-01** | Bảng D52-0..D52-16 lệch số cột (tiêu đề 7 cột, hàng 6 cột) | `PHASE52_FORMAL_DEFINITIONS_VI.md` §10 | Chuẩn hoá tiêu đề thành 7 cột, điền `--` |
+| **ERR-52-02** | **Mã hai biến** \(S^+\)/\(S^-\) còn sót — mâu thuẫn với chính đoạn "một biến tối thiểu" ngay phía trên | `09_...` §1.2 | **Xoá**, thay bằng mã một biến `S[v] ← amin_normalise(...)`; thêm đoạn "Đính chính Phase 52" |
+| **ERR-52-03** | Số liệu cũ "0/20 000" cho join âm tính sound | `09_...` §1.2 | Bổ sung số liệu xác nhận lại: **0/160 000** |
+| **ERR-52-04** | Tiêu đề CE-2 đọc như tuyên bố chiều sai | `PHASE52_COUNTEREXAMPLES.md` §2.2 | Viết lại: "**không suy ra** âm tính sound" |
+| **ERR-52-05** | Câu "không dùng đường đi rỗng" thiếu điều kiện không rỗng | `PHASE52_COUNTEREXAMPLES.md` §3.1 | Nêu rõ quy ước không rỗng áp dụng xuyên suốt |
+| **ERR-52-06** | Chuỗi "PROVEN" trong câu phủ định (3 file) | `PHASE52_*` | Viết lại câu — **ý nghĩa không đổi** |
+| **ERR-52-07** | Phát biểu T3 trong `07_` §5.1 dùng **chiều bảo hàm** | `07_...` §5.1 | **Ghi nhận** trong `PHASE52_PROOF_OBLIGATIONS.md` §9 — **tác giả** sửa trong `07_` (NA-8) |
