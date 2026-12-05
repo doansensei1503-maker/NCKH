@@ -24,7 +24,7 @@ FIXES = [
     ("01_TONG_QUAN_DE_TAI.md",
      "(#8-bảng-thuật-ngữ-việt--anh)",
      "(#8-bảng-thuật-ngữ-việtanh)"),
-    ("02_BO_KHUNG_NGHIEN_CU.md", "(#nguồn-tham-khảo)", "(#nguồn-tham-khảo)"),
+    ("02_BO_KHUNG_NGHIEN_CRU.md", "(#nguồn-tham-khảo)", "(#nguồn-tham-khảo)"),
     ("03_KHOANG_TRONG_VA_TINH_MOI.md", "(#nguồn-tham-khảo)", "(#nguồn-tham-khảo)"),
     ("04_TONG_QUAN_TAI_LIEU.md", "(#nguồn-tham-khảo)", "(#nguồn-tham-khảo)"),
     ("04_TONG_QUAN_TAI_LIEU.md",
@@ -72,7 +72,7 @@ print()
 print("=== re-validate ===")
 FILES = [
     "01_TONG_QUAN_DE_TAI.md",
-    "02_BO_KHUNG_NGHIEN_CU.md",
+    "02_BO_KHUNG_NGHIEN_CRU.md",
     "03_KHOANG_TRONG_VA_TINH_MOI.md",
     "04_TONG_QUAN_TAI_LIEU.md",
     "15_DANH_MUC_BAI_BAO_QUAN_TRONG.md",

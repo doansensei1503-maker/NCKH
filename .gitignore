@@ -192,6 +192,10 @@ AI_SECURITY_RESEARCH_2027/**/_scratch_*.md
 # _tools/audit/fetch_scimago_mirror.py. Kept out of the repository so the
 # committed artefacts remain the research output, not the tool's scratch.
 AI_SECURITY_RESEARCH_2027/_tools/audit/_cache/
+# Intermediate working state of the SCImago 2025 integration run. Fully
+# re-derivable by re-running _tools/audit/integrate_scimago_2025.py against
+# the committed derived tables and the SCImago 2025 export.
+AI_SECURITY_RESEARCH_2027/11_RESEARCH_FOUNDATION_AUDIT/02_Q1_Q2_COVERAGE/_scimago_intermediate.json
 
 # ---------------------------------------------------------------------------
 # Secrets scanner output -- reports may quote credential-shaped strings.

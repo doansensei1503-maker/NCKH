@@ -1,0 +1,129 @@
+{
+  "manifest_version": "1.0",
+  "generated_utc": "2026-12-04 14:50:06",
+  "source_file": {
+    "path": "D:\\NCKH\\scimagojr 2025.csv",
+    "filename": "scimagojr 2025.csv",
+    "size_bytes": 11253133,
+    "sha256": "7D34732FFE316CE9B248CA1DFA0FA6D79D2932CD0B51D9D2A803B6BD8C4B0BC0",
+    "encoding": "UTF-8 with BOM (utf-8-sig)",
+    "has_utf8_bom": true,
+    "delimiter": ";",
+    "line_count_including_header": 32194,
+    "record_count": 32193,
+    "column_count": 26,
+    "columns": [
+      "Rank",
+      "Sourceid",
+      "Title",
+      "Type",
+      "Issn",
+      "Publisher",
+      "Open Access",
+      "Open Access Diamond",
+      "SJR",
+      "SJR Best Quartile",
+      "H index",
+      "Total Docs. (2025)",
+      "Total Docs. (3years)",
+      "Total Refs.",
+      "Total Citations (3years)",
+      "Citable Docs. (3years)",
+      "Citations / Doc. (2years)",
+      "Ref. / Doc.",
+      "%Female",
+      "Overton",
+      "Country",
+      "Region",
+      "Publisher",
+      "Coverage",
+      "Categories",
+      "Areas"
+    ],
+    "data_year": 2025,
+    "coverage_year_range_observed": [
+      1799,
+      2027
+    ],
+    "records_whose_coverage_includes_2025": 12558,
+    "records_whose_coverage_includes_2026": 17580,
+    "source_publisher": "SCImago Journal & Country Rank (scimagojr.com)",
+    "source_url": "https://www.scimagojr.com/journalrank.php",
+    "distribution_note": "SCImago publishes the journal ranking list under a free-use policy for non-commercial research and academic use. The derived tables in this directory contain factual bibliographic and ranking data only.",
+    "modification": "NONE - the source file is read-only in this pipeline"
+  },
+  "data_quality": {
+    "records_total": 32193,
+    "records_by_type": {
+      "journal": 30412,
+      "book series": 913,
+      "conference and proceedings": 688,
+      "trade journal": 180
+    },
+    "records_by_best_quartile": {
+      "Q1": 9470,
+      "-": 1106,
+      "Q2": 7916,
+      "Q3": 7116,
+      "Q4": 6585
+    },
+    "duplicate_normalised_titles": 12,
+    "duplicate_normalised_title_examples": {
+      "engineering": 2,
+      "neonatology": 2,
+      "public policy and administration": 2,
+      "environmental chemistry": 2,
+      "portal": 2,
+      "proceedings international conference on computational linguistics coling": 2,
+      "nursing management": 2,
+      "economia": 2,
+      "agenda": 2,
+      "investigaciones geograficas": 2
+    },
+    "records_missing_title": 0,
+    "records_missing_issn": 0,
+    "records_missing_sjr_value": 428,
+    "records_without_quartile": 1106,
+    "records_missing_coverage_span": 0
+  },
+  "reconciliation_with_earlier_audit": {
+    "existing_journal_universe_size": 117,
+    "existing_matched_to_scimago_2025": 115,
+    "existing_not_found_in_scimago_2025": [
+      "ACM Transactions on Graph Theory and Applications",
+      "Journal of Information Security and Cyber Applications"
+    ],
+    "relevant_journals_q1q2_in_scimago_2025": 924,
+    "new_relevant_q1q2_not_previously_surveyed": 870,
+    "final_literature_set_rows": 900,
+    "venue_column_used_for_paper_counts": "venue",
+    "distinct_venues_with_papers": 232,
+    "venue_hygiene": {
+      "empty_venue": 213,
+      "preprint_or_repository_venue": 397,
+      "named_venue": 290,
+      "note": "Empty and preprint/repository venues are metadata states, not errors. Off-topic named venues are evidence of the screening gap and are handled in Phase 21.3."
+    },
+    "new_candidate_tiers": {
+      "A": 391,
+      "E": 326,
+      "C": 86,
+      "B": 61,
+      "D": 6
+    }
+  },
+  "outputs": [
+    "02_Q1_Q2_COVERAGE/SCIMAGO_2025_MANIFEST.json",
+    "02_Q1_Q2_COVERAGE/JOURNAL_CATEGORY_QUARTILES.csv",
+    "02_Q1_Q2_COVERAGE/JOURNAL_COVERAGE_MATRIX.csv",
+    "02_Q1_Q2_COVERAGE/MISSING_JOURNALS.csv",
+    "02_Q1_Q2_COVERAGE/JOURNAL_UNIVERSE.csv (updated)"
+  ],
+  "outputs_not_produced": {
+    "note": "These artefacts were listed in the original plan but were never generated. They are recorded here so the manifest matches the filesystem exactly; nothing in the repository references them as existing.",
+    "SCIMAGO_2025_DATA_AUDIT.md": "NOT_GENERATED",
+    "SUPPLEMENTARY_SEARCH_LOG.csv": "NOT_GENERATED",
+    "FINAL_Q1_Q2_COVERAGE_REPORT_VI.md": "NOT_GENERATED"
+  },
+  "integrity_statement": "No ranking, quartile, or coverage value in the derived tables is inferred. Every quartile is copied from the SCImago 2025 export. Where a value could not be read from the export it is written as NOT_FOUND or empty, never guessed."
+}

@@ -8,7 +8,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 B = "14_RESEARCH_STARTER_KIT_VI"
 F = [
     "01_TONG_QUAN_DE_TAI.md",
-    "02_BO_KHUNG_NGHIEN_CU.md",
+    "02_BO_KHUNG_NGHIEN_CRU.md",
     "03_KHOANG_TRONG_VA_TINH_MOI.md",
     "04_TONG_QUAN_TAI_LIEU.md",
     "15_DANH_MUC_BAI_BAO_QUAN_TRONG.md",

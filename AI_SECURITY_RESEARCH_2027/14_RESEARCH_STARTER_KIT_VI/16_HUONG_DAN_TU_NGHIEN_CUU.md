@@ -20,7 +20,7 @@ Tài liệu này dành cho **một người** vừa bắt đầu nghiên cứu, 
 **Có ba điều cần nói thẳng trước khi bắt đầu:**
 
 1. **12 tuần không đủ để làm nghiên cứu.** Nó đủ để **bắt đầu** nghiên cứu một cách đúng
-   cách, và đó mới là điều bạn cần. `17_LICH_15_THANG.md` là lịch 15 tháng cho **tới lúc
+   cách, và đó mới là điều bạn cần. `10_KE_HOACH_15_THANG.md` là lịch 15 tháng cho **tới lúc
    nộp bài**; 12 tuần ở đây là lịch **học** — cần thiết để chuẩn bị cho 15 tháng đó.
 2. **Bạn sẽ không hiểu hết.** Mục tiêu của 12 tuần là **hiểu đúng những gì quan trọng**, không
    phải hiểu tất cả. `READING_LIST.md` có **87 mục**; nếu bạn cố đọc hết trong 12 tuần, bạn sẽ
@@ -77,7 +77,7 @@ dành cho đọc.
 | | | | | **~166 h** |
 
 **166 giờ** đọc trong 12 tuần là **nhiều** — nhưng nó phải chia đều với code và viết. Xem
-`17_LICH_15_THANG.md` để biết ngân sách thực tế cho giai đoạn đọc.
+`10_KE_HOACH_15_THANG.md` để biết ngân sách thực tế cho giai đoạn đọc.
 
 ## 1.2. Bốn quy tắc đọc (theo `READING_LIST.md` §6)
 
@@ -93,7 +93,7 @@ dành cho đọc.
 ## 1.3. Bốn bài quyết định — đọc **trước mọi thứ khác**
 
 `READING_LIST.md` §7 liệt kê bốn bài quyết định. Đây là **bốn bài** (không phải ba như
-`GO_NO_GO_DECISION.md` §5 K1 ghi — xem VĐ-1 ở `12_TIEU_CHI_DANH_GIA.md`):
+`GO_NO_GO_DECISION.md` §5 K1 ghi — xem VĐ-1 ở `_SUP_12_TIEU_CHI_DANH_GIA_RQ.md`):
 
 | # | Bài | Venue / Năm | DOI | Vai trò |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@ DOI đã tra cứu?  ☐ Có (URL: ____)  ☐ Chưa
 
 Nếu sau **20 phút** bạn không hiểu bài báo đang giải quyết vấn đề gì, **dừng lại**. Ghi:
 *"không hiểu vì sao quan trọng"*. Viết câu đó vào `NOTES/papers/`. Nó là một **tín hiệu**
-(rủi ro R-T-06/R-T-07 trong `13_RUI_RO_VA_KILL_CRITERIA.md`): nếu bạn không hiểu baseline, bạn
+(rủi ro R-T-06/R-T-07 trong `16_RUI_RO_VA_PHUONG_AN_DU_PHONG.md`): nếu bạn không hiểu baseline, bạn
 sẽ không tái lập được nó, và cột so sánh của bạn sẽ là vô nghĩa.
 
 ---
@@ -273,7 +273,7 @@ AI_SECURITY_RESEARCH_2027/
 ```
 
 **Quy tắc quan trọng nhất:** `src/apex/oracle.py` **không được** `import` bất kỳ thứ gì trong
-`src/apex/`. Đó là toàn bộ ý nghĩa của "oracle độc lập" (`11_ORACLE_VA_CO_BANG_DUNG.md` §1).
+`src/apex/`. Đó là toàn bộ ý nghĩa của "oracle độc lập" (`12_BASELINE_ORACLE_VA_TIEU_CHI_DANH_GIA.md` §1).
 Nếu oracle dùng chung hàm với chỉ mục, nó **không** là oracle.
 
 ## 3.4. Kiểm soát hạt giống (seed control) — phần quan trọng nhất
@@ -294,7 +294,7 @@ def make_rng(*parts) -> random.Random:
     return random.Random(seed)
 ```
 
-**Quy tắc vàng của `10_THIET_KE_BAT_DOI_GIAM_DOI.md`:** hạt giống phải **cố định và ghi log**.
+**Quy tắc vàng của `18_TIEU_CHI_DANH_GIA_TIEN_DO.md`:** hạt giống phải **cố định và ghi log**.
 Mỗi lần chạy thực nghiệm phải ghi:
 
 | Trường | Ví dụ |
@@ -433,7 +433,7 @@ Bước 2  CHUYỂN VÀO §2    "DLCR is the closest competitor [DLCR22]. Its §
 Bước 3  KẾT NỐI          "...which is the gap we address in §3.2"
        ↓
 Bước 4  KIỂM TRA          Mỗi câu trong §2 phải có một mục trong ma trận truy vết
-                           (12_TIEU_CHI_DANH_GIA.md §6)
+                           (_SUP_12_TIEU_CHI_DANH_GIA_RQ.md §6)
 ```
 
 **Bước 4 là bước bị bỏ nhiều nhất, và nó là bước chống lỗi hiệu quả nhất.**
@@ -641,12 +641,12 @@ qua mà bạn vẫn không có một trích dẫn có số trang.
 
 ## 6.6. Tuần 6 — Oracle và kiểm thử vi sai
 
-**Đây là tuần tạo ra nền tảng của toàn bộ đề tài.** `11_ORACLE_VA_CO_BANG_DUNG.md` là tài
+**Đây là tuần tạo ra nền tảng của toàn bộ đề tài.** `12_BASELINE_ORACLE_VA_TIEU_CHI_DANH_GIA.md` là tài
 liệu bạn cần đọc song song.
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `11_ORACLE_VA_CO_BANG_DUNG.md` §1–§3 (oracle độc lập, giao thức vi sai, kiểm tra witness). `07` §9 (F-01/F-02/F-03). `READING_LIST.md` Tier 2a mục 12 (FMR / bounded-visit, PODS 2012) — lớp 2, vì đó là **tiền lệ** của ngữ nghĩa ba giá trị |
+| **Đọc** | `12_BASELINE_ORACLE_VA_TIEU_CHI_DANH_GIA.md` §1–§3 (oracle độc lập, giao thức vi sai, kiểm tra witness). `07` §9 (F-01/F-02/F-03). `READING_LIST.md` Tier 2a mục 12 (FMR / bounded-visit, PODS 2012) — lớp 2, vì đó là **tiền lệ** của ngữ nghĩa ba giá trị |
 | **Đọc ngoài** | Hypothesis: https://hypothesis.readthedocs.io/ ; property-based testing — https://github.com/HypothesisWorks/hypothesis |
 | **Bài tập** | (1) Cài đặt `src/apex/oracle.py` — brute-force DFS/BFS trên đồ thị có nhãn, **không** import bất kỳ thứ gì từ `apex.index`. (2) Cài đặt thêm **oracle thứ hai** theo kiểu khác (đi theo tập nhãn thay vì DFS) — đây là yêu cầu của `11` §1.3. (3) Cài đặt `src/harness/differential.py`: so sánh chỉ mục với oracle trên đồ thị ngẫu nhiên nhỏ. (4) Chạy và **ghi lại** mọi sai lệch. (5) Sửa chỉ mục cho tới khi **không** còn sai lệch nào |
 | **Artefact** | `src/apex/oracle.py` (không import `apex.index` — kiểm bằng `grep`), `src/harness/differential.py`, và `NOTES/failures/` có **ít nhất một** log lỗi có cấu trúc |
@@ -663,7 +663,7 @@ trường hợp biên (cạnh gắn nhãn rỗng, truy vấn với nhãn không 
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `02_BO_KHUNG_NGHIEN_CRU.md` §5 (phát biểu RQ1–RQ5 nguyên văn) và §6 (H1–H5). `07` §3 (bốn họ nhãn). `12_TIEU_CHI_DANH_GIA.md` §2.1 (ngưỡng RQ1). `14_PHUONG_AN_DU_PHONG.md` §2 (fallback ladder) |
+| **Đọc** | `02_BO_KHUNG_NGHIEN_CRU.md` §5 (phát biểu RQ1–RQ5 nguyên văn) và §6 (H1–H5). `07` §3 (bốn họ nhãn). `_SUP_12_TIEU_CHI_DANH_GIA_RQ.md` §2.1 (ngưỡng RQ1). `_SUP_14_PHUONG_AN_DU_PHONG_LABEL.md` §2 (fallback ladder) |
 | **Đọc ngoài** | Labeled-graph reachability — tổng quan; và Chen & Singh §3–§4 (nếu bạn có quyền truy cập) |
 | **Bài tập** | (1) Cài đặt `satisfies` cho **Monotone** và **Regular**. (2) Viết ma trận **4 họ × 4 trục** (theo `12` RQ1.4), mỗi ô ghi: đã chứng minh / đã đo / chưa biết + nguồn. (3) Chạy harness trên **từng họ** riêng, ≥ 10⁴ bản thể hiện/họ. (4) Viết `PAPER/semantics.md` hoàn chỉnh: định nghĩa `FRESH`, bốn họ, ma trận. (5) **Không** viết lời chứng minh |
 | **Artefact** | `PAPER/semantics.md` với §FRESH và ma trận 4×4 đầy đủ; log harness cho 4 họ với `Soundness rate` |
@@ -689,7 +689,7 @@ trường hợp biên (cạnh gắn nhãn rỗng, truy vấn với nhãn không 
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `07` §7 (`FRESH`) và §8. `READING_LIST.md` Tier 2b (DAGGER 2013, DBL 2021, Henzinger & Kaplan 2005) — lớp 2. `13_RUI_RO_VA_KILL_CRITERIA.md` §2.4 (rủi ro thời gian) |
+| **Đọc** | `07` §7 (`FRESH`) và §8. `READING_LIST.md` Tier 2b (DAGGER 2013, DBL 2021, Henzinger & Kaplan 2005) — lớp 2. `16_RUI_RO_VA_PHUONG_AN_DU_PHONG.md` §2.4 (rủi ro thời gian) |
 | **Đọc ngoài** | Henzinger & Kaplan 2005: https://doi.org/10.1016/j.tcs.2004.03.001 ; DAGGER: https://dl.acm.org/doi/10.1145/2534006.2534008 |
 | **Bài tập** | (1) Cài đặt `insert_edge` cho chỉ mục và **cập nhật tăng dần**. (2) Kiểm tra **tính tươi** (freshness): sau mỗi lần chèn, chỉ mục có còn trả đúng không? (3) Cài đặt **chế độ chèn đối địch** (chèn cạnh phá vỡ thứ tự tôpông). (4) Chạy harness theo **cả hai** chế độ chèn. (5) Đo **chi phí chèn** và **chi phí xây dựng** (riêng). (6) Nếu phát hiện lỗi → `NOTES/failures/` + bài test hồi quy |
 | **Artefact** | `NOTES/dynamics/freshness_report.md` — kết quả kiểm tra tươi trên cả hai chế độ chèn; một bài test hồi quy mới nếu có lỗi |
@@ -705,7 +705,7 @@ harness đang làm việc của nó. Ghi lại ngay và làm bài test hồi quy
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `09_PHUONG_PHAP_NGHIEN_CRU.md` (toàn bộ — 10 quy tắc, thống kê, artefact). `10_THIET_KE_BAT_DOI_GIAM_DOI.md` (toàn bộ). `08_PHUONG_AN_DU_LIEU.md` §7–§8 (chỉ số fidelity) |
+| **Đọc** | `09_PHUONG_PHAP_NGHIEN_CRU.md` (toàn bộ — 10 quy tắc, thống kê, artefact). `18_TIEU_CHI_DANH_GIA_TIEN_DO.md` (toàn bộ). `08_PHUONG_AN_DU_LIEU.md` §7–§8 (chỉ số fidelity) |
 | **Đọc ngoài** | Bootstrap confidence intervals: https://www.jstor.org/stable/2342702 ; Cliff's delta: https://www.jstor.org/stable/2568176 |
 | **Bài tập** | (1) Cài đặt **bộ sinh DAG có nhãn** với 5 họ đồ thị (`DATASET_FEASIBILITY.md` §6) và 2 chế độ gán nhãn (i.i.d. và tương quan). (2) Cài đặt `run_experiments.py` với hạt giống cố định và log đầy đủ. (3) Đo: kích thước byte, độ trễ p50/p95/p99, chi phí xây dựng, CAR, tỉ lệ `UNKNOWN`. (4) Viết `scripts/make_tables.py` sinh bảng từ dữ liệu thô. (5) Viết `NOTES/stats/plan.md` — kế hoạch thống kê: CI bootstrap, kiểm định nào, hiệu chỉnh Holm-Bonferroni |
 | **Artefact** | Bộ sinh chạy được; `results/` có ít nhất 5 bản thể hiện × 2 cấu hình; `make tables` sinh ra `.md`; `configs/full.yaml` |
@@ -720,7 +720,7 @@ harness đang làm việc của nó. Ghi lại ngay và làm bài test hồi quy
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `12_TIEU_CHI_DANH_GIA.md` §2–§3 (ngưỡng pass + K1–K5). `13_RUI_RO_VA_KILL_CRITERIA.md` §3 (K1–K5 phân rã). `READING_LIST.md` §7. **Đọc TOÀN VĂN** (lớp 3) bốn bài quyết định: Chen & Singh, IFCA, TTP, CSUR §5.1. `DECISIVE_PAPERS_REPORT.md` §4.1 |
+| **Đọc** | `_SUP_12_TIEU_CHI_DANH_GIA_RQ.md` §2–§3 (ngưỡng pass + K1–K5). `16_RUI_RO_VA_PHUONG_AN_DU_PHONG.md` §3 (K1–K5 phân rã). `READING_LIST.md` §7. **Đọc TOÀN VĂN** (lớp 3) bốn bài quyết định: Chen & Singh, IFCA, TTP, CSUR §5.1. `DECISIVE_PAPERS_REPORT.md` §4.1 |
 | **Đọc ngoài** | **Không có** — tuần này dành 100 % cho việc đọc và quyết định |
 | **Bài tập** | (1) Điền bảng phán đoết **5 hàng × 9 cột** (`DECISIVE_PAPERS_REPORT.md` §4.1) cho **từng** bài trong bốn bài. (2) Trả lời **bằng văn bản**: "bài này có cung cấp cơ chế âm đúng đắn + một phần + động + ràng buộc nhãn không?" và "đã có chứng nhận vắng mặt cấp tác tử chưa?". (3) Quyết định: **K1 kích hoạt hay không? K2 kích hoạt hay không?** (4) Viết `REVISED_DECISION.md` — tài liệu mà `GO_NO_GO_DECISION.md` §8 yêu cầu. (5) Nếu pivot → làm theo `13` §4.2 (5 bước, 12 giờ) |
 | **Artefact** | `REVISED_DECISION.md` với: kết luận K1/K2, bảng phán đoết 4 bài, **lựa chọn hạn tiêu chí giết** (xem `12` VĐ-3), và quyết định nhánh (D-A/D-B/D-C/D-D) |
@@ -736,7 +736,7 @@ cả hướng đi, và code thêm sẽ **không** thay đổi được quyết �
 
 | Mục | Nội dung |
 |---|---|
-| **Đọc** | `10_THIET_KE_BAT_DOI_GIAM_DOI.md` §9 (thống kê) và §10 (artefact). `09` §9–§11. `21_QUYET_DINH_READY.md` (checklist sẵn sàng). `JOURNAL_SELECTION.md` §5, §7 |
+| **Đọc** | `18_TIEU_CHI_DANH_GIA_TIEN_DO.md` §9 (thống kê) và §10 (artefact). `09` §9–§11. `_SUP_21_QUYET_DINH_READY.md` (checklist sẵn sàng). `JOURNAL_SELECTION.md` §5, §7 |
 | **Đọc ngoài** | ACM artefact evaluation: https://www.acm.org/publications/policies/artifact-review ; Artifact Evaluation and Badging: https://arxiv.org/abs/1703.01300 |
 | **Bài tập** | (1) Viết `PAPER/theory.md` — **chỉ phát biểu** T1–T5 với nhãn **PROPOSED**, **không** viết lời chứng minh. (2) Viết `PAPER/evaluation.md` — thiết kế thực nghiệm + kết quả hiện có. (3) Viết `PAPER/limitations.md` hoàn chỉnh. (4) Viết **ma trận truy vết** (`12` §6). (5) Đóng gói artefact: `README.md` với hướng dẫn cài đặt, `LICENSE`, `CITATION.cff`, và `make reproduce` chạy từ checkout sạch. (6) Chạy checklist `21` và tự chấm. (7) Viết `NOTES/LOG.md` tổng kết 12 tuần |
 | **Artefact** | `PAPER/` có `model.md`, `semantics.md`, `theory.md`, `algorithm.md`, `evaluation.md`, `limitations.md`, `related_work.md`, `intro.md`; `README.md` của artefact; ma trận truy vết; **một** `NOTES/LOG.md` tổng kết |
@@ -748,7 +748,7 @@ cả hướng đi, và code thêm sẽ **không** thay đổi được quyết �
 # 7. Checklist "bạn đã sẵn sàng bắt đầu triển khai khi..."
 
 Đây là danh sách kiểm tra **cuối cùng** trước khi bạn bắt đầu triển khai thật sự (theo lịch
-`17_LICH_15_THANG.md`, giai đoạn P1/P2).
+`10_KE_HOACH_15_THANG.md`, giai đoạn P1/P2).
 
 ## 7.1. Mười bốn mục kiểm tra
 
@@ -1020,7 +1020,7 @@ cài đặt và kiểm chứng thực nghiệm.
 
 1. **Nó là chỗ "âm tính giả" (false negative) sống.** Nếu chỉ mục **không tươi**, nó có
    thể trả FALSE cho một cặp đã có đường đi thỏa mãn — đó chính xác là âm tính giả mà
-   `11_ORACLE_VA_CO_BANG_DUNG.md` săn tìm.
+   `12_BASELINE_ORACLE_VA_TIEU_CHI_DANH_GIA.md` săn tìm.
 2. **Nó tách hai loại lỗi.** Lỗi "trả về kết quả sai về **sự tồn tại**" (đường đi có
    thật nhưng báo không có) là **lỗi đảm bảo**. Lỗi "trả về kết quả sai về **tập** đường đi"
    (bỏ sót đường đi nhưng vẫn trả UNKNOWN) là **lỗi chất lượng** — không nghiêm trọng bằng.
@@ -1292,7 +1292,7 @@ nhiều hơn **trí tuệ**.
 **Và một lưu ý:** mục 4 ("câu hỏi tôi chưa trả lời được") nên có **đúng một** câu. Nếu bạn có
 mười câu, bạn chưa biết câu nào quan trọng nhất — và đó chính là bài tập.
 
-**Đối chiếu với lịch 15 tháng (`17_LICH_15_THANG.md`):** 12 tuần này chạy song song với
+**Đối chiếu với lịch 15 tháng (`10_KE_HOACH_15_THANG.md`):** 12 tuần này chạy song song với
 **P0–P1** của lịch đó. Kết quả của mục 4 sẽ là input cho cổng chặn G1 và cho quyết định
 K1/K2.
 
@@ -1310,7 +1310,7 @@ Tài liệu này **không đổi hướng nghiên cứu**. Các điểm dưới 
 | **VĐ-1** | **Số bài quyết định: ba hay bốn?** `GO_NO_GO_DECISION.md` §5 K1 nói **ba** (TODS 2021, IFCA 2023, TTP). `READING_LIST.md` §7 nói **bốn** (thêm CSUR survey). | K1 là tiêu chí giết; bạn không nên bỏ sót bài nào có thể bác bỏ. | (a) Ba (đúng nguồn K1); (b) Bốn (đúng nguồn `READING_LIST`); (c) Bốn, ghi rõ trong `REVISED_DECISION.md` rằng bạn mở rộng. **Khuyến nghị:** (c) — CSUR là **bằng chứng** cho khoảng trống nghiên cứu, không chỉ là bối cảnh. |
 | **VĐ-2** | **Phân bổ 40 % đọc / 40 % code / 20 % viết.** Tôi đề xuất tỷ lệ này cho mỗi tuần. | Tỷ lệ này **rất** ảnh hưởng tới tốc độ tiến bộ. Nếu bạn cần nhiều code hơn (vì bạn đã biết Python tốt), hãy dịch. | (a) 40/40/20 (khuyến nghị); (b) 30/50/20 — nhiều code hơn; (c) 50/30/20 — nhiều đọc hơn, phù hợp nếu toán của bạn còn yếu. **Khuyến nghị:** (a), và **rà lại sau tuần 4** — đây là một giả định cần kiểm chứng. |
 | **VĐ-3** | **Tuần 11 không code.** Tôi đề xuất dành 24 h đọc + 8 h quyết định, không viết code. | Đây là tuần quyết định hướng đi; nhưng nếu bạn thấy code sẽ giúp bạn **hiểu** bài báo tốt hơn thì khác. | (a) Như đề xuất; (b) chia đều 12 h đọc + 12 h code + 8 h quyết định; (c) code nhiều hơn, quyết định sớm Tuần 10. **Khuyến nghị:** (a) — quyết định không cảm xúc đòi **thời gian yên tĩnh** để đọc. |
-| **VĐ-4** | **12 tuần này song song với lịch 15 tháng, hay trước lịch 15 tháng?** | Nếu song song, cả 12 tuần tiêu tốn 360 h và **không** tính vào 1 950 h của lịch 15 tháng — tức là bạn cần thêm 360 h. | (a) Song song — lịch 15 tháng bắt đầu sau; (b) 12 tuần này **là** P0–P1 của lịch 15 tháng; (c) Lùi ngày bắt đầu lịch 15 tháng. **Khuyến nghị:** (b) — `17_LICH_15_THANG.md` bắt đầu 07/12/2026 và P0–P1 kéo dài ~16 tuần, nên 12 tuần học nằm **gọn** trong đó. Nếu bạn chọn (a), hãy **cập nhật** ngân sách giờ trong `17`. |
+| **VĐ-4** | **12 tuần này song song với lịch 15 tháng, hay trước lịch 15 tháng?** | Nếu song song, cả 12 tuần tiêu tốn 360 h và **không** tính vào 1 950 h của lịch 15 tháng — tức là bạn cần thêm 360 h. | (a) Song song — lịch 15 tháng bắt đầu sau; (b) 12 tuần này **là** P0–P1 của lịch 15 tháng; (c) Lùi ngày bắt đầu lịch 15 tháng. **Khuyến nghị:** (b) — `10_KE_HOACH_15_THANG.md` bắt đầu 07/12/2026 và P0–P1 kéo dài ~16 tuần, nên 12 tuần học nằm **gọn** trong đó. Nếu bạn chọn (a), hãy **cập nhật** ngân sách giờ trong `17`. |
 | **VĐ-5** | **Ngưỡng "10⁴ bản thể hiện/họ nhãn" ở Tuần 7.** Tôi đặt con số này cho giai đoạn học. `12` §2.1 yêu cầu 10⁵ (hoặc 10⁴/họ theo VĐ-5 của `12`). | Con số này ảnh hưởng tới thời gian chạy và tới tính đáng tin của kết quả. | (a) 10⁴/họ ở Tuần 7 (khuyến nghị — nhanh, đủ để phát hiện lỗi sơ bộ); (b) 10⁵/họ ngay; (c) 10³/họ ở Tuần 7 rồi tăng dần. **Khuyến nghị:** (a) — Tuần 7 là lúc **tìm lỗi**, không phải lúc báo cáo. |
 | **VĐ-6** | **Có nên dùng `Hypothesis` ngay từ Tuần 6 không?** | Hypothesis mạnh hơn nhưng cần học cú pháp. | (a) Có, ngay Tuần 6; (b) Chỉ dùng kiểm thử thủ công tới Tuần 8 rồi thêm Hypothesis; (c) Dùng `pytest` + `parametrize` thay cho Hypothesis. **Khuyến nghị:** (b) — Tuần 6 đã dày đặc (oracle + harness). Thêm Hypothesis ngay sẽ làm bạn chậm. |
 | **VĐ-7** | **Có nên yêu cầu người hướng dẫn duyệt `REVISED_DECISION.md`?** | Đây là tài liệu quyết định cả hướng đi. Một đôi mắt ngoài giảm rủi ro bác bỏ sai. | (a) Có — nếu bạn có người hướng dẫn; (b) Không — tự quyết định và ghi lại lập luận; (c) Ghi xong rồi hỏi ý kiến (không bắt buộc). **Khuyến nghị:** (c) — bạn **tự quyết** (đó là phần "đã ký" của quyết định), nhưng gửi bản nháp để người hướng dẫn đọc trước khi nộp. |
@@ -1333,14 +1333,14 @@ Tất cả đường dẫn tương đối so với thư mục gốc `AI_SECURITY
 - `14_RESEARCH_STARTER_KIT_VI/07_MO_HINH_VA_HUONG_THUAT_TOAN.md` — §3 (đặc tả ngữ nghĩa; bốn họ nhãn), §4–§7 (thuật toán, `FRESH`), §9 (F-01/F-02/F-03)
 - `14_RESEARCH_STARTER_KIT_VI/08_PHUONG_AN_DU_LIEU.md` — §1–§4 (mô hình dữ liệu), §7–§8 (chỉ số fidelity)
 - `14_RESEARCH_STARTER_KIT_VI/09_PHUONG_PHAP_NGHIEN_CRU.md` — §6 (mười quy tắc), §8 (thống kê), §9–§11 (artefact, harness, liêm chính học học)
-- `14_RESEARCH_STARTER_KIT_VI/10_THIET_KE_BAT_DOI_GIAM_DOI.md` — §9 (thống kê), §10 (artefact)
-- `14_RESEARCH_STARTER_KIT_VI/11_ORACLE_VA_CO_BANG_DUNG.md` — §1 (oracle độc lập), §2 (giao thức vi sai), §5 (property-based testing), §7 (log lỗi)
-- `14_RESEARCH_STARTER_KIT_VI/12_TIEU_CHI_DANH_GIA.md` — §2.1 (ngưỡng RQ1), §3 (K1–K5), §5 (bốn mức độ tuyên bố), §6 (ma trận truy vết), §7 (checklist reviewer)
-- `14_RESEARCH_STARTER_KIT_VI/13_RUI_RO_VA_KILL_CRITERIA.md` — §2 (sổ rủi ro), §3 (K1–K5), §4 (chuyển nhánh), §5 (kịch bản bỏ APEX)
-- `14_RESEARCH_STARTER_KIT_VI/14_PHUONG_AN_DU_PHONG.md` — §2 (fallback ladder họ nhãn), §5 (D-1/D-2/D-3), §6.3 (quy tắc 5 phút)
+- `14_RESEARCH_STARTER_KIT_VI/18_TIEU_CHI_DANH_GIA_TIEN_DO.md` — §9 (thống kê), §10 (artefact)
+- `14_RESEARCH_STARTER_KIT_VI/12_BASELINE_ORACLE_VA_TIEU_CHI_DANH_GIA.md` — §1 (oracle độc lập), §2 (giao thức vi sai), §5 (property-based testing), §7 (log lỗi)
+- `14_RESEARCH_STARTER_KIT_VI/_SUP_12_TIEU_CHI_DANH_GIA_RQ.md` — §2.1 (ngưỡng RQ1), §3 (K1–K5), §5 (bốn mức độ tuyên bố), §6 (ma trận truy vết), §7 (checklist reviewer)
+- `14_RESEARCH_STARTER_KIT_VI/16_RUI_RO_VA_PHUONG_AN_DU_PHONG.md` — §2 (sổ rủi ro), §3 (K1–K5), §4 (chuyển nhánh), §5 (kịch bản bỏ APEX)
+- `14_RESEARCH_STARTER_KIT_VI/_SUP_14_PHUONG_AN_DU_PHONG_LABEL.md` — §2 (fallback ladder họ nhãn), §5 (D-1/D-2/D-3), §6.3 (quy tắc 5 phút)
 - `14_RESEARCH_STARTER_KIT_VI/15_DANH_MUC_BAI_BAO_QUAN_TRONG.md` — danh mục bài báo quan trọng
-- `14_RESEARCH_STARTER_KIT_VI/17_LICH_15_THANG.md` — lịch 15 tháng, P0–P5, cổng chặn
-- `14_RESEARCH_STARTER_KIT_VI/21_QUYET_DINH_READY.md` — checklist sẵn sàng
+- `14_RESEARCH_STARTER_KIT_VI/10_KE_HOACH_15_THANG.md` — lịch 15 tháng, P0–P5, cổng chặn
+- `14_RESEARCH_STARTER_KIT_VI/_SUP_21_QUYET_DINH_READY.md` — checklist sẵn sàng
 - `14_RESEARCH_STARTER_KIT_VI/22_DANH_MUC_TAI_LIEU_THAM_KHAO.md` — danh mục tài liệu tham khảo, DOI đã tra cứu
 - `14_RESEARCH_STARTER_KIT_VI/23_CONG_VIEC_TAC_GIA_PHAI_TU_THUC_HIEN.md` — §2 (lịch trình), §10 (trích dẫn)
 
@@ -1350,8 +1350,8 @@ Tất cả đường dẫn tương đối so với thư mục gốc `AI_SECURITY
 - `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/FINAL_RESEARCH_FRAMEWORK.md` — §7 (RQ), §8 (H), §10 (T1–T5 PROPOSED), §12.1 (S-1/S-2), §13 (A1–A7)
 - `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/RESEARCH_ROADMAP.md` — §2–§7 (P0–P5), §10 (mẫu checkpoint tuần), §11 (những điều không được làm)
 - `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/GO_NO_GO_DECISION.md` — §5 (K1–K5), §8 (tài liệu quyết định tiếp theo)
-- `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/RECOMMENDED_DIRECTION.md` — §3 (cấu trúc nhánh), §7 (chọn venue)
-- `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/ALTERNATIVE_DIRECTIONS.md` — các nhánh Alt-1a…Alt-5b
+- `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/FINAL_RESEARCH_FRAMEWORK.md` — §3 (cấu trúc nhánh), §7 (chọn venue)
+- `11_RESEARCH_FOUNDATION_AUDIT/09_FINAL_FOUNDATION/GO_NO_GO_DECISION.md` — các nhánh Alt-1a…Alt-5b
 - `11_RESEARCH_FOUNDATION_AUDIT/03_LITERATURE_DATABASE/DECISIVE_PAPERS_REPORT.md` — §4.1 (bảng phán đoết 5 hàng × 9 cột), §4.5 (đường hợp pháp để lấy toàn văn)
 - `11_RESEARCH_FOUNDATION_AUDIT/05_NOVELTY_AUDIT/NOVELTY_VERIFICATION_REPORT.md` — §6–§7
 - `11_RESEARCH_FOUNDATION_AUDIT/06_DATASET_AUDIT/DATASET_FEASIBILITY.md` — §6 (ba nút điều khiển, năm họ đồ thị)

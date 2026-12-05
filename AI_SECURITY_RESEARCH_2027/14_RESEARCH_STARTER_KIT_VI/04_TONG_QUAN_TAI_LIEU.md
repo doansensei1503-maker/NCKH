@@ -494,7 +494,7 @@ khả đạt có ràng buộc nhãn **có** (DLCR, Landmark, TODS, RLC); khả �
 
 > **Điểm then chốt:** **không họ nào** có đủ bốn trục. Và **không thể** lấy "âm đúng đắn" của BFL
 > và "động" của SEA 2025 rồi cộng lại — vì âm đúng đắn đòi hỏi **lưu siêu tập**, còn động đòi
-> hỏi **bất biến**, và hai điều đó **xung đột** (đây chính là mâu thuẫn B-2 trong `02_BO_KHUNG_NGHIEN_CU.md`
+> hỏi **bất biến**, và hai điều đó **xung đột** (đây chính là mâu thuẫn B-2 trong `02_BO_KHUNG_NGHIEN_CRU.md`
 > §8.2). **Đó là lý do bài toán khó.**
 
 ## 4.5. So sánh với bốn đối chiếu — bảng gộp
